@@ -1,6 +1,6 @@
 # scene-supply: how it works
 
-Mapped at 2027-01-01 from commit 82d6fcf by Atlas 1.29.0.
+Mapped at 2027-01-01 from commit 4e87e4c by Atlas 1.29.0.
 
 ## What this is
 
@@ -8,9 +8,12 @@ Build modular Godot rooms with 24 models, 30 assemblies and a searchable offline
 
 13 parts, mostly JavaScript (21 files), GDScript (6), CSS (4), Astro (3), HTML (2), TypeScript (2) and shell (1). Work enters through 6 doors; Verify and Publish each reach 6 parts, and Verify is followed because a pull request goes through it. It publishes to npm. It deploys a site to GitHub Pages. People run scene-supply. People import @charter-worlds/scene-supply. People run the game.
 
-## What changed since the last map
+## What changed since 2027-01-01 (82d6fcf)
 
-This is the first map.
+- Publish (.github/workflows/publish.yml) is no longer a door.
+- Publish (.github/workflows/release.yml) is a new door. It starts by hand. It runs scripts/smoke.mjs, supply.mjs and test/.
+- package.json is now also read by .github/workflows/release.yml.
+- 1 file moved, across 1 part.
 
 ## What comes in
 
@@ -98,6 +101,6 @@ Beside the path, kit/river.mjs also calls kit/fittings.mjs, kit/foundry.mjs and 
 - 9 reads go to the directory the command is run in (godot/, index.html, kit/ and 3 more places), not to this repository.
 - 4 writes and 1 read go to a temporary directory, not to this repository.
 - 3 commands are built at run time and not followed.
-- Statistics confidence is low: fewer than 30 qualifying commits in the window, and fewer than 20 source files reach 10 revisions.
+- Statistics confidence is low: fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions.
 
 Regenerate with `npx --yes @dogfood-lab/atlas map`.
