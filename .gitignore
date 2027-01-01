@@ -1,0 +1,10 @@
+.godot/
+node_modules/
+*.import
+*.uid
+*.log
+.env*
+.DS_Store
+out/
+scratch/
+coverage/
