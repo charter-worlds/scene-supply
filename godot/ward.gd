@@ -1,6 +1,7 @@
 extends Node3D
 
 const Supply = preload("res://godot/supply.gd")
+var original := "--original" in OS.get_cmdline_user_args()
 var supply := Supply.new("res://library")
 var failed := false
 var arch: Node3D
@@ -13,7 +14,7 @@ var other: Node3D
 var lamp_sites: Array[Vector3] = []
 
 func place(id: String, x: float, z: float, yaw := 0.0, y := 0.0) -> Node3D:
-	var model := supply.piece(id, 1)
+	var model := supply.piece(id, 2 if id in ["arch-doorway","bell-yoke","fitters-bench","forge-wall","oak-floor","slate-floor","vent-wall"] and not original else 1, "", false)
 	if not model:
 		failed = true
 		push_error("Missing or damaged " + id)
@@ -70,4 +71,5 @@ func build() -> void:
 	place("smith-anvil", 0.17, -1.75, -22)
 	lantern(3.41, -1.78)
 	lantern(-1.10, 2.41)
+	if not original: supply.shade(self)
 	supply.dispose()

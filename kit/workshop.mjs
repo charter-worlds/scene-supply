@@ -7,12 +7,17 @@ const both=[-1,1];
 const plank=["oak","heartwood","oak","honey","oak"];
 
 // The two end frames are through-tenoned. A single stretcher leaves knee space.
-function bench(m,mark,solid) {
+function bench(m,mark,solid,combined) {
   for (const s of both) {
     const x=.69*s;
     for (const d of both) {
       const z=.277*d;
-      m.box("heartwood",[x,.405,z],[.118,.81,.118],.007,"oak");
+      if (combined) {
+        m.turn("heartwood",[x,0,z],Y,[[.03,.073],[.201,.079],[.26,.065,"oak"],[.41,.056],[.55,.067],[.69,.079],[.795,.072]],8)
+        for(const y of [.283,.555])m.turn("iron",[x,y,z],Y,[[-.016,.072],[.016,.072]],8)
+      } else {
+        m.box("heartwood",[x,.405,z],[.118,.81,.118],.007,"oak");
+      }
       m.box("iron",[x,.054,z],[.13,.108,.13],.005,"steel");
       m.stud([x,.064,z+.065*d],mul(Z,d),.012);
       m.beam("oak",[x,.422,z],[x-.31*s,.766,z],.082,.085,.005);
@@ -245,8 +250,8 @@ function drain(m,mark,solid) {
   mark("outlet","socket",[0,-.092,1],Z);
 }
 
-export function workshop(make) {
-  make("fitters-bench","Fitter’s measuring bench","prop",["workbench","repair","table"],"oak",bench);
+export function workshop(make,combined=false) {
+  make("fitters-bench","Fitter’s measuring bench","prop",["workbench","repair","table"],"oak",(...args)=>bench(...args,combined));
   make("bench-vise","Bronze screw vise","prop",["clamp","vice","grip"],"iron",vise);
   make("shop-stool","Three-legged shop stool","prop",["seat","tripod"],"oak",stool);
   make("smith-anvil","Smith’s stump anvil","prop",["smithing","forging","horn"],"steel",anvil);

@@ -1,0 +1,23 @@
+name: Verify
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: npm audit --audit-level=high
+      - run: npm ci --ignore-scripts && npm audit --audit-level=high && npm run build
+        working-directory: site
+      - run: npm run verify
+      - run: npm run coverage
+      - run: npx --yes @mcptoolshop/shipcheck audit
+      - run: npx --yes @mcptoolshop/shipcheck pack

@@ -9,7 +9,7 @@ From a Node ESM module at the repository root, import the factory and separate t
 ```js
 import { riverKit } from "./kit/river.mjs";
 
-const parts = riverKit();
+const parts = riverKit({combined:true}); // Omit the option for first revisions.
 const { glb, ...record } = parts.find(part => part.id === "sounding-bell");
 ```
 

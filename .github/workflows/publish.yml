@@ -1,0 +1,45 @@
+name: Publish
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Exact package version without the v prefix
+        required: true
+        type: string
+      confirm:
+        description: Publish this tag to the public npm registry
+        required: true
+        default: false
+        type: boolean
+permissions: {}
+concurrency:
+  group: publish-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.event_name == 'workflow_dispatch' && inputs.confirm && startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - name: Check version and exact tag
+        env:
+          EXPECTED_VERSION: ${{ inputs.version }}
+        run: |
+          test "$GITHUB_REF_NAME" = "v$EXPECTED_VERSION"
+          test "$EXPECTED_VERSION" = "$(node -p 'require("./package.json").version')"
+          test "$GITHUB_SHA" = "$(git rev-parse HEAD)"
+      - run: npm ci --ignore-scripts
+      - run: npm run verify
+      - run: npx --yes @mcptoolshop/shipcheck audit
+      - run: npm pack --pack-destination . --silent
+      - run: npm publish ./*.tgz --access public --provenance

@@ -1,0 +1,218 @@
+{
+  "format": "scene-supply/1",
+  "id": "fitters-bench",
+  "revision": 2,
+  "title": "Fitter’s measuring bench",
+  "category": "prop",
+  "tags": [
+    "river-ward",
+    "workbench",
+    "repair",
+    "table"
+  ],
+  "materials": [
+    "heartwood",
+    "oak",
+    "iron",
+    "steel",
+    "brass",
+    "honey",
+    "bronze",
+    "pitch"
+  ],
+  "surface": "oak",
+  "anchors": [
+    {
+      "id": "foot",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "worktop",
+      "kind": "mount",
+      "at": [
+        0,
+        0.88,
+        0
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "vise",
+      "kind": "mount",
+      "at": [
+        -0.48,
+        0.88,
+        0.16
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "lamp",
+      "kind": "mount",
+      "at": [
+        0.55,
+        0.88,
+        -0.115
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        -0.69,
+        0.39,
+        -0.277
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.13
+      ]
+    },
+    {
+      "center": [
+        -0.69,
+        0.39,
+        0.277
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.13
+      ]
+    },
+    {
+      "center": [
+        -0.69,
+        0.2,
+        0
+      ],
+      "size": [
+        0.102,
+        0.093,
+        0.66
+      ]
+    },
+    {
+      "center": [
+        0.69,
+        0.39,
+        -0.277
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.13
+      ]
+    },
+    {
+      "center": [
+        0.69,
+        0.39,
+        0.277
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.13
+      ]
+    },
+    {
+      "center": [
+        0.69,
+        0.2,
+        0
+      ],
+      "size": [
+        0.102,
+        0.093,
+        0.66
+      ]
+    },
+    {
+      "center": [
+        0,
+        0.2,
+        0
+      ],
+      "size": [
+        1.61,
+        0.078,
+        0.08
+      ]
+    },
+    {
+      "center": [
+        0,
+        0.737,
+        0
+      ],
+      "size": [
+        1.64,
+        0.114,
+        0.712
+      ]
+    },
+    {
+      "center": [
+        0,
+        0.834,
+        0
+      ],
+      "size": [
+        1.76,
+        0.092,
+        0.76
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 2",
+    "tool": "Scene Supply procedural kit 2",
+    "terms": "CC BY 4.0 · Charter Worlds · https://creativecommons.org/licenses/by/4.0/",
+    "scope": "cc-by-4.0"
+  },
+  "bounds": {
+    "min": [
+      -0.889,
+      0,
+      -0.383
+    ],
+    "max": [
+      0.889,
+      0.88,
+      0.383
+    ],
+    "size": [
+      1.778,
+      0.88,
+      0.766
+    ],
+    "triangles": 2792
+  },
+  "sha256": "b15a9935f18060993829e2e9ad3b70e93e360dc3f25e91581a8802a720571465"
+}

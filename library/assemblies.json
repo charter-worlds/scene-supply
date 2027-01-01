@@ -86,7 +86,7 @@
   "sound-alarm": [
     {
       "id": "bell-yoke",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -108,7 +108,7 @@
   "open-passage": [
     {
       "id": "arch-doorway",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -120,7 +120,7 @@
   "close-passage": [
     {
       "id": "arch-doorway",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -164,7 +164,7 @@
   "haul-load": [
     {
       "id": "oak-floor",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -186,7 +186,7 @@
   "store-tools": [
     {
       "id": "oak-floor",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -208,7 +208,7 @@
   "pour-metal": [
     {
       "id": "slate-floor",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -218,7 +218,7 @@
     },
     {
       "id": "vent-wall",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -240,7 +240,7 @@
   "vent-heat": [
     {
       "id": "vent-wall",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -252,7 +252,7 @@
   "enclose-bay": [
     {
       "id": "forge-wall",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -264,7 +264,7 @@
   "pave-floor": [
     {
       "id": "slate-floor",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -276,7 +276,7 @@
   "lay-boards": [
     {
       "id": "oak-floor",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -288,7 +288,7 @@
   "light-bench": [
     {
       "id": "fitters-bench",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -310,7 +310,7 @@
   "clamp-work": [
     {
       "id": "fitters-bench",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -332,7 +332,7 @@
   "night-repairs": [
     {
       "id": "fitters-bench",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -396,7 +396,7 @@
   "shape-metal": [
     {
       "id": "slate-floor",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -484,7 +484,7 @@
   "moor-boat": [
     {
       "id": "slate-floor",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -516,7 +516,7 @@
     },
     {
       "id": "slate-floor",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         1,
@@ -540,7 +540,7 @@
   "support-bell": [
     {
       "id": "bell-yoke",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -552,7 +552,7 @@
   "cross-gap": [
     {
       "id": "oak-floor",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -562,7 +562,7 @@
     },
     {
       "id": "oak-floor",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -572,7 +572,7 @@
     },
     {
       "id": "oak-floor",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -644,7 +644,7 @@
   "mark-entry": [
     {
       "id": "arch-doorway",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,
@@ -748,7 +748,7 @@
     },
     {
       "id": "fitters-bench",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0.74,
         0,
@@ -770,7 +770,7 @@
   "signal-harbor": [
     {
       "id": "bell-yoke",
-      "revision": 1,
+      "revision": 2,
       "at": [
         0,
         0,

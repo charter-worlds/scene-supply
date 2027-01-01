@@ -1,0 +1,135 @@
+{
+  "format": "scene-supply/1",
+  "id": "slate-floor",
+  "revision": 2,
+  "title": "Split slate paving",
+  "category": "floor",
+  "tags": [
+    "river-ward",
+    "stone",
+    "paving"
+  ],
+  "materials": [
+    "grout",
+    "slate",
+    "chip",
+    "basalt",
+    "ash",
+    "shale",
+    "bronze",
+    "brass"
+  ],
+  "surface": "slate",
+  "anchors": [
+    {
+      "id": "west",
+      "kind": "edge",
+      "at": [
+        -1,
+        0,
+        0
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "east",
+      "kind": "edge",
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "north",
+      "kind": "edge",
+      "at": [
+        0,
+        0,
+        -1
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "south",
+      "kind": "edge",
+      "at": [
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "centre",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        0,
+        -0.09,
+        0
+      ],
+      "size": [
+        2,
+        0.18,
+        2
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 2",
+    "tool": "Scene Supply procedural kit 2",
+    "terms": "CC BY 4.0 · Charter Worlds · https://creativecommons.org/licenses/by/4.0/",
+    "scope": "cc-by-4.0"
+  },
+  "bounds": {
+    "min": [
+      -1,
+      -0.18,
+      -1
+    ],
+    "max": [
+      1,
+      0,
+      1
+    ],
+    "size": [
+      2,
+      0.18,
+      2
+    ],
+    "triangles": 1014
+  },
+  "sha256": "4e09e79ef191b79b765d2d7696a85612bfc99872e0eb9eeba2af23cfb1681f27"
+}

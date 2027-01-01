@@ -1,6 +1,11 @@
 [
   {
     "id": "arch-doorway",
+    "revision": 2,
+    "sha256": "0b6294f54c0847ae78989c4bca952de9a2fb46e12651364d6d60dd97c381ba23"
+  },
+  {
+    "id": "arch-doorway",
     "revision": 1,
     "sha256": "4e50b3d15a70f83a67c39e16c9a74cb967e7c67d0bb39bb7a40317c9663c5148"
   },
@@ -8,6 +13,11 @@
     "id": "banded-crate",
     "revision": 1,
     "sha256": "a67106ab3c4e425f361edfc971b97794497edd2206ceed319aea74fc0020454f"
+  },
+  {
+    "id": "bell-yoke",
+    "revision": 2,
+    "sha256": "b8c1c01c7c1fc9891bd01561975bef7a268cde71a15fd66c541252390430cb1b"
   },
   {
     "id": "bell-yoke",
@@ -36,8 +46,18 @@
   },
   {
     "id": "fitters-bench",
+    "revision": 2,
+    "sha256": "b15a9935f18060993829e2e9ad3b70e93e360dc3f25e91581a8802a720571465"
+  },
+  {
+    "id": "fitters-bench",
     "revision": 1,
     "sha256": "b00d97e6a7500099d282f693ad3a098dc66148e9fdfbc7f8243f51680e61be23"
+  },
+  {
+    "id": "forge-wall",
+    "revision": 2,
+    "sha256": "53112cd0056991edd8a08aaa2927b76ace838b22e73acf4a04a70b014d76bf8a"
   },
   {
     "id": "forge-wall",
@@ -53,6 +73,11 @@
     "id": "oak-door",
     "revision": 1,
     "sha256": "f5e37c93aaf8dcf461a8725c77f46229904357aa3b596257d3e9b7e1f561f790"
+  },
+  {
+    "id": "oak-floor",
+    "revision": 2,
+    "sha256": "6e9fe468c86b7ba435411928ec51e767110ee531d512dc505c9adf91aa0e5942"
   },
   {
     "id": "oak-floor",
@@ -73,6 +98,11 @@
     "id": "shop-stool",
     "revision": 1,
     "sha256": "b306d6a20cdba90058b83f5c1e5d47824fddbfb75804fe2ebce648d08f3e3802"
+  },
+  {
+    "id": "slate-floor",
+    "revision": 2,
+    "sha256": "4e09e79ef191b79b765d2d7696a85612bfc99872e0eb9eeba2af23cfb1681f27"
   },
   {
     "id": "slate-floor",
@@ -98,6 +128,11 @@
     "id": "tool-chest",
     "revision": 1,
     "sha256": "b421d9b3434a5fe63bd779fbb57fb3f4bd743046dcadc0014f77721d1b160c43"
+  },
+  {
+    "id": "vent-wall",
+    "revision": 2,
+    "sha256": "d66c171badc8bf3554b0ed3b398305f0aeb7d1330506cb5749f068b1ba5c40f0"
   },
   {
     "id": "vent-wall",

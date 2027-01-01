@@ -13,6 +13,7 @@ func fail(reason: String) -> void:
 func own_children(parent: Node, scene: Node) -> void:
 	for child in parent.get_children():
 		child.owner = scene
+		if child.has_meta("stock_mesh"): child.remove_meta("stock_mesh")
 		own_children(child, scene)
 
 func save(scene: Node3D, dest: String) -> bool:
@@ -45,10 +46,15 @@ func bake() -> void:
 		fail("Missing supply.lock.json")
 		return
 	var manifest: Variant = JSON.parse_string(FileAccess.get_file_as_string(lock_file))
-	if not manifest is Dictionary or manifest.get("format")!="scene-supply/pack-1":
+	if not manifest is Dictionary or manifest.get("format")!="scene-supply/pack-2":
 		fail("Expected a Scene Supply pack")
 		return
 	var expected := ["assemblies.json","supply.gd"]
+	for layer in Supply.FINISH_FILES:
+		if manifest.files.get(".finish/"+layer) != FileAccess.get_sha256("res://godot/finish/"+layer):
+			fail("The pack and this installation use different material files")
+			return
+		expected.append(".finish/"+layer)
 	var models: Dictionary = {}
 	for ref in manifest.selection:
 		var split := str(ref).split("@")

@@ -1,0 +1,113 @@
+---
+import '../styles/showcase.css'
+import {config} from '../site-config'
+const repo=config.repoUrl
+const base=import.meta.env.BASE_URL.replace(/\/$/, "")+"/"
+const file=(name:string)=>base+"media/"+name
+const guide=base+config.handbookUrl
+const command="node supply.mjs find \"repair small parts after dark\"\nnode supply.mjs pack --task night-repairs out/bench\nnode supply.mjs verify out/bench\nnode supply.mjs bake out/bench out/scenes"
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Scene Supply · Charter Worlds</title>
+  <meta name="description" content={config.description}/>
+  <meta property="og:title" content="Scene Supply · Charter Worlds"/>
+  <meta property="og:image" content={new URL(file("combined.png"),Astro.site).href}/>
+  <link rel="icon" href={file("icon.png")}/>
+</head>
+<body class="workshop">
+<header>
+  <a href={base} class="brand">
+    <svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true">
+      <path d="M22 2L42 22 22 42 2 22Z M4 24L15 14 26 25 32 19 40 26 M11 31Q17 25 24 30T35 29"/>
+      <path d="M23 8L24.6 13.4 30 15 24.6 16.6 23 22 21.4 16.6 16 15 21.4 13.4Z" fill="currentColor" stroke="none"/>
+    </svg>Charter Worlds
+  </a>
+  <nav aria-label="Main"><a class="examples" href={base+"catalog/"}>Catalog</a><a href={base+config.hero.secondaryCta.href}>Handbook</a><a href={repo}>GitHub ↗</a></nav>
+</header>
+<main>
+  <section aria-labelledby="title">
+    <div class="bar hero">
+      <div>
+        <div class="eyebrow">Modular scenery &nbsp; / &nbsp; Godot 4.7</div>
+        <h1 id="title">Scene Supply</h1>
+        <p>Find the pieces for a job and carry the finished set into your game.</p>
+      </div>
+      <div class="choice" role="group" aria-label="River Ward finish">
+        <button data-pct="100" aria-pressed="false">Original</button>
+        <button data-pct="50" aria-pressed="false">Compare</button>
+        <button data-pct="0" aria-pressed="true">Combined</button>
+      </div>
+    </div>
+    <div class="viewer" style="--split:0%">
+      <div class="media">
+        <img src={file("original.png")} alt="An assembly of the first River Ward models"/>
+        <img id="after" src={file("combined.png")} alt="The same foundry with beveled masonry, worn planks and a weathered bronze bell"/>
+        <span class="tag" id="caption">Combined finish</span>
+        <span class="divider" hidden></span>
+        <input id="split" type="range" min="0" max="100" value="0" aria-label="Reveal the original room"/>
+      </div>
+    </div>
+    <div class="controls">
+      <p><strong>River Ward</strong> &nbsp; Drag across the room to compare the stonework and wood grain.</p>
+      <a class="no" href={base+"catalog/"}>Browse all 30 assemblies ↗</a>
+    </div>
+  </section>
+  <section class="section">
+    <div>
+      <span class="eyebrow">From the catalog</span>
+      <h2>Build a room that fits.</h2>
+      <p>Run these commands from the repository with Node.js 22+ and Godot 4.7. Drag set-night-repairs.scn into your project. Every piece brings its materials, attachment points and collision shapes.</p>
+      <div class="links"><a class="gold" href={guide+"getting-started/"}>Bake a first room →</a><a href={repo}>Get the source ↗</a></div>
+    </div>
+    <pre><code>{command}</code></pre>
+  </section>
+  <section class="cards" id="examples" aria-label="Scene Supply examples">
+      <article>
+        <img loading="lazy" src={file("night-repairs.png")} alt="After dark in Godot"/>
+        <span class="no">01 &nbsp; / &nbsp; Assembly</span>
+        <h3>After dark</h3>
+        <p>A lamp on the right leaves the vise and the middle of the bench clear.</p>
+        <a href={guide+"reference/#night-repairs"}>Use night-repairs ↗</a>
+      </article>
+      <article>
+        <img loading="lazy" src={file("close-passage.png")} alt="A working door in Godot"/>
+        <span class="no">02 &nbsp; / &nbsp; Assembly</span>
+        <h3>A working door</h3>
+        <p>The arch has 1.36 m of clear width. Its hinge markers line up with the moving oak leaf.</p>
+        <a href={guide+"reference/#close-passage"}>Use close-passage ↗</a>
+      </article>
+      <article>
+        <img loading="lazy" src={file("sound-alarm.png")} alt="A suspended bell in Godot"/>
+        <span class="no">03 &nbsp; / &nbsp; Assembly</span>
+        <h3>A suspended bell</h3>
+        <p>Hang the casting from the yoke. The bell and its support keep separate pivots.</p>
+        <a href={guide+"reference/#sound-alarm"}>Use sound-alarm ↗</a>
+      </article>
+  </section>
+</main>
+<footer><span>Charter Worlds &nbsp; / &nbsp; Scene Supply &nbsp; 0.1.0</span>
+  <nav aria-label="More"><a href={guide}>Handbook</a><a href={repo+"/blob/main/ART.md"}>Art credits</a><a href={repo+"/blob/main/LICENSE"}>MIT code</a></nav>
+</footer>
+<script>
+const box=document.querySelector('.viewer')
+const input=document.querySelector('#split')
+const buttons=[...document.querySelectorAll('[data-pct]')]
+function show(value){
+  const x=Number(value)
+  box.style.setProperty('--split',x+'%')
+  input.value=String(x)
+  input.setAttribute('aria-valuetext',x+' percent original and '+(100-x)+' percent combined')
+  for(const b of buttons)b.setAttribute('aria-pressed',String(Number(b.dataset.pct)===x||Number(b.dataset.pct)===50&&x>0&&x<100))
+  box.querySelector('.divider').hidden=x===100||x===0
+  document.querySelector('#caption').textContent=x===100?'Original geometry':x===0?'Combined finish':'Original  /  Combined'
+}
+for(const b of buttons)b.addEventListener('click',()=>show(b.dataset.pct))
+input.addEventListener('input',()=>show(input.value))
+show(0)
+</script>
+</body>
+</html>

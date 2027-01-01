@@ -1,0 +1,5923 @@
+{
+  "boundaries": [
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "6fd4dfe0cb7ba374feae912d2e7b226c4d229df16898d511383167b717ed9658",
+          "path": ".github/workflows/ci.yml"
+        },
+        {
+          "hash": "0a0cadd55ba88aa206b4a4944a144605670b3ad7755c1bcb38ab07b41d96e95b",
+          "path": ".github/workflows/pages.yml"
+        },
+        {
+          "hash": "f4d63a9f1a0a1633d70decfbb635dda656f9753cb1d7c0a59dfabb7e30ed2e6f",
+          "path": ".github/workflows/publish.yml"
+        }
+      ],
+      "globs": [
+        ".github/**"
+      ],
+      "importConfidence": "full",
+      "name": ".github",
+      "origin": "authored",
+      "role": "config",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "2166408adcd11591aee8d457427f84565b8f01fbebaf585d8dc30d052d9e64b5",
+          "path": "docs/design.md"
+        },
+        {
+          "hash": "a7707dbe416406d9dbfe618c9f534c4c9edb10a522559150cfb82e529708759d",
+          "path": "docs/import.md"
+        },
+        {
+          "hash": "5ca678350c7a080bf17984683cf0125ce9eaffbc72f064da16586f213beb4dc9",
+          "path": "docs/mark.png"
+        }
+      ],
+      "globs": [
+        "docs/**"
+      ],
+      "importConfidence": "full",
+      "name": "docs",
+      "origin": "authored",
+      "role": "docs",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "2ebb6f95792db4c64ff5a7069764d151c6c50012716af50a383b37dcdcc450f8",
+          "path": "examples/bench.json"
+        },
+        {
+          "hash": "2a1246d96a2e8b1925913f7ac4965664154e6b8f79b2edd5f9233bd7bea30951",
+          "path": "examples/river-ward.json"
+        }
+      ],
+      "globs": [
+        "examples/**"
+      ],
+      "importConfidence": "full",
+      "name": "examples",
+      "origin": "authored",
+      "role": "data",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 11,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 2,
+      "entryPoints": [
+        "godot/studio.tscn"
+      ],
+      "externals": 0,
+      "files": [
+        {
+          "exports": [
+            "bake",
+            "fail",
+            "own_children",
+            "safe_id",
+            "save"
+          ],
+          "hash": "8e63cdc6b0c9782d9cb4724cb40de5f558d2861010e5009b49b6588e0e0c485f",
+          "importsFiles": [
+            "godot/supply.gd"
+          ],
+          "path": "godot/bake.gd"
+        },
+        {
+          "hash": "c166e04e3af07bdf741d3376f5499e8794af6dbe1c463a6ca7a057463ef7e25d",
+          "path": "godot/finish/CREDITS.md"
+        },
+        {
+          "hash": "116a95fdd891c90f7ba9882a153ef859c8aaf4b69609ff168fb39c80c726233c",
+          "path": "godot/finish/bronze.png"
+        },
+        {
+          "hash": "f2155ef2ce78d28fd32c1676d72ccf2c733b4cb56a1e39de91659a31ed53906c",
+          "path": "godot/finish/iron.png"
+        },
+        {
+          "hash": "8d3428037a7a6f79e7ac5ce9416732f69f2fd4b7e4fb9e11654a950bd005b8d8",
+          "path": "godot/finish/manifest.json"
+        },
+        {
+          "hash": "70d7c8ad23eb4690e4ae530a24e86274804b1594d5a3fc8384e26cdd0f06eec2",
+          "path": "godot/finish/patina.gdshader"
+        },
+        {
+          "hash": "bb54cded8ac2f7d31d330062d812420940371f93fa49cde2ad825cb57fe43b48",
+          "path": "godot/finish/slate.png"
+        },
+        {
+          "hash": "546da7fbd9e7ddea0343943afd6a1bd79682523bb866b93d4a71ce0c1329cc07",
+          "path": "godot/finish/wood.png"
+        },
+        {
+          "hash": "fd9853b8fe5c722f4304b71211dfd287ef3e28b30fc27b34159fd50888d1a13c",
+          "path": "godot/halo.gdshader"
+        },
+        {
+          "entry": "_ready",
+          "entryRule": 1,
+          "exports": [
+            "camera",
+            "group_bounds",
+            "photo",
+            "prepare_lights",
+            "show_item",
+            "take_photos"
+          ],
+          "hash": "e7f1b59497dfe7cbc7a62aa4aec5a8564d0744d9dba36874829eef15ed7873e2",
+          "importsFiles": [
+            "godot/supply.gd",
+            "godot/ward.gd"
+          ],
+          "path": "godot/studio.gd",
+          "sequences": [
+            {
+              "calls": [
+                {
+                  "line": 138,
+                  "name": "vec",
+                  "receiver": "Supply",
+                  "target": {
+                    "file": "godot/supply.gd"
+                  },
+                  "via": "group_bounds"
+                }
+              ],
+              "exported": false,
+              "invokedAtTopLevel": true,
+              "isDefaultExport": false,
+              "name": "_ready"
+            },
+            {
+              "calls": [
+                {
+                  "line": 138,
+                  "name": "vec",
+                  "receiver": "Supply",
+                  "target": {
+                    "file": "godot/supply.gd"
+                  }
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "group_bounds"
+            },
+            {
+              "calls": [
+                {
+                  "line": 138,
+                  "name": "vec",
+                  "receiver": "Supply",
+                  "target": {
+                    "file": "godot/supply.gd"
+                  },
+                  "via": "group_bounds"
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "show_item"
+            },
+            {
+              "calls": [
+                {
+                  "line": 138,
+                  "name": "vec",
+                  "receiver": "Supply",
+                  "target": {
+                    "file": "godot/supply.gd"
+                  },
+                  "via": "group_bounds"
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "take_photos"
+            },
+            {
+              "calls": [
+                {
+                  "line": 138,
+                  "name": "vec",
+                  "receiver": "Supply",
+                  "target": {
+                    "file": "godot/supply.gd"
+                  },
+                  "via": "group_bounds"
+                }
+              ],
+              "exported": false,
+              "invokedAtTopLevel": true,
+              "isDefaultExport": false,
+              "name": "_unhandled_input"
+            }
+          ]
+        },
+        {
+          "hash": "d8650ce6b1200fd507c9dad4f90bb4bf0256e8703e3b2dcc6c1033896e2344fe",
+          "importsFiles": [
+            "godot/studio.gd"
+          ],
+          "path": "godot/studio.tscn"
+        },
+        {
+          "exports": [
+            "assembly",
+            "dispose",
+            "join",
+            "piece",
+            "shade",
+            "vec"
+          ],
+          "hash": "9d82f9d79540d2c8b724d7ff37e220c5d1f7c8ed470d6f1f649769d039cbb2ee",
+          "path": "godot/supply.gd"
+        },
+        {
+          "exports": [
+            "blocked",
+            "check",
+            "measure",
+            "paired",
+            "run"
+          ],
+          "hash": "ef24453e3a16ab8549f4024fda27c17f9ed11f5e20b48037ec26db996351a47c",
+          "importsFiles": [
+            "godot/supply.gd",
+            "godot/ward.gd"
+          ],
+          "path": "godot/verify.gd"
+        },
+        {
+          "hash": "a2120fe5e483d7295f1424abcfce44a026af95bc0b9bf04ba3741323a08f3f91",
+          "path": "godot/verify_baked.gd"
+        },
+        {
+          "exports": [
+            "build",
+            "fit",
+            "lantern",
+            "place"
+          ],
+          "hash": "77c863252abfc65b1702df3fe76e695f7c0d78c30ef71db55609b41c1b323c2d",
+          "importsFiles": [
+            "godot/supply.gd"
+          ],
+          "path": "godot/ward.gd"
+        }
+      ],
+      "globs": [
+        "godot/**"
+      ],
+      "importConfidence": "full",
+      "name": "godot",
+      "origin": "authored",
+      "role": "code",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "7dab30ae703645ae9cfd3129d672f72b9517e5dbf8bac5b86adb829e1123116a",
+          "path": "kit/README.md"
+        },
+        {
+          "exports": [
+            "architecture"
+          ],
+          "hash": "2c7debfb3b02d74eecd6ebbf639a2cd396033dc90cea6f31dd39bd1b59d39c64",
+          "importsFiles": [
+            "kit/mesh.mjs"
+          ],
+          "path": "kit/architecture.mjs"
+        },
+        {
+          "exports": [
+            "fittings"
+          ],
+          "hash": "8f75eb371492188d31d014bfa2794298933916c29f58c60e374bfe502feb12b7",
+          "importsFiles": [
+            "kit/mesh.mjs"
+          ],
+          "path": "kit/fittings.mjs"
+        },
+        {
+          "exports": [
+            "foundry"
+          ],
+          "hash": "088ca4b97ef261972848257e171d63369d7c10cf2d0b389cbd41dfd202e41ab9",
+          "importsFiles": [
+            "kit/mesh.mjs"
+          ],
+          "path": "kit/foundry.mjs"
+        },
+        {
+          "exports": [
+            "encode"
+          ],
+          "failurePaths": [
+            {
+              "in": "attribute",
+              "kind": "throw",
+              "line": 64
+            }
+          ],
+          "hash": "86e42dbd6cf77416ae55a778b82ef49bb07b56ff23424896a717f39e633f9428",
+          "path": "kit/glb.mjs"
+        },
+        {
+          "entry": "place",
+          "entryRule": 1,
+          "exports": [
+            "findTasks",
+            "riverPin",
+            "words"
+          ],
+          "hash": "cca36a3730affe035e08b72c31d03f5f4be0c196c826f886e37bf94a339b211b",
+          "path": "kit/intent.mjs",
+          "sequences": []
+        },
+        {
+          "exports": [
+            "add",
+            "mul",
+            "noise"
+          ],
+          "failurePaths": [
+            {
+              "in": "unit",
+              "kind": "throw",
+              "line": 11
+            }
+          ],
+          "hash": "28b314d2446812cab296f4f7669c1893cd6efd241d8c6083980f0874e11562e4",
+          "path": "kit/mesh.mjs"
+        },
+        {
+          "entry": "riverKit",
+          "entryRule": 4,
+          "exports": [
+            "riverKit"
+          ],
+          "hash": "78ffdd80ef3193ee0336feb8cf792053d06e73257b7d0110ab2f10846e9b34ac",
+          "importsFiles": [
+            "kit/architecture.mjs",
+            "kit/fittings.mjs",
+            "kit/foundry.mjs",
+            "kit/glb.mjs",
+            "kit/mesh.mjs",
+            "kit/workshop.mjs"
+          ],
+          "path": "kit/river.mjs",
+          "sequences": [
+            {
+              "calls": [
+                {
+                  "line": 18,
+                  "name": "architecture",
+                  "target": {
+                    "file": "kit/architecture.mjs"
+                  }
+                },
+                {
+                  "line": 19,
+                  "name": "fittings",
+                  "target": {
+                    "file": "kit/fittings.mjs"
+                  }
+                },
+                {
+                  "line": 20,
+                  "name": "foundry",
+                  "target": {
+                    "file": "kit/foundry.mjs"
+                  }
+                },
+                {
+                  "line": 21,
+                  "name": "workshop",
+                  "target": {
+                    "file": "kit/workshop.mjs"
+                  }
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "riverKit"
+            }
+          ]
+        },
+        {
+          "exports": [
+            "workshop"
+          ],
+          "hash": "d7cff1411aabf8bb2b62989b56db8df2b69a0363c672955ef29abb37179e17eb",
+          "importsFiles": [
+            "kit/mesh.mjs"
+          ],
+          "path": "kit/workshop.mjs"
+        }
+      ],
+      "globs": [
+        "kit/**"
+      ],
+      "importConfidence": "full",
+      "name": "kit",
+      "origin": "authored",
+      "outsidePlaces": [
+        {
+          "reads": 5,
+          "where": [
+            "caller"
+          ],
+          "writes": 0
+        }
+      ],
+      "outsideReads": 5,
+      "role": "code",
+      "testRunners": [
+        "node --test"
+      ],
+      "testedBy": 4,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 1,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [
+        "lib/library.mjs"
+      ],
+      "externals": 0,
+      "files": [
+        {
+          "entry": "pack",
+          "entryRule": 4,
+          "exports": [
+            "assemblies",
+            "catalog",
+            "folder",
+            "json",
+            "key",
+            "manifest",
+            "newest",
+            "pack",
+            "read",
+            "register",
+            "resolveSelection",
+            "verifyPack"
+          ],
+          "failurePaths": [
+            {
+              "in": "register",
+              "kind": "catch",
+              "line": 123
+            },
+            {
+              "in": "register",
+              "kind": "throw",
+              "line": 125
+            },
+            {
+              "in": "pack",
+              "kind": "catch",
+              "line": 182
+            },
+            {
+              "in": "pack",
+              "kind": "throw",
+              "line": 184
+            }
+          ],
+          "hash": "99325e96e4fb1c21c4d1cd73271dc72975beb7cead36725fc15b134bbf06d5e6",
+          "importsFiles": [
+            "lib/model.mjs"
+          ],
+          "path": "lib/library.mjs",
+          "sequences": [
+            {
+              "calls": [
+                {
+                  "line": 14,
+                  "name": "vector",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                }
+              ],
+              "exported": false,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "local"
+            },
+            {
+              "calls": [
+                {
+                  "line": 18,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 14,
+                  "name": "vector",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "local"
+                },
+                {
+                  "line": 21,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 45,
+                  "name": "inspect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 45,
+                  "name": "digest",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                }
+              ],
+              "exported": false,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "describe"
+            },
+            {
+              "calls": [
+                {
+                  "line": 52,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                }
+              ],
+              "exported": false,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "inside"
+            },
+            {
+              "calls": [
+                {
+                  "line": 57,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                }
+              ],
+              "exported": false,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "bytes"
+            },
+            {
+              "calls": [
+                {
+                  "line": 63,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "manifest"
+            },
+            {
+              "calls": [
+                {
+                  "line": 69,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                }
+              ],
+              "exported": false,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "folders"
+            },
+            {
+              "calls": [
+                {
+                  "line": 69,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "folders"
+                },
+                {
+                  "line": 14,
+                  "name": "vector",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "local"
+                },
+                {
+                  "line": 21,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "describe"
+                },
+                {
+                  "line": 45,
+                  "name": "inspect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "describe"
+                },
+                {
+                  "line": 45,
+                  "name": "digest",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "describe"
+                },
+                {
+                  "line": 82,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "catalog"
+            },
+            {
+              "calls": [
+                {
+                  "line": 89,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 14,
+                  "name": "vector",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "local"
+                },
+                {
+                  "line": 21,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "describe"
+                },
+                {
+                  "line": 45,
+                  "name": "inspect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "describe"
+                },
+                {
+                  "line": 45,
+                  "name": "digest",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "describe"
+                },
+                {
+                  "line": 94,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "register"
+            },
+            {
+              "calls": [
+                {
+                  "line": 132,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "resolveSelection"
+            },
+            {
+              "calls": [
+                {
+                  "line": 146,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 14,
+                  "name": "vector",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "local"
+                },
+                {
+                  "line": 150,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "assemblies"
+            },
+            {
+              "calls": [
+                {
+                  "line": 158,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 14,
+                  "name": "vector",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "local"
+                },
+                {
+                  "line": 21,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "describe"
+                },
+                {
+                  "inner": [
+                    {
+                      "line": 36,
+                      "name": "readUInt32LE",
+                      "target": null
+                    },
+                    {
+                      "line": 42,
+                      "name": "subarray",
+                      "target": null
+                    }
+                  ],
+                  "line": 45,
+                  "name": "inspect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "describe"
+                },
+                {
+                  "line": 45,
+                  "name": "digest",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "describe"
+                },
+                {
+                  "line": 82,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "catalog"
+                },
+                {
+                  "line": 166,
+                  "name": "digest",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "add"
+                },
+                {
+                  "line": 146,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "assemblies"
+                },
+                {
+                  "line": 176,
+                  "name": "digest",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 176,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "pack"
+            },
+            {
+              "calls": [
+                {
+                  "line": 191,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 200,
+                  "name": "digest",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 200,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 14,
+                  "name": "vector",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "local"
+                },
+                {
+                  "line": 21,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "describe"
+                },
+                {
+                  "line": 45,
+                  "name": "inspect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "describe"
+                },
+                {
+                  "line": 45,
+                  "name": "digest",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "describe"
+                },
+                {
+                  "line": 82,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "catalog"
+                },
+                {
+                  "line": 207,
+                  "name": "digest",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 207,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "verifyPack"
+            }
+          ]
+        },
+        {
+          "entry": "inspect",
+          "entryRule": 4,
+          "exports": [
+            "digest",
+            "expect",
+            "inspect",
+            "vector"
+          ],
+          "failurePaths": [
+            {
+              "in": "expect",
+              "kind": "throw",
+              "line": 5
+            }
+          ],
+          "hash": "23cdc5e7510eff20a462e31cd5e493dcd054565b9fbc63ab103df3739613d14b",
+          "path": "lib/model.mjs",
+          "sequences": [
+            {
+              "calls": [
+                {
+                  "line": 36,
+                  "name": "readUInt32LE",
+                  "target": null
+                },
+                {
+                  "line": 42,
+                  "name": "subarray",
+                  "target": null
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "inspect"
+            }
+          ]
+        }
+      ],
+      "globs": [
+        "lib/**"
+      ],
+      "importConfidence": "full",
+      "name": "lib",
+      "origin": "authored",
+      "outsidePlaces": [
+        {
+          "reads": 11,
+          "where": [
+            "caller"
+          ],
+          "writes": 9
+        },
+        {
+          "reads": 0,
+          "where": [
+            "temp"
+          ],
+          "writes": 3
+        }
+      ],
+      "outsideReads": 11,
+      "outsideWrites": 12,
+      "role": "code",
+      "testRunners": [
+        "node --test"
+      ],
+      "testedBy": 4,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [
+        "library/index.json"
+      ],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "path": "library/.gdignore"
+        },
+        {
+          "hash": "4e50b3d15a70f83a67c39e16c9a74cb967e7c67d0bb39bb7a40317c9663c5148",
+          "path": "library/arch-doorway/r1/asset.glb"
+        },
+        {
+          "hash": "07e49b44c24da2b9adbf4aa2dd4491159a9fc68b4e09cfd01d5202141c54edca",
+          "path": "library/arch-doorway/r1/record.json"
+        },
+        {
+          "hash": "0b6294f54c0847ae78989c4bca952de9a2fb46e12651364d6d60dd97c381ba23",
+          "path": "library/arch-doorway/r2/asset.glb"
+        },
+        {
+          "hash": "389ed92fb69bcb2c22e9c936d2156bd0bcc5968efcda22d47122400f1ca5d0ff",
+          "path": "library/arch-doorway/r2/record.json"
+        },
+        {
+          "hash": "8be0b5069438fbf0b0604c404a4af6dfe6373afbb247fd897bdbdf85cdb81ff7",
+          "path": "library/assemblies.json"
+        },
+        {
+          "hash": "a67106ab3c4e425f361edfc971b97794497edd2206ceed319aea74fc0020454f",
+          "path": "library/banded-crate/r1/asset.glb"
+        },
+        {
+          "hash": "1486b89ece77f9a669527a407291d5896cab0a9495b9caa5d198a2b6b70ab115",
+          "path": "library/banded-crate/r1/record.json"
+        },
+        {
+          "hash": "3e96c9f727ffd40859593699f4c722b7e0b12a4a90797fb80917a5ab3faf8120",
+          "path": "library/bell-yoke/r1/asset.glb"
+        },
+        {
+          "hash": "3b829e03d528ddeedc9d1cfa0bb971be11aff4a2cf644eed2722f452826fd9f1",
+          "path": "library/bell-yoke/r1/record.json"
+        },
+        {
+          "hash": "b8c1c01c7c1fc9891bd01561975bef7a268cde71a15fd66c541252390430cb1b",
+          "path": "library/bell-yoke/r2/asset.glb"
+        },
+        {
+          "hash": "374d0a12199a4bbe146fafb0534f8e295f07c6bf64851d5e52fc9e9c06d49dae",
+          "path": "library/bell-yoke/r2/record.json"
+        },
+        {
+          "hash": "f8b0b7efe4976ff6d5578295c43367ab169e1c06e848f41607e597c0b225b4ec",
+          "path": "library/bench-vise/r1/asset.glb"
+        },
+        {
+          "hash": "72dd5664373727a8dfb65e7c284feda29a1f2c70400bf3b7e205c065ce697912",
+          "path": "library/bench-vise/r1/record.json"
+        },
+        {
+          "hash": "1db9de47c418073d8c6e99c9dd5a69afad3ce141e1c86c4716bfcdaf120c98f5",
+          "path": "library/bronze-rail/r1/asset.glb"
+        },
+        {
+          "hash": "59591d0d3a0b47a1705133d2ee527510dfa990faab72d7693ff798a6025a9dff",
+          "path": "library/bronze-rail/r1/record.json"
+        },
+        {
+          "hash": "ed81e9c156934bfa1957316b71e1bf6ad846e7b2ca8f5afdd1db13cc62298ef5",
+          "path": "library/cargo-pallet/r1/asset.glb"
+        },
+        {
+          "hash": "2be072ec5bd7a072c2c81333a1ee80adf9d278eb5dbd33e64dc2f2b73d85c144",
+          "path": "library/cargo-pallet/r1/record.json"
+        },
+        {
+          "hash": "99b2844b07e0e1cb37755878a0a0435e1fe79475b36ae80bf4a327378f7fb172",
+          "path": "library/drain-floor/r1/asset.glb"
+        },
+        {
+          "hash": "dca9febd5aa2469cc67772cb98af4897a5f393c91f1306109a5d795681614f73",
+          "path": "library/drain-floor/r1/record.json"
+        },
+        {
+          "hash": "b00d97e6a7500099d282f693ad3a098dc66148e9fdfbc7f8243f51680e61be23",
+          "path": "library/fitters-bench/r1/asset.glb"
+        },
+        {
+          "hash": "efe28c5e53b576ab2cebf205bae814f4a2f4b2b0343441908a78cec630b8d758",
+          "path": "library/fitters-bench/r1/record.json"
+        },
+        {
+          "hash": "b15a9935f18060993829e2e9ad3b70e93e360dc3f25e91581a8802a720571465",
+          "path": "library/fitters-bench/r2/asset.glb"
+        },
+        {
+          "hash": "607c8537c26c10d6fa4c4df2dec958bca5058bfe170c8f5ae64ac22d450b9d5a",
+          "path": "library/fitters-bench/r2/record.json"
+        },
+        {
+          "hash": "59894ff1c5532f1f7718176c9330aed59eadf08ecf18db0f1fd63ea6bbcb1c1a",
+          "path": "library/forge-wall/r1/asset.glb"
+        },
+        {
+          "hash": "284dbcd7c4cbaf425d4e8a1061d28b66772de0e43e83dd7dccd15b35c1670c9c",
+          "path": "library/forge-wall/r1/record.json"
+        },
+        {
+          "hash": "53112cd0056991edd8a08aaa2927b76ace838b22e73acf4a04a70b014d76bf8a",
+          "path": "library/forge-wall/r2/asset.glb"
+        },
+        {
+          "hash": "39afb42776b95c60951b9a5a9d9ec71de12d1ee5252d2b2706ec0c2a1174fb9d",
+          "path": "library/forge-wall/r2/record.json"
+        },
+        {
+          "hash": "819f0510a97dd70fbf71b0055a66d9161353f207c522ef6430d6864d67b9375c",
+          "path": "library/index.json"
+        },
+        {
+          "hash": "3c878d6aff128475316656c6f1d90ab2146aaa89cf5b307e884a04a9d8f059c5",
+          "path": "library/mooring-bollard/r1/asset.glb"
+        },
+        {
+          "hash": "25a180ec03633fd5067310497ae095f9e392795895175e9abc1324f5195f1545",
+          "path": "library/mooring-bollard/r1/record.json"
+        },
+        {
+          "hash": "f5e37c93aaf8dcf461a8725c77f46229904357aa3b596257d3e9b7e1f561f790",
+          "path": "library/oak-door/r1/asset.glb"
+        },
+        {
+          "hash": "846b848215bc42310ef88febac2332c00fcbd68baa8362a3ffb799611b4c082a",
+          "path": "library/oak-door/r1/record.json"
+        },
+        {
+          "hash": "dc4a28d4b1af15fe12e8b10b7a6387883c3aa2967c0180762f82633fcb560256",
+          "path": "library/oak-floor/r1/asset.glb"
+        },
+        {
+          "hash": "a47a8c890877d2ad58157985a5eb5bc37317aef2aedffa77263f84ec43882d54",
+          "path": "library/oak-floor/r1/record.json"
+        },
+        {
+          "hash": "6e9fe468c86b7ba435411928ec51e767110ee531d512dc505c9adf91aa0e5942",
+          "path": "library/oak-floor/r2/asset.glb"
+        },
+        {
+          "hash": "b1e732a4043e2f3ec1c982c012f737a12514f49c13b2f114ff8628f3e04fa7ee",
+          "path": "library/oak-floor/r2/record.json"
+        },
+        {
+          "hash": "3f2d0e4546af11ea75512a9c02e85854445f7e01ca4cf11573e7921da9ef140b",
+          "path": "library/pour-ladle/r1/asset.glb"
+        },
+        {
+          "hash": "6fe4a886447714511e88423ccd0815162a383983fa8b485fc9abdfcd84f86e58",
+          "path": "library/pour-ladle/r1/record.json"
+        },
+        {
+          "hash": "088e157ffbd33f7f9d3bfb5771492f6721909844381e21bd73f5ea2ba0df2ac9",
+          "path": "library/rail-post/r1/asset.glb"
+        },
+        {
+          "hash": "619f0e4e28eb68b8ff377dfc3b741690d7b8f6549236d30ffe80a0110fd387b8",
+          "path": "library/rail-post/r1/record.json"
+        },
+        {
+          "hash": "b306d6a20cdba90058b83f5c1e5d47824fddbfb75804fe2ebce648d08f3e3802",
+          "path": "library/shop-stool/r1/asset.glb"
+        },
+        {
+          "hash": "9f02a9b91bbc6ddd83e0d17502832be1ed5764d66223db25c6e994fbfe206237",
+          "path": "library/shop-stool/r1/record.json"
+        },
+        {
+          "hash": "b48303ebd626587573e61a1b3f9a5b3496725346cb4899ff2bb3ee6aa0890dee",
+          "path": "library/slate-floor/r1/asset.glb"
+        },
+        {
+          "hash": "9d70191b38008bcc901fc5e5a7cf7c0e3f0362e3118e83e20e370fd74783e581",
+          "path": "library/slate-floor/r1/record.json"
+        },
+        {
+          "hash": "4e09e79ef191b79b765d2d7696a85612bfc99872e0eb9eeba2af23cfb1681f27",
+          "path": "library/slate-floor/r2/asset.glb"
+        },
+        {
+          "hash": "3f35c6e68535aa0e542c4bd5ef8c732c8145651931916264f1de2d0af97a6e53",
+          "path": "library/slate-floor/r2/record.json"
+        },
+        {
+          "hash": "2477bdf053946c060b1119973606a34cd88ce2203cb2cc7c1ec19035e6c63e6d",
+          "path": "library/smith-anvil/r1/asset.glb"
+        },
+        {
+          "hash": "f2c0f5e2a759f7af0b5ed1c97cac6043dd438decf139b0a48b7dc439413db7cf",
+          "path": "library/smith-anvil/r1/record.json"
+        },
+        {
+          "hash": "4f138e3cf42980093d42cc66b1ee754ad67a4bfb76afc388779a909707230ad0",
+          "path": "library/sounding-bell/r1/asset.glb"
+        },
+        {
+          "hash": "584a73c911e866e9998cf6d0c57af510d2bd80b43ab2531b09f6c3c758cf83d7",
+          "path": "library/sounding-bell/r1/record.json"
+        },
+        {
+          "hash": "49e758e85d7ba5a49b12f36adbc11a8a78ad54c814cc8f861299d7c6d8db5ecb",
+          "path": "library/stone-stair/r1/asset.glb"
+        },
+        {
+          "hash": "5a0d2dc096b91a859e9117ca8ed181616227b53e112777a4cc7dbf574ababdf4",
+          "path": "library/stone-stair/r1/record.json"
+        },
+        {
+          "hash": "b421d9b3434a5fe63bd779fbb57fb3f4bd743046dcadc0014f77721d1b160c43",
+          "path": "library/tool-chest/r1/asset.glb"
+        },
+        {
+          "hash": "9a8ca973ba0acaff1a51da244cb561e4e0a552cd8e16869769030586e1c579d2",
+          "path": "library/tool-chest/r1/record.json"
+        },
+        {
+          "hash": "929894dcb3672cc7e51dd6285953f35e051a4bc76eef3b8269801faa673dc775",
+          "path": "library/vent-wall/r1/asset.glb"
+        },
+        {
+          "hash": "92317e16d3c31f98dde40dd87363ab053d625b18d3d3936bf1cccfa2a566673d",
+          "path": "library/vent-wall/r1/record.json"
+        },
+        {
+          "hash": "d66c171badc8bf3554b0ed3b398305f0aeb7d1330506cb5749f068b1ba5c40f0",
+          "path": "library/vent-wall/r2/asset.glb"
+        },
+        {
+          "hash": "2403aad855994f2f33de0c1d008f6e8876b8ed2271f8732196e24929fed13fff",
+          "path": "library/vent-wall/r2/record.json"
+        },
+        {
+          "hash": "9f4b04207b2f4f065bd120a3983e3554373326a2e45152b7e10254961094871d",
+          "path": "library/watch-lantern/r1/asset.glb"
+        },
+        {
+          "hash": "c0d4e43a92bb9af79edc1fabafa5c4838ddb218ecd125eaaca500a9cfa377503",
+          "path": "library/watch-lantern/r1/record.json"
+        },
+        {
+          "hash": "0b0dc0584225e1d2b559af5b37745a99b657de257139818c985c82cfb0f440fc",
+          "path": "library/water-cask/r1/asset.glb"
+        },
+        {
+          "hash": "8e4cad66e001205d34b5c984e1c630f864459ad0e9acacf592379178757a5b61",
+          "path": "library/water-cask/r1/record.json"
+        },
+        {
+          "hash": "4bab5b98d9685f728b926110f4ef617c9c3db582f0450a379d656335e53c65a6",
+          "path": "library/winding-drum/r1/asset.glb"
+        },
+        {
+          "hash": "c135128094a597cbd047a37a5260591ea73c2e066c78d6f3125583a175310a1b",
+          "path": "library/winding-drum/r1/record.json"
+        }
+      ],
+      "globs": [
+        "library/**"
+      ],
+      "importConfidence": "full",
+      "name": "library",
+      "origin": "authored",
+      "role": "data",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "path": "previews/.gdignore"
+        },
+        {
+          "hash": "938f0de38422eb32f3790ecfb5c87800d783ae119b6525168729c47795cbab40",
+          "path": "previews/088e157ffbd33f7f9d3bfb5771492f6721909844381e21bd73f5ea2ba0df2ac9.png"
+        },
+        {
+          "hash": "ebde7a2cf7ddb60fcb4cac1bf09b999932bc387582fae1ae78c7a3dde675c88e",
+          "path": "previews/0b0dc0584225e1d2b559af5b37745a99b657de257139818c985c82cfb0f440fc.png"
+        },
+        {
+          "hash": "f9e17dea21a09249e17ce27aa9a4e74d31dfe9e027955e55d536a538c6dc3366",
+          "path": "previews/0b6294f54c0847ae78989c4bca952de9a2fb46e12651364d6d60dd97c381ba23.png"
+        },
+        {
+          "hash": "93872cf8f98e4f5beca28b21a5ffc84fa838ec7d608379d6eda650a2bf1afd32",
+          "path": "previews/1db9de47c418073d8c6e99c9dd5a69afad3ce141e1c86c4716bfcdaf120c98f5.png"
+        },
+        {
+          "hash": "bc2f1c94fb2a5a84fca3875e2bbaf3107db058fd6425734bc6e971a917d0723a",
+          "path": "previews/2477bdf053946c060b1119973606a34cd88ce2203cb2cc7c1ec19035e6c63e6d.png"
+        },
+        {
+          "hash": "d92a81abd8b9276a8badd420a9d3ae20ccd5d5148f0d98a65291dc806e175333",
+          "path": "previews/3c878d6aff128475316656c6f1d90ab2146aaa89cf5b307e884a04a9d8f059c5.png"
+        },
+        {
+          "hash": "294a660f415f2206d07e21c274540dde43c003588c8923d29154f5d9404ceff6",
+          "path": "previews/3e96c9f727ffd40859593699f4c722b7e0b12a4a90797fb80917a5ab3faf8120.png"
+        },
+        {
+          "hash": "b22aec0c9c968c1b3497ed71a523d43b93dd3d8c11827905fc87413c2eb3bb71",
+          "path": "previews/3f2d0e4546af11ea75512a9c02e85854445f7e01ca4cf11573e7921da9ef140b.png"
+        },
+        {
+          "hash": "8700242efb7c915dd863cd9e18df6d4d3dc8cbc6a4aba06078cc9453fb5f3b9d",
+          "path": "previews/49e758e85d7ba5a49b12f36adbc11a8a78ad54c814cc8f861299d7c6d8db5ecb.png"
+        },
+        {
+          "hash": "ae3dc0ceef96b766dcd8cacb9caad64514aeb8eed6f037b2e28dd877b3b5dd49",
+          "path": "previews/4bab5b98d9685f728b926110f4ef617c9c3db582f0450a379d656335e53c65a6.png"
+        },
+        {
+          "hash": "37e711c6c640f658874424a336ab6a2d7a2007140c8826b451aa8b10e58fde22",
+          "path": "previews/4e09e79ef191b79b765d2d7696a85612bfc99872e0eb9eeba2af23cfb1681f27.png"
+        },
+        {
+          "hash": "dd9f33cfb5e43d6729d8eb22d0bd25ff95ca7831de628872249baad32d9ab8e3",
+          "path": "previews/4e50b3d15a70f83a67c39e16c9a74cb967e7c67d0bb39bb7a40317c9663c5148.png"
+        },
+        {
+          "hash": "2d1be4b9efd4b7f0113443dac8d20636b7407640cbae386a425f6fdb2df00613",
+          "path": "previews/4f138e3cf42980093d42cc66b1ee754ad67a4bfb76afc388779a909707230ad0.png"
+        },
+        {
+          "hash": "ab1b81dc3006a300fa3f0fe7a22d220ce81197d044bedcba8522853825df6131",
+          "path": "previews/53112cd0056991edd8a08aaa2927b76ace838b22e73acf4a04a70b014d76bf8a.png"
+        },
+        {
+          "hash": "26756d13283abbc85642e8f2b414fd81a62b40735318f1f58a5a11cd16e96f4f",
+          "path": "previews/59894ff1c5532f1f7718176c9330aed59eadf08ecf18db0f1fd63ea6bbcb1c1a.png"
+        },
+        {
+          "hash": "a87dec340c8f170c700aa4e8dfe0ae1703ffb4ba50cb77e836e05c945fafc5bd",
+          "path": "previews/6e9fe468c86b7ba435411928ec51e767110ee531d512dc505c9adf91aa0e5942.png"
+        },
+        {
+          "hash": "08f433b254a879c7485e3a867dd00f4c3c1b9ac2cddeb609f047e7cb3ce90665",
+          "path": "previews/929894dcb3672cc7e51dd6285953f35e051a4bc76eef3b8269801faa673dc775.png"
+        },
+        {
+          "hash": "78999baaa287cd8884b39c65a131b8dcbb77d13f050bbf4681015b5e37d69e08",
+          "path": "previews/99b2844b07e0e1cb37755878a0a0435e1fe79475b36ae80bf4a327378f7fb172.png"
+        },
+        {
+          "hash": "01700a9faef8512a0fc4c6f67c923f1ef9fb9359e5d91302762d63b9b9dab411",
+          "path": "previews/9f4b04207b2f4f065bd120a3983e3554373326a2e45152b7e10254961094871d.png"
+        },
+        {
+          "hash": "29a083a95f46f23428a7611145c2f0b41708a40f6dc9cb2ff1a4f3cd4fa173b1",
+          "path": "previews/a67106ab3c4e425f361edfc971b97794497edd2206ceed319aea74fc0020454f.png"
+        },
+        {
+          "hash": "e81de082b2df207a3a64b1f71a9586b290b32e7958fd9712816d590c3ba03bc2",
+          "path": "previews/b00d97e6a7500099d282f693ad3a098dc66148e9fdfbc7f8243f51680e61be23.png"
+        },
+        {
+          "hash": "eb8636200f9672061fee19ce73181b63e7f0355e2c659a2b5f0aaa99a6540ad6",
+          "path": "previews/b15a9935f18060993829e2e9ad3b70e93e360dc3f25e91581a8802a720571465.png"
+        },
+        {
+          "hash": "08ada9a81f3f61f7609b80f282788b3224b78a363dd5785f903f9134532d08b2",
+          "path": "previews/b306d6a20cdba90058b83f5c1e5d47824fddbfb75804fe2ebce648d08f3e3802.png"
+        },
+        {
+          "hash": "bfa8357823180ebfce0f18955ca3fca2b15af5258ed5a969d2a9bc25d5c3ab78",
+          "path": "previews/b421d9b3434a5fe63bd779fbb57fb3f4bd743046dcadc0014f77721d1b160c43.png"
+        },
+        {
+          "hash": "071d0f96af5084429ed54582a699002bdc124a61152af4c68cd54faf765a5da9",
+          "path": "previews/b48303ebd626587573e61a1b3f9a5b3496725346cb4899ff2bb3ee6aa0890dee.png"
+        },
+        {
+          "hash": "428750ab076b5bab07a8b5063089164777f4d3f71b22a777ce277958269831a5",
+          "path": "previews/b8c1c01c7c1fc9891bd01561975bef7a268cde71a15fd66c541252390430cb1b.png"
+        },
+        {
+          "hash": "abd3b82f5c22e7a490d31b1e5902adce4c486e5b68ec1beef03eabd83f1e877d",
+          "path": "previews/change-level-set.png"
+        },
+        {
+          "hash": "2ada20ea67f22b3a8da264509ef4ca28063dbbf311a8d85eab2a8110deda1154",
+          "path": "previews/check-delivery-set.png"
+        },
+        {
+          "hash": "ad001d1605910d2d0dd7c49e92605dfbadcaa1726e1b674b84b16eecf93c9d4d",
+          "path": "previews/clamp-work-set.png"
+        },
+        {
+          "hash": "82bda2f7bcf44c832db38dc7108a7ea8bc44e6a72cece53df1135605a7fcf94e",
+          "path": "previews/close-passage-set.png"
+        },
+        {
+          "hash": "e03a7921be82d813e05a4e4c9f920dfbc389aef9a893cc73d22a1ab3229908de",
+          "path": "previews/cross-gap-set.png"
+        },
+        {
+          "hash": "fe70340fc4edd721309a22adcd4a83e4f077ba4ec5ab4aaecfbb5c524931aadd",
+          "path": "previews/d66c171badc8bf3554b0ed3b398305f0aeb7d1330506cb5749f068b1ba5c40f0.png"
+        },
+        {
+          "hash": "6e31ff5ac2f0a90e2fab3ee929293afcf1071b1ebee14eb557c125c10a7043a6",
+          "path": "previews/dc4a28d4b1af15fe12e8b10b7a6387883c3aa2967c0180762f82633fcb560256.png"
+        },
+        {
+          "hash": "78999baaa287cd8884b39c65a131b8dcbb77d13f050bbf4681015b5e37d69e08",
+          "path": "previews/drain-water-set.png"
+        },
+        {
+          "hash": "dfca8506f9a43f1fe97ecfda5d6efe7cec0b209890d54535c83b6e799b6b2732",
+          "path": "previews/ed81e9c156934bfa1957316b71e1bf6ad846e7b2ca8f5afdd1db13cc62298ef5.png"
+        },
+        {
+          "hash": "017afddc65c1ced13a9f8df823d90f3ec6c12cc5d482a9e583fd47bcf19d5876",
+          "path": "previews/enclose-bay-set.png"
+        },
+        {
+          "hash": "fb1e06d6be5375fba913bc99bd74f779060c1cca561df6532373cc46b8fb97c5",
+          "path": "previews/f5e37c93aaf8dcf461a8725c77f46229904357aa3b596257d3e9b7e1f561f790.png"
+        },
+        {
+          "hash": "9e031c3e78d2dce7b98c2d3f4fc63da3f05464c0882aa95ba7ddd7da02cf521d",
+          "path": "previews/f8b0b7efe4976ff6d5578295c43367ab169e1c06e848f41607e597c0b225b4ec.png"
+        },
+        {
+          "hash": "8a918dd18d4d47cbe48c3d4dea2ff6954e709cd122f763cdcdcfdccefb841beb",
+          "path": "previews/guard-corner-set.png"
+        },
+        {
+          "hash": "6a3aca5a387d51caab67f1e80242f8e19cf9966bd43e2229e85de5923dab7511",
+          "path": "previews/guard-edge-set.png"
+        },
+        {
+          "hash": "e6351e30ab15ddf3de711f9e965d7268a6b0f325c13ecd509cfe784f6b26dadc",
+          "path": "previews/guard-long-edge-set.png"
+        },
+        {
+          "hash": "a9dc3207884a8ab7d2595da2a7a399976703bd23d27a6cb825a56fd15b9808d2",
+          "path": "previews/haul-load-set.png"
+        },
+        {
+          "hash": "a87dec340c8f170c700aa4e8dfe0ae1703ffb4ba50cb77e836e05c945fafc5bd",
+          "path": "previews/lay-boards-set.png"
+        },
+        {
+          "hash": "3987e1d34f0a2edb71fed9d42b6b46b91e56faa71f5fc6ab9014e5f16534edd3",
+          "path": "previews/light-bench-set.png"
+        },
+        {
+          "hash": "0106ac7a6b8f8d5dc4534377ccba820f11b7dc44749649b375727801d33e35f1",
+          "path": "previews/light-path-set.png"
+        },
+        {
+          "hash": "a060695b3b2666c225eb94d4e7ea1bc21a472c01ba12eceed744fd987c516390",
+          "path": "previews/mark-entry-set.png"
+        },
+        {
+          "hash": "44f2dea9b401bdde70cab6ada25f6be9af6a0250f66f1668ccdbb31033f84e0d",
+          "path": "previews/moor-boat-set.png"
+        },
+        {
+          "hash": "a53e4b0158d759b9d31453b3c7e493b7ea7cda12d90e8854785c856a52d16bd0",
+          "path": "previews/night-repairs-set.png"
+        },
+        {
+          "hash": "1284588767be1dd0bb31f6b09d4e7aa0c84da1a72328387713b87a2a132cd2b6",
+          "path": "previews/open-passage-set.png"
+        },
+        {
+          "hash": "51a548fa0bc753a3278b2e4f1a392840c263a281540e4eff6faebb0057310f94",
+          "path": "previews/pave-floor-set.png"
+        },
+        {
+          "hash": "66c3352644c3ff3c655ad1281b027b4509debdd14410283f4777e173503838f1",
+          "path": "previews/pour-metal-set.png"
+        },
+        {
+          "hash": "08ada9a81f3f61f7609b80f282788b3224b78a363dd5785f903f9134532d08b2",
+          "path": "previews/provide-seat-set.png"
+        },
+        {
+          "hash": "16ee576364a58d0ecd37e5ec0fb66914015351d7e112e50e3e07a7e079df37e7",
+          "path": "previews/river-ward.png"
+        },
+        {
+          "hash": "218d2dbdc0ca4202bae0f84bf55425aa7dbf451969a6c94ef85a60f995c844f9",
+          "path": "previews/shape-metal-set.png"
+        },
+        {
+          "hash": "52a30a71bd657015f4bfbd6432667591143a6952c37feb4d9179bf153a1df3b1",
+          "path": "previews/signal-harbor-set.png"
+        },
+        {
+          "hash": "8144d7506e6b2e5ebfe1b989fc0b9ada6e983788af0b443033ebedee43d37e15",
+          "path": "previews/sound-alarm-set.png"
+        },
+        {
+          "hash": "3b58c4e1ff70fad39621e6ab3c92702e55001b7a4407e5739fc91a48734ba231",
+          "path": "previews/stack-cargo-set.png"
+        },
+        {
+          "hash": "8e4fa754b81611a62732bcdd68dce98e329e208025d5dd19972a5cad2617b5e5",
+          "path": "previews/stage-cargo-set.png"
+        },
+        {
+          "hash": "65d7cf41c1761f7158b160484af5b62429c9c83165e72536bb8868cea57e6484",
+          "path": "previews/store-tools-set.png"
+        },
+        {
+          "hash": "ebde7a2cf7ddb60fcb4cac1bf09b999932bc387582fae1ae78c7a3dde675c88e",
+          "path": "previews/store-water-set.png"
+        },
+        {
+          "hash": "428750ab076b5bab07a8b5063089164777f4d3f71b22a777ce277958269831a5",
+          "path": "previews/support-bell-set.png"
+        },
+        {
+          "hash": "e08d219db4043d90bd7448992d34f7e9563cf2d139cbffdc38f4fadb3b1d0cc8",
+          "path": "previews/vent-heat-set.png"
+        }
+      ],
+      "globs": [
+        "previews/**"
+      ],
+      "importConfidence": "full",
+      "name": "previews",
+      "origin": "authored",
+      "role": "data",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 9,
+      "dynamicSpawns": 1,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 4,
+      "entryPoints": [
+        "supply.mjs"
+      ],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "7e505a5118f56c631f2d49f87ebae96ce8411f257a71019f6ca5fe545a8cd682",
+          "path": ".gitattributes"
+        },
+        {
+          "hash": "f5c706b9f6f3d2944bad792ff01cd7ba498da9cbf965dfdfeca214943df6375f",
+          "path": ".gitignore"
+        },
+        {
+          "hash": "878b5dd39a9f609e164702bf807444b32bbfba12a8bfec306c2f468660d541b8",
+          "path": "ART.md"
+        },
+        {
+          "hash": "bf559f5d6826f0b35e11914d2dbd831eb8be170d94875f85e4b251fcb8fe9509",
+          "path": "CHANGELOG.md"
+        },
+        {
+          "hash": "d348ac94790d0d5205b08734977b9a49fcbc43064b0665e7360039c2af4c23fa",
+          "path": "HANDBOOK.md"
+        },
+        {
+          "hash": "464ef434f6f405964700a988054233fd469128c631e60c8568fea316a8f5782f",
+          "path": "LICENSE"
+        },
+        {
+          "hash": "d1d2df503318226b611a30a58134623453e82763fab0b5d45a02e8f96ad03b11",
+          "path": "README.es.md"
+        },
+        {
+          "hash": "0188e055a9d3a1fa3bf29188b9a9e49317236907270382b50f2ddc38a961d288",
+          "path": "README.fr.md"
+        },
+        {
+          "hash": "742864c813761f125634b1a7331bd24fdfe893bf368bc5b524888431d7fd5121",
+          "path": "README.hi.md"
+        },
+        {
+          "hash": "61222b1ed7be1ca1a36814f8cb2f2f38d8f5a20fbf53bb576521540b1e84189e",
+          "path": "README.it.md"
+        },
+        {
+          "hash": "d35e3fb2590b40445cd1704e33a64196ea617f33ee8dbb93fc4588d4369e8abb",
+          "path": "README.ja.md"
+        },
+        {
+          "hash": "da84c9cf778d4a482883ac6523d8b1b94fb55c744930a2b8ccaef337d2314e22",
+          "path": "README.md"
+        },
+        {
+          "hash": "b68e1c54caeb4a8dd568f4a34d3252bd3e105208deed2a88c4c669751e6e7620",
+          "path": "README.pt-BR.md"
+        },
+        {
+          "hash": "2bb73f1add8c9f511a2188e19c1f3170c24c34e030c8db65e5568a217a5dcaed",
+          "path": "README.zh.md"
+        },
+        {
+          "hash": "f789c0fde920d7cac3b134cba0b8ce613389a2a288b8fd3ceb46666a55b18a13",
+          "path": "SCORECARD.md"
+        },
+        {
+          "hash": "b7686eff86c0492d97477dae7e13485a34fe105aab32dcb340eeaf9ccd5a14f4",
+          "path": "SECURITY.md"
+        },
+        {
+          "hash": "9ddaea82d6ce2ece6eeb3bcfb55ef0c69cfed3cce4e04c572459b8d0c3abf3b8",
+          "path": "SHIP_GATE.md"
+        },
+        {
+          "hash": "20a1d0e4b81bfdeb35e211de5ac7a5b2e86d8eb508b463ab2440f61708d8b75e",
+          "path": "index.html"
+        },
+        {
+          "hash": "2fc61c189adaa39dadd729bc4811168a56f57513c08e051d1f21d4755abd9745",
+          "path": "package-lock.json"
+        },
+        {
+          "hash": "23b1c35d838baef00d43bfe84067630ca83fc8c92bca2a90bd09fc084db265fe",
+          "path": "package.json"
+        },
+        {
+          "hash": "ad3125b87ea48bb48a0053bf5a7e6a3f84dcb58d49541d1b5df68ae1f2e15486",
+          "path": "project.godot"
+        },
+        {
+          "entry": "main",
+          "entryRule": 1,
+          "exports": [
+            "main"
+          ],
+          "failurePaths": [
+            {
+              "in": "main",
+              "kind": "throw",
+              "line": 121
+            }
+          ],
+          "hash": "349df9782116c771484d9c8c49d6041452d7ac7591bf6bddcdd278a2d6edf101",
+          "importsFiles": [
+            "kit/intent.mjs",
+            "kit/river.mjs",
+            "lib/library.mjs",
+            "lib/model.mjs"
+          ],
+          "path": "supply.mjs",
+          "sequences": [
+            {
+              "calls": [
+                {
+                  "line": 31,
+                  "name": "key",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  }
+                },
+                {
+                  "line": 31,
+                  "name": "folder",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  }
+                }
+              ],
+              "exported": false,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "pages"
+            },
+            {
+              "calls": [
+                {
+                  "line": 42,
+                  "name": "catalog",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  }
+                },
+                {
+                  "line": 43,
+                  "name": "assemblies",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  }
+                },
+                {
+                  "line": 43,
+                  "name": "tasks",
+                  "passed": true,
+                  "target": {
+                    "file": "kit/intent.mjs"
+                  }
+                },
+                {
+                  "line": 44,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 45,
+                  "name": "json",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  }
+                },
+                {
+                  "line": 31,
+                  "name": "key",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  },
+                  "via": "pages"
+                },
+                {
+                  "line": 31,
+                  "name": "folder",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  },
+                  "via": "pages"
+                },
+                {
+                  "line": 48,
+                  "name": "json",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  }
+                },
+                {
+                  "line": 49,
+                  "name": "newest",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  }
+                }
+              ],
+              "exported": false,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "refresh"
+            },
+            {
+              "calls": [
+                {
+                  "branch": "cmd==='river'",
+                  "inner": [
+                    {
+                      "line": 18,
+                      "name": "architecture",
+                      "target": {
+                        "file": "kit/architecture.mjs"
+                      }
+                    },
+                    {
+                      "line": 19,
+                      "name": "fittings",
+                      "target": {
+                        "file": "kit/fittings.mjs"
+                      }
+                    },
+                    {
+                      "line": 20,
+                      "name": "foundry",
+                      "target": {
+                        "file": "kit/foundry.mjs"
+                      }
+                    },
+                    {
+                      "line": 21,
+                      "name": "workshop",
+                      "target": {
+                        "file": "kit/workshop.mjs"
+                      }
+                    }
+                  ],
+                  "line": 58,
+                  "name": "riverKit",
+                  "target": {
+                    "file": "kit/river.mjs"
+                  }
+                },
+                {
+                  "branch": "cmd==='river'",
+                  "line": 59,
+                  "name": "has",
+                  "target": {
+                    "file": "kit/intent.mjs"
+                  }
+                },
+                {
+                  "branch": "cmd==='river'",
+                  "inner": [
+                    {
+                      "line": 89,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 14,
+                      "name": "vector",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "local"
+                    },
+                    {
+                      "line": 21,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 45,
+                      "name": "inspect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 45,
+                      "name": "digest",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 94,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    }
+                  ],
+                  "line": 60,
+                  "name": "register",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  }
+                },
+                {
+                  "branch": "cmd==='river'",
+                  "inner": [
+                    {
+                      "line": 69,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "folders"
+                    },
+                    {
+                      "line": 14,
+                      "name": "vector",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "local"
+                    },
+                    {
+                      "line": 21,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 45,
+                      "name": "inspect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 45,
+                      "name": "digest",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 82,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    }
+                  ],
+                  "line": 42,
+                  "name": "catalog",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  },
+                  "via": "refresh"
+                },
+                {
+                  "branch": "cmd==='river'",
+                  "inner": [
+                    {
+                      "line": 146,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 14,
+                      "name": "vector",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "local"
+                    },
+                    {
+                      "line": 150,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    }
+                  ],
+                  "line": 43,
+                  "name": "assemblies",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  },
+                  "via": "refresh"
+                },
+                {
+                  "branch": "cmd==='river'",
+                  "line": 43,
+                  "name": "tasks",
+                  "passed": true,
+                  "target": {
+                    "file": "kit/intent.mjs"
+                  },
+                  "via": "refresh"
+                },
+                {
+                  "branch": "cmd==='river'",
+                  "line": 44,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "refresh"
+                },
+                {
+                  "branch": "cmd==='river'",
+                  "line": 45,
+                  "name": "json",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  },
+                  "via": "refresh"
+                },
+                {
+                  "branch": "cmd==='river'",
+                  "line": 31,
+                  "name": "key",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  },
+                  "via": "pages"
+                },
+                {
+                  "branch": "cmd==='river'",
+                  "line": 31,
+                  "name": "folder",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  },
+                  "via": "pages"
+                },
+                {
+                  "branch": "cmd==='river'",
+                  "line": 48,
+                  "name": "json",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  },
+                  "via": "refresh"
+                },
+                {
+                  "branch": "cmd==='river'",
+                  "line": 49,
+                  "name": "newest",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  },
+                  "via": "refresh"
+                },
+                {
+                  "branch": "cmd==='import' && args.length===1",
+                  "inner": [
+                    {
+                      "line": 63,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    }
+                  ],
+                  "line": 64,
+                  "name": "manifest",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  }
+                },
+                {
+                  "branch": "cmd==='import' && args.length===1",
+                  "inner": [
+                    {
+                      "line": 89,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 14,
+                      "name": "vector",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "local"
+                    },
+                    {
+                      "line": 21,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 45,
+                      "name": "inspect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 45,
+                      "name": "digest",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 94,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    }
+                  ],
+                  "line": 64,
+                  "name": "register",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  }
+                },
+                {
+                  "branch": "cmd==='find'",
+                  "line": 69,
+                  "name": "findTasks",
+                  "target": {
+                    "file": "kit/intent.mjs"
+                  }
+                },
+                {
+                  "branch": "cmd==='pack' && (args.length===2 || (args[0]==='--task' && …",
+                  "line": 75,
+                  "name": "find",
+                  "target": {
+                    "file": "kit/intent.mjs"
+                  }
+                },
+                {
+                  "branch": "cmd==='pack' && (args.length===2 || (args[0]==='--task' && …",
+                  "line": 75,
+                  "name": "read",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  }
+                },
+                {
+                  "branch": "cmd==='pack' && (args.length===2 || (args[0]==='--task' && …",
+                  "line": 76,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "branch": "cmd==='pack' && (args.length===2 || (args[0]==='--task' && …",
+                  "inner": [
+                    {
+                      "line": 158,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 14,
+                      "name": "vector",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "local"
+                    },
+                    {
+                      "line": 21,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 45,
+                      "name": "inspect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 45,
+                      "name": "digest",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 82,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "catalog"
+                    },
+                    {
+                      "line": 166,
+                      "name": "digest",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "add"
+                    },
+                    {
+                      "line": 146,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "assemblies"
+                    },
+                    {
+                      "line": 176,
+                      "name": "digest",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 176,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    }
+                  ],
+                  "line": 77,
+                  "name": "pack",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  }
+                },
+                {
+                  "branch": "cmd==='pack' && (args.length===2 || (args[0]==='--task' && …",
+                  "line": 77,
+                  "name": "tasks",
+                  "passed": true,
+                  "target": {
+                    "file": "kit/intent.mjs"
+                  }
+                },
+                {
+                  "branch": "cmd==='bake' && args.length===2",
+                  "inner": [
+                    {
+                      "line": 191,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 200,
+                      "name": "digest",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 200,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 14,
+                      "name": "vector",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "local"
+                    },
+                    {
+                      "line": 21,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 45,
+                      "name": "inspect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 45,
+                      "name": "digest",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 82,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "catalog"
+                    },
+                    {
+                      "line": 207,
+                      "name": "digest",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 207,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    }
+                  ],
+                  "line": 81,
+                  "name": "verifyPack",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  }
+                },
+                {
+                  "branch": "cmd==='bake' && args.length===2",
+                  "line": 82,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "branch": "cmd==='verify' && args.length===1",
+                  "inner": [
+                    {
+                      "line": 191,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 200,
+                      "name": "digest",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 200,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 14,
+                      "name": "vector",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "local"
+                    },
+                    {
+                      "line": 21,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 45,
+                      "name": "inspect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 45,
+                      "name": "digest",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 82,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "catalog"
+                    },
+                    {
+                      "line": 207,
+                      "name": "digest",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 207,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    }
+                  ],
+                  "line": 90,
+                  "name": "verifyPack",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  }
+                },
+                {
+                  "inner": [
+                    {
+                      "line": 69,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "folders"
+                    },
+                    {
+                      "line": 14,
+                      "name": "vector",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "local"
+                    },
+                    {
+                      "line": 21,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 45,
+                      "name": "inspect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 45,
+                      "name": "digest",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
+                    },
+                    {
+                      "line": 82,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    }
+                  ],
+                  "line": 91,
+                  "name": "catalog",
+                  "target": {
+                    "file": "lib/library.mjs"
+                  }
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": true,
+              "isDefaultExport": false,
+              "name": "main",
+              "truncated": true
+            }
+          ]
+        },
+        {
+          "hash": "96c7d74f66ded6938744adeaa86cf5b8dd1a97e3c2054f6aea67f38b83b23b31",
+          "path": "verify.sh"
+        }
+      ],
+      "globs": [
+        "*"
+      ],
+      "importConfidence": "full",
+      "name": "root",
+      "origin": "authored",
+      "outsidePlaces": [
+        {
+          "reads": 1,
+          "where": [
+            "caller"
+          ],
+          "writes": 0
+        },
+        {
+          "reads": 1,
+          "where": [
+            "cwd:godot/"
+          ],
+          "writes": 0
+        },
+        {
+          "reads": 1,
+          "where": [
+            "cwd:index.html"
+          ],
+          "writes": 0
+        },
+        {
+          "reads": 1,
+          "where": [
+            "cwd:kit/"
+          ],
+          "writes": 0
+        },
+        {
+          "reads": 1,
+          "where": [
+            "cwd:library"
+          ],
+          "writes": 0
+        },
+        {
+          "reads": 2,
+          "where": [
+            "cwd:library/"
+          ],
+          "writes": 0
+        },
+        {
+          "reads": 1,
+          "where": [
+            "cwd:previews"
+          ],
+          "writes": 0
+        },
+        {
+          "reads": 2,
+          "where": [
+            "cwd:web/"
+          ],
+          "writes": 0
+        }
+      ],
+      "outsideReads": 10,
+      "role": "config",
+      "testRunners": [
+        "node --test"
+      ],
+      "testedBy": 2,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 2,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "entry": "run",
+          "entryRule": 1,
+          "hash": "73937be8ce0e0a8463a3da3f4534ebd03043be0d21b314a0444061c628897536",
+          "names": [
+            "supply.mjs"
+          ],
+          "path": "scripts/smoke.mjs",
+          "sequences": []
+        }
+      ],
+      "globs": [
+        "scripts/**"
+      ],
+      "importConfidence": "full",
+      "name": "scripts",
+      "origin": "authored",
+      "outsidePlaces": [
+        {
+          "reads": 1,
+          "where": [
+            "temp"
+          ],
+          "writes": 1
+        }
+      ],
+      "outsideReads": 1,
+      "outsideWrites": 1,
+      "role": "code",
+      "testedBy": 0,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 1,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "29600f48324298fa295347612c205bb556c87e9a2d18b919daade2fd9cd7accf",
+          "importNames": [
+            {
+              "form": "import",
+              "line": 2,
+              "names": [
+                {
+                  "name": "defineConfig"
+                }
+              ],
+              "purl": "pkg:npm/astro",
+              "specifier": "astro/config",
+              "typeOnly": false
+            },
+            {
+              "form": "import",
+              "line": 3,
+              "names": [
+                {
+                  "name": "default"
+                }
+              ],
+              "purl": "pkg:npm/%40astrojs/starlight",
+              "specifier": "@astrojs/starlight",
+              "typeOnly": false
+            },
+            {
+              "form": "import",
+              "line": 4,
+              "names": [
+                {
+                  "name": "default"
+                }
+              ],
+              "purl": "pkg:npm/%40tailwindcss/vite",
+              "specifier": "@tailwindcss/vite",
+              "typeOnly": false
+            }
+          ],
+          "packages": [
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40astrojs/starlight"
+            },
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40tailwindcss/vite"
+            },
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/astro"
+            }
+          ],
+          "path": "site/astro.config.mjs"
+        },
+        {
+          "hash": "be7213c5208b0be7ed96dcb517829da3e509bc277adf6d8f7308855a9ec10d51",
+          "path": "site/catalog-files.json"
+        },
+        {
+          "entry": "stageCatalog",
+          "entryRule": 1,
+          "exports": [
+            "stageCatalog"
+          ],
+          "hash": "0d219fcf867f44001f4d6dfd917463d4bb129e44a740057c75618d3ca9a8494f",
+          "path": "site/catalog.mjs",
+          "sequences": []
+        },
+        {
+          "hash": "ddf6a9ca6397cf4e76678d92f8baa9110d1c0510aeebbdf0a059c19f9f5b595b",
+          "path": "site/package-lock.json"
+        },
+        {
+          "hash": "886d5fde95c456d5a8ed805becb3fbf2851bc40699e8ed15ff29de6b5ddb2e4a",
+          "path": "site/package.json"
+        },
+        {
+          "hash": "f8adc21b15ddf030234ba638cfce68081f37df70e644e62bd0f5f85fa71a57fa",
+          "path": "site/public/favicon.svg"
+        },
+        {
+          "hash": "82bda2f7bcf44c832db38dc7108a7ea8bc44e6a72cece53df1135605a7fcf94e",
+          "path": "site/public/media/close-passage.png"
+        },
+        {
+          "hash": "16ee576364a58d0ecd37e5ec0fb66914015351d7e112e50e3e07a7e079df37e7",
+          "path": "site/public/media/combined.png"
+        },
+        {
+          "hash": "5ca678350c7a080bf17984683cf0125ce9eaffbc72f064da16586f213beb4dc9",
+          "path": "site/public/media/icon.png"
+        },
+        {
+          "hash": "a53e4b0158d759b9d31453b3c7e493b7ea7cda12d90e8854785c856a52d16bd0",
+          "path": "site/public/media/night-repairs.png"
+        },
+        {
+          "hash": "154f62774d90e71875002e7e1b8b876cf3efdfdd612736d346936c71488920e4",
+          "path": "site/public/media/original.png"
+        },
+        {
+          "hash": "8144d7506e6b2e5ebfe1b989fc0b9ada6e983788af0b443033ebedee43d37e15",
+          "path": "site/public/media/sound-alarm.png"
+        },
+        {
+          "hash": "5ca678350c7a080bf17984683cf0125ce9eaffbc72f064da16586f213beb4dc9",
+          "path": "site/src/assets/logo.png"
+        },
+        {
+          "hash": "c99fcb2deb18aefc10f5dea9998860b9647d00f8664789de57856de4b98a22b7",
+          "importNames": [
+            {
+              "form": "import",
+              "line": 10,
+              "names": [
+                {
+                  "name": "default"
+                }
+              ],
+              "purl": "pkg:npm/%40astrojs/starlight",
+              "specifier": "@astrojs/starlight/components/MarkdownContent.astro",
+              "typeOnly": false
+            },
+            {
+              "form": "import",
+              "line": 11,
+              "names": [
+                {
+                  "name": "wrapAccessibleTablesHtml"
+                }
+              ],
+              "purl": "pkg:npm/%40mcptoolshop/site-theme",
+              "specifier": "@mcptoolshop/site-theme/accessible-tables",
+              "typeOnly": false
+            }
+          ],
+          "packages": [
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40astrojs/starlight"
+            },
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40mcptoolshop/site-theme"
+            }
+          ],
+          "path": "site/src/components/MarkdownContent.astro"
+        },
+        {
+          "hash": "162d4923bfef0a7becac195418ada3878b4865cd056379cae5b3e90323ff6d85",
+          "importNames": [
+            {
+              "form": "import",
+              "line": 11,
+              "names": [
+                {
+                  "name": "default"
+                }
+              ],
+              "purl": "pkg:npm/%40astrojs/starlight",
+              "specifier": "@astrojs/starlight/components/Search.astro",
+              "typeOnly": false
+            }
+          ],
+          "packages": [
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40astrojs/starlight"
+            }
+          ],
+          "path": "site/src/components/Search.astro"
+        },
+        {
+          "constantOnly": true,
+          "hash": "4bf1693343e151500b8d8d89ca11ececfc2d765ff643a3e051fe9352cab5e2e0",
+          "importNames": [
+            {
+              "form": "import",
+              "line": 2,
+              "names": [
+                {
+                  "name": "docsLoader"
+                },
+                {
+                  "name": "i18nLoader"
+                }
+              ],
+              "purl": "pkg:npm/%40astrojs/starlight",
+              "specifier": "@astrojs/starlight/loaders",
+              "typeOnly": false
+            },
+            {
+              "form": "import",
+              "line": 3,
+              "names": [
+                {
+                  "name": "docsSchema"
+                },
+                {
+                  "name": "i18nSchema"
+                }
+              ],
+              "purl": "pkg:npm/%40astrojs/starlight",
+              "specifier": "@astrojs/starlight/schema",
+              "typeOnly": false
+            }
+          ],
+          "packages": [
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40astrojs/starlight"
+            }
+          ],
+          "path": "site/src/content.config.ts"
+        },
+        {
+          "hash": "0e3b803ac0352cdeb8ddc863f5823b3b0a8e3ae04224b03d4fbcf3a5a2d7d748",
+          "path": "site/src/content/docs/handbook/getting-started.md"
+        },
+        {
+          "hash": "791689d9d80d19fd71154ece4989e80590e79a9b805f6a3731500abde433a040",
+          "path": "site/src/content/docs/handbook/index.md"
+        },
+        {
+          "hash": "ea9e8f4acdcd7b21bac8e08ca0a0a65f35aacfeaa12ca08d3196fc83a4a40bc8",
+          "path": "site/src/content/docs/handbook/reference.md"
+        },
+        {
+          "hash": "1d99e7508813eb2eeb235e2c69964af151f3efebf8a5dfb47dbd2250ae5f53ad",
+          "path": "site/src/content/i18n/en.json"
+        },
+        {
+          "hash": "788ea1f3f16be72e86467206b2128eaaf47e74058214f48d4a28a68000afcae2",
+          "importOrder": [
+            "site/src/styles/showcase.css",
+            "site/src/site-config.ts"
+          ],
+          "importsFiles": [
+            "site/src/site-config.ts",
+            "site/src/styles/showcase.css"
+          ],
+          "path": "site/src/pages/index.astro"
+        },
+        {
+          "constantOnly": true,
+          "hash": "9d4ce0d1b867819c68b9c7a8a0cf79e19bc469cdbe9175edd78a2c19fea5a340",
+          "importNames": [
+            {
+              "form": "import",
+              "line": 1,
+              "names": [
+                {
+                  "name": "SiteConfig",
+                  "type": true
+                }
+              ],
+              "purl": "pkg:npm/%40mcptoolshop/site-theme",
+              "specifier": "@mcptoolshop/site-theme",
+              "typeOnly": true
+            }
+          ],
+          "packages": [
+            {
+              "manifest": "site/package.json",
+              "purl": "pkg:npm/%40mcptoolshop/site-theme"
+            }
+          ],
+          "path": "site/src/site-config.ts"
+        },
+        {
+          "hash": "29ee8df91833e694bdba973126b34a6177de4cf01dab6d9ef7d3126e8e2b67fb",
+          "path": "site/src/styles/global.css"
+        },
+        {
+          "hash": "9b725bde03ed8876d7b4031dce517e422ac54a469e33794678c66701ae565de0",
+          "path": "site/src/styles/showcase.css"
+        },
+        {
+          "hash": "81419fd21ce70e9153e7f2e373e39ad56f043f821fd4ea8084e2d2a1c0235445",
+          "path": "site/src/styles/starlight-custom.css"
+        },
+        {
+          "hash": "b5b0a5b04a14cddd7713c5e1c82e86c79c17c2f86b170e26e9b170b3d5e01cd9",
+          "path": "site/tsconfig.json"
+        }
+      ],
+      "globs": [
+        "site/**"
+      ],
+      "importConfidence": "full",
+      "name": "site",
+      "origin": "authored",
+      "role": "site",
+      "testRunners": [
+        "node --test"
+      ],
+      "testedBy": 1,
+      "unresolvedSites": 0
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "2af56a1a05da393af08f4241c4ad48ba6d4855c4b816bcaaba6172ce06fc5c0d",
+          "importsFiles": [
+            "site/catalog.mjs"
+          ],
+          "names": [
+            "web/shelf.js"
+          ],
+          "path": "test/catalog.test.mjs",
+          "testFramework": "node --test"
+        },
+        {
+          "hash": "d86806ba15872dc0da52745ed78eeede646aa184e75b3f3d771c1ee6b1f5e25e",
+          "importsFiles": [
+            "supply.mjs"
+          ],
+          "path": "test/cli.test.mjs",
+          "testFramework": "node --test"
+        },
+        {
+          "hash": "6ade5de2d152eb8598b61f66dac5e70b090091a54586ae49823bc87274eaef9a",
+          "importOrder": [
+            "lib/library.mjs",
+            "lib/model.mjs",
+            "kit/river.mjs",
+            "kit/intent.mjs",
+            "supply.mjs"
+          ],
+          "importsFiles": [
+            "kit/intent.mjs",
+            "kit/river.mjs",
+            "lib/library.mjs",
+            "lib/model.mjs",
+            "supply.mjs"
+          ],
+          "names": [
+            "godot/supply.gd"
+          ],
+          "path": "test/combined.test.mjs",
+          "spawns": [
+            "supply.mjs"
+          ],
+          "testFramework": "node --test"
+        },
+        {
+          "hash": "16042414c8557a71f97c5319c5dbc7f32cbbc3d62c571c5965227da49b2d5438",
+          "importOrder": [
+            "lib/library.mjs",
+            "kit/intent.mjs"
+          ],
+          "importsFiles": [
+            "kit/intent.mjs",
+            "lib/library.mjs"
+          ],
+          "names": [
+            "godot/supply.gd"
+          ],
+          "path": "test/intent.test.mjs",
+          "testFramework": "node --test"
+        },
+        {
+          "hash": "41587c12a1ebbdd3f4c64c7eb0ad9d91b6b303082a9ce8ce9e10293f6ced646c",
+          "importOrder": [
+            "lib/library.mjs",
+            "lib/model.mjs",
+            "kit/river.mjs"
+          ],
+          "importsFiles": [
+            "kit/river.mjs",
+            "lib/library.mjs",
+            "lib/model.mjs"
+          ],
+          "names": [
+            "godot/supply.gd"
+          ],
+          "path": "test/library.test.mjs",
+          "testFramework": "node --test"
+        }
+      ],
+      "globs": [
+        "test/**"
+      ],
+      "importConfidence": "full",
+      "name": "test",
+      "origin": "authored",
+      "role": "test",
+      "testRunners": [
+        "node --test"
+      ],
+      "testedBy": 0,
+      "unresolvedNamed": [
+        {
+          "path": "test/cli.test.mjs",
+          "specifier": null,
+          "why": "dynamic"
+        }
+      ],
+      "unresolvedSites": 1
+    },
+    {
+      "dynamicReads": 0,
+      "dynamicSpawns": 0,
+      "dynamicSpawnsInTests": 0,
+      "dynamicWrites": 0,
+      "entryPoints": [],
+      "externals": 0,
+      "files": [
+        {
+          "hash": "3f0b70503e3f546219c6d84a08f323e43b037fba48cd50dd3ba96c47791639f2",
+          "path": "web/intent.js"
+        },
+        {
+          "hash": "9978e273e810a57477e1250fdab4294fafe78b829f03d756551934820f434c3a",
+          "path": "web/shelf.html"
+        },
+        {
+          "failurePaths": [
+            {
+              "kind": "catch",
+              "line": 17
+            },
+            {
+              "in": "toggle",
+              "kind": "catch",
+              "line": 22
+            },
+            {
+              "in": "suggest",
+              "kind": "catch",
+              "line": 97
+            }
+          ],
+          "hash": "909066e2ebc091888b0ba12340e6e2b83a34f174e4c465089de922d2b4342f82",
+          "path": "web/shelf.js"
+        },
+        {
+          "hash": "f2168da48ad49a6a0a025f02853675fa4683dd7f6d3854b823ac2dcbdd1f062d",
+          "path": "web/style.css"
+        }
+      ],
+      "globs": [
+        "web/**"
+      ],
+      "importConfidence": "full",
+      "name": "web",
+      "origin": "authored",
+      "outsidePlaces": [
+        {
+          "reads": 4,
+          "where": [
+            "caller"
+          ],
+          "writes": 0
+        }
+      ],
+      "outsideReads": 4,
+      "role": "code",
+      "testedBy": 1,
+      "unresolvedSites": 0
+    }
+  ],
+  "doors": [
+    {
+      "checksCount": 0,
+      "commands": [
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "npm"
+          ],
+          "step": "2"
+        },
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "npm"
+          ],
+          "step": "3"
+        },
+        {
+          "dir": "site",
+          "job": "verify",
+          "programs": [
+            "npm"
+          ],
+          "step": "4"
+        },
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "npm"
+          ],
+          "step": "5"
+        },
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "npm"
+          ],
+          "step": "6"
+        },
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "npx"
+          ],
+          "step": "7"
+        },
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [
+            "npx"
+          ],
+          "step": "8"
+        }
+      ],
+      "elsewhere": [],
+      "file": ".github/workflows/ci.yml",
+      "jobs": [
+        {
+          "basis": "declared",
+          "name": "verify",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            }
+          ],
+          "setup": [
+            {
+              "ranges": [
+                {
+                  "from": "24",
+                  "range": ">=24.0.0 <25.0.0-0"
+                }
+              ],
+              "step": "1",
+              "uses": "actions/setup-node",
+              "version": "24"
+            }
+          ]
+        }
+      ],
+      "landings": [],
+      "mentions": [],
+      "name": "Verify",
+      "permissions": [
+        "contents:read"
+      ],
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "root",
+          "depth": 0,
+          "files": 1
+        },
+        {
+          "boundary": "scripts",
+          "depth": 0,
+          "files": 1
+        },
+        {
+          "boundary": "site",
+          "depth": 0,
+          "files": 8
+        },
+        {
+          "boundary": "test",
+          "depth": 0,
+          "files": 5
+        },
+        {
+          "boundary": "kit",
+          "depth": 1,
+          "enters": {
+            "file": "kit/intent.mjs",
+            "from": "supply.mjs"
+          },
+          "files": 8
+        },
+        {
+          "boundary": "lib",
+          "depth": 1,
+          "enters": {
+            "file": "lib/library.mjs",
+            "from": "supply.mjs"
+          },
+          "files": 2
+        }
+      ],
+      "readers": [],
+      "runs": [
+        {
+          "job": "verify",
+          "path": "scripts/smoke.mjs",
+          "runKind": "executes"
+        },
+        {
+          "job": "verify",
+          "matched": true,
+          "path": "site/astro.config.mjs",
+          "runKind": "executes",
+          "via": "astro build"
+        },
+        {
+          "job": "verify",
+          "path": "site/catalog.mjs",
+          "runKind": "executes"
+        },
+        {
+          "directory": true,
+          "job": "verify",
+          "matched": true,
+          "path": "site/src/",
+          "runKind": "executes",
+          "via": "astro build"
+        },
+        {
+          "job": "verify",
+          "path": "supply.mjs",
+          "runKind": "executes"
+        },
+        {
+          "directory": true,
+          "job": "verify",
+          "matched": true,
+          "path": "test/",
+          "runKind": "executes"
+        }
+      ],
+      "runsCount": 6,
+      "secrets": [],
+      "sends": {
+        "deploysPages": false,
+        "dispatchesTo": [],
+        "opensIssues": false,
+        "opensIssuesOnFailure": false,
+        "opensPullRequests": false,
+        "publishes": false,
+        "publishesTo": [],
+        "releases": false
+      },
+      "stages": [],
+      "tests": [
+        {
+          "files": 5,
+          "job": "verify",
+          "runner": "node --test",
+          "step": "5",
+          "through": [
+            "npm run verify",
+            "npm test"
+          ]
+        },
+        {
+          "coverage": true,
+          "files": 5,
+          "job": "verify",
+          "runner": "node --test",
+          "step": "6",
+          "through": [
+            "npm run coverage"
+          ]
+        }
+      ],
+      "triggers": [
+        {
+          "event": "pull_request"
+        },
+        {
+          "event": "push"
+        }
+      ],
+      "untrackedLandings": [
+        "site/dist/"
+      ],
+      "uses": [
+        "actions/checkout",
+        "actions/setup-node"
+      ],
+      "usesWorkflowToken": false
+    },
+    {
+      "checksCount": 0,
+      "commands": [
+        {
+          "dir": "site",
+          "job": "build",
+          "programs": [
+            "npm"
+          ],
+          "step": "2"
+        }
+      ],
+      "elsewhere": [],
+      "file": ".github/workflows/pages.yml",
+      "gated": [
+        {
+          "jobs": [
+            "deploy"
+          ],
+          "pushes": false,
+          "sends": [
+            "deploysPages"
+          ],
+          "stages": [],
+          "when": {
+            "event": "workflow_dispatch",
+            "inputs": {
+              "publish": true
+            }
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "basis": "declared",
+          "name": "build",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            }
+          ],
+          "setup": [
+            {
+              "ranges": [
+                {
+                  "from": "24",
+                  "range": ">=24.0.0 <25.0.0-0"
+                }
+              ],
+              "step": "1",
+              "uses": "actions/setup-node",
+              "version": "24"
+            }
+          ]
+        },
+        {
+          "basis": "declared",
+          "environment": {
+            "name": "github-pages"
+          },
+          "name": "deploy",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            }
+          ]
+        }
+      ],
+      "landings": [],
+      "mentions": [],
+      "name": "Documentation",
+      "permissions": [
+        "contents:read",
+        "id-token:write",
+        "pages:write"
+      ],
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "site",
+          "depth": 0,
+          "files": 8
+        }
+      ],
+      "readers": [],
+      "runs": [
+        {
+          "job": "build",
+          "matched": true,
+          "path": "site/astro.config.mjs",
+          "runKind": "executes",
+          "via": "astro build",
+          "when": {
+            "branches": [
+              "main"
+            ]
+          }
+        },
+        {
+          "job": "build",
+          "path": "site/catalog.mjs",
+          "runKind": "executes",
+          "when": {
+            "branches": [
+              "main"
+            ]
+          }
+        },
+        {
+          "directory": true,
+          "job": "build",
+          "matched": true,
+          "path": "site/src/",
+          "runKind": "executes",
+          "via": "astro build",
+          "when": {
+            "branches": [
+              "main"
+            ]
+          }
+        }
+      ],
+      "runsCount": 3,
+      "secrets": [],
+      "sends": {
+        "deploysPages": false,
+        "dispatchesTo": [],
+        "opensIssues": false,
+        "opensIssuesOnFailure": false,
+        "opensPullRequests": false,
+        "publishes": false,
+        "publishesTo": [],
+        "releases": false
+      },
+      "stages": [],
+      "triggers": [
+        {
+          "event": "workflow_dispatch"
+        }
+      ],
+      "untrackedLandings": [
+        "site/dist/"
+      ],
+      "uses": [
+        "actions/checkout",
+        "actions/deploy-pages",
+        "actions/setup-node",
+        "actions/upload-pages-artifact"
+      ],
+      "usesWorkflowToken": false
+    },
+    {
+      "checksCount": 0,
+      "commands": [
+        {
+          "dir": "",
+          "job": "publish",
+          "programs": [
+            "git",
+            "node",
+            "test"
+          ],
+          "step": "Check version and exact tag"
+        },
+        {
+          "dir": "",
+          "job": "publish",
+          "programs": [
+            "npm"
+          ],
+          "step": "3"
+        },
+        {
+          "dir": "",
+          "job": "publish",
+          "programs": [
+            "npm"
+          ],
+          "step": "4"
+        },
+        {
+          "dir": "",
+          "job": "publish",
+          "programs": [
+            "npx"
+          ],
+          "step": "5"
+        },
+        {
+          "dir": "",
+          "job": "publish",
+          "programs": [
+            "npm"
+          ],
+          "step": "6"
+        },
+        {
+          "dir": "",
+          "job": "publish",
+          "programs": [
+            "npm"
+          ],
+          "step": "7"
+        }
+      ],
+      "elsewhere": [],
+      "file": ".github/workflows/publish.yml",
+      "gated": [
+        {
+          "jobs": [
+            "publish"
+          ],
+          "pushes": false,
+          "sends": [
+            "publishesTo:npm",
+            "packages:{\"dir\":\"\",\"name\":\"@charter-worlds/scene-supply\",\"registry\":\"npm\"}"
+          ],
+          "stages": [],
+          "when": {
+            "event": "push",
+            "inputs": {
+              "confirm": true
+            },
+            "tags": true
+          }
+        }
+      ],
+      "jobs": [
+        {
+          "basis": "declared",
+          "name": "publish",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            }
+          ],
+          "setup": [
+            {
+              "ranges": [
+                {
+                  "from": "24",
+                  "range": ">=24.0.0 <25.0.0-0"
+                }
+              ],
+              "step": "1",
+              "uses": "actions/setup-node",
+              "version": "24"
+            }
+          ]
+        }
+      ],
+      "landings": [],
+      "mentions": [
+        {
+          "job": "publish",
+          "path": "package.json"
+        }
+      ],
+      "name": "Publish",
+      "permissions": [
+        "contents:read",
+        "id-token:write"
+      ],
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "root",
+          "depth": 0,
+          "files": 1
+        },
+        {
+          "boundary": "scripts",
+          "depth": 0,
+          "files": 1
+        },
+        {
+          "boundary": "test",
+          "depth": 0,
+          "files": 5
+        },
+        {
+          "boundary": "kit",
+          "depth": 1,
+          "enters": {
+            "file": "kit/intent.mjs",
+            "from": "supply.mjs"
+          },
+          "files": 8
+        },
+        {
+          "boundary": "lib",
+          "depth": 1,
+          "enters": {
+            "file": "lib/library.mjs",
+            "from": "supply.mjs"
+          },
+          "files": 2
+        },
+        {
+          "boundary": "site",
+          "depth": 1,
+          "enters": {
+            "file": "site/catalog.mjs",
+            "from": "test/catalog.test.mjs"
+          },
+          "files": 1
+        }
+      ],
+      "readers": [],
+      "runs": [
+        {
+          "job": "publish",
+          "path": "scripts/smoke.mjs",
+          "runKind": "executes",
+          "when": {
+            "event": "push",
+            "inputs": {
+              "confirm": true
+            },
+            "tags": true
+          }
+        },
+        {
+          "job": "publish",
+          "path": "supply.mjs",
+          "runKind": "executes",
+          "when": {
+            "event": "push",
+            "inputs": {
+              "confirm": true
+            },
+            "tags": true
+          }
+        },
+        {
+          "directory": true,
+          "job": "publish",
+          "matched": true,
+          "path": "test/",
+          "runKind": "executes",
+          "when": {
+            "event": "push",
+            "inputs": {
+              "confirm": true
+            },
+            "tags": true
+          }
+        }
+      ],
+      "runsCount": 3,
+      "secrets": [],
+      "sends": {
+        "deploysPages": false,
+        "dispatchesTo": [],
+        "opensIssues": false,
+        "opensIssuesOnFailure": false,
+        "opensPullRequests": false,
+        "publishes": false,
+        "publishesTo": [],
+        "releases": false
+      },
+      "stages": [],
+      "tests": [
+        {
+          "files": 5,
+          "job": "publish",
+          "runner": "node --test",
+          "step": "4",
+          "through": [
+            "npm run verify",
+            "npm test"
+          ]
+        }
+      ],
+      "triggers": [
+        {
+          "event": "workflow_dispatch"
+        }
+      ],
+      "uses": [
+        "actions/checkout",
+        "actions/setup-node"
+      ],
+      "usesWorkflowToken": false
+    },
+    {
+      "checksCount": 0,
+      "commands": [],
+      "elsewhere": [],
+      "entry": "lib/library.mjs",
+      "file": "package.json",
+      "kind": "package",
+      "landings": [],
+      "mentions": [],
+      "name": "@charter-worlds/scene-supply",
+      "permissions": [],
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "kit",
+          "depth": 0,
+          "files": 1
+        },
+        {
+          "boundary": "lib",
+          "depth": 0,
+          "files": 2
+        }
+      ],
+      "readers": [],
+      "runs": [
+        {
+          "path": "kit/intent.mjs",
+          "runKind": "executes"
+        },
+        {
+          "path": "lib/library.mjs",
+          "runKind": "executes"
+        }
+      ],
+      "runsCount": 2,
+      "secrets": [],
+      "sends": {
+        "deploysPages": false,
+        "dispatchesTo": [],
+        "opensIssues": false,
+        "opensIssuesOnFailure": false,
+        "opensPullRequests": false,
+        "publishes": false,
+        "publishesTo": [],
+        "releases": false
+      },
+      "stages": [],
+      "triggers": [],
+      "uses": [],
+      "usesWorkflowToken": false
+    },
+    {
+      "checksCount": 0,
+      "commands": [],
+      "elsewhere": [],
+      "file": "package.json",
+      "kind": "command",
+      "landings": [],
+      "mentions": [],
+      "name": "scene-supply",
+      "permissions": [],
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "root",
+          "depth": 0,
+          "files": 1
+        },
+        {
+          "boundary": "kit",
+          "depth": 1,
+          "enters": {
+            "file": "kit/intent.mjs",
+            "from": "supply.mjs"
+          },
+          "files": 8
+        },
+        {
+          "boundary": "lib",
+          "depth": 1,
+          "enters": {
+            "file": "lib/library.mjs",
+            "from": "supply.mjs"
+          },
+          "files": 2
+        }
+      ],
+      "readers": [],
+      "runs": [
+        {
+          "path": "supply.mjs",
+          "runKind": "executes"
+        }
+      ],
+      "runsCount": 1,
+      "secrets": [],
+      "sends": {
+        "deploysPages": false,
+        "dispatchesTo": [],
+        "opensIssues": false,
+        "opensIssuesOnFailure": false,
+        "opensPullRequests": false,
+        "publishes": false,
+        "publishesTo": [],
+        "releases": false
+      },
+      "stages": [],
+      "triggers": [],
+      "uses": [],
+      "usesWorkflowToken": false
+    },
+    {
+      "app": "game",
+      "checksCount": 0,
+      "commands": [],
+      "elsewhere": [],
+      "file": "project.godot",
+      "kind": "command",
+      "landings": [],
+      "mentions": [],
+      "name": "the game",
+      "permissions": [],
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "godot",
+          "depth": 0,
+          "files": 4
+        }
+      ],
+      "readers": [],
+      "runs": [
+        {
+          "path": "godot/studio.tscn",
+          "runKind": "executes"
+        }
+      ],
+      "runsCount": 1,
+      "secrets": [],
+      "sends": {
+        "deploysPages": false,
+        "dispatchesTo": [],
+        "opensIssues": false,
+        "opensIssuesOnFailure": false,
+        "opensPullRequests": false,
+        "publishes": false,
+        "publishesTo": [],
+        "releases": false
+      },
+      "stages": [],
+      "triggers": [],
+      "uses": [],
+      "usesWorkflowToken": false
+    }
+  ],
+  "edges": [
+    {
+      "from": "root",
+      "kind": "file",
+      "to": "kit"
+    },
+    {
+      "from": "root",
+      "kind": "file",
+      "to": "lib"
+    },
+    {
+      "from": "test",
+      "fromTests": true,
+      "kind": "file",
+      "to": "kit"
+    },
+    {
+      "from": "test",
+      "fromTests": true,
+      "kind": "file",
+      "to": "lib"
+    },
+    {
+      "from": "test",
+      "fromTests": true,
+      "kind": "file",
+      "to": "root"
+    },
+    {
+      "from": "test",
+      "fromTests": true,
+      "kind": "file",
+      "to": "site"
+    }
+  ],
+  "engine": "1.29.0",
+  "generatedFrom": {
+    "commit": "82d6fcf3a5c1823f7d0e34d79d25eaab2a4dff96",
+    "tracked": 221
+  },
+  "landings": [
+    {
+      "readers": [
+        {
+          "by": "scripts/smoke.mjs",
+          "call": "literal",
+          "confidence": "ast"
+        }
+      ],
+      "target": "ART.md",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "scripts/smoke.mjs",
+          "call": "literal",
+          "confidence": "ast"
+        }
+      ],
+      "target": "LICENSE",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "scripts/smoke.mjs",
+          "call": "literal",
+          "confidence": "ast"
+        }
+      ],
+      "target": "README.md",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "test/cli.test.mjs",
+          "call": "literal",
+          "confidence": "ast",
+          "fromTests": true
+        }
+      ],
+      "target": "examples/bench.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "test/combined.test.mjs",
+          "call": "literal",
+          "confidence": "ast",
+          "fromTests": true
+        }
+      ],
+      "target": "examples/river-ward.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "scripts/smoke.mjs",
+          "call": "literal",
+          "confidence": "ast"
+        }
+      ],
+      "target": "godot/finish/manifest.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "scripts/smoke.mjs",
+          "call": "literal",
+          "confidence": "ast"
+        }
+      ],
+      "target": "godot/finish/wood.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "godot/studio.gd",
+          "call": "preload",
+          "confidence": "ast"
+        }
+      ],
+      "target": "godot/halo.gdshader",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "test/combined.test.mjs",
+          "call": "literal",
+          "confidence": "ast",
+          "fromTests": true
+        },
+        {
+          "by": "test/intent.test.mjs",
+          "call": "literal",
+          "confidence": "ast",
+          "fromTests": true
+        },
+        {
+          "by": "test/library.test.mjs",
+          "call": "literal",
+          "confidence": "ast",
+          "fromTests": true
+        }
+      ],
+      "target": "godot/supply.gd",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "index.html",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/arch-doorway/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/arch-doorway/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/arch-doorway/r2",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/arch-doorway/r2/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "godot/studio.gd",
+          "call": "literal",
+          "confidence": "ast"
+        },
+        {
+          "by": "godot/verify.gd",
+          "call": "literal",
+          "confidence": "ast"
+        }
+      ],
+      "target": "library/assemblies.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/banded-crate/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/banded-crate/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/bell-yoke/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/bell-yoke/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/bell-yoke/r2",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/bell-yoke/r2/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/bench-vise/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/bench-vise/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/bronze-rail/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/bronze-rail/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/cargo-pallet/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/cargo-pallet/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/drain-floor/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/drain-floor/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/fitters-bench/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/fitters-bench/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/fitters-bench/r2",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/fitters-bench/r2/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/forge-wall/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/forge-wall/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/forge-wall/r2",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "scripts/smoke.mjs",
+          "call": "literal",
+          "confidence": "ast"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/forge-wall/r2/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "godot/studio.gd",
+          "call": "literal",
+          "confidence": "ast"
+        },
+        {
+          "by": "godot/verify.gd",
+          "call": "literal",
+          "confidence": "ast"
+        }
+      ],
+      "target": "library/index.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/mooring-bollard/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/mooring-bollard/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/oak-door/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/oak-door/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/oak-floor/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/oak-floor/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/oak-floor/r2",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/oak-floor/r2/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/pour-ladle/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/pour-ladle/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/rail-post/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/rail-post/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/shop-stool/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/shop-stool/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/slate-floor/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/slate-floor/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/slate-floor/r2",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/slate-floor/r2/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/smith-anvil/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/smith-anvil/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/sounding-bell/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/sounding-bell/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/stone-stair/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/stone-stair/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/tool-chest/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/tool-chest/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/vent-wall/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/vent-wall/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/vent-wall/r2",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/vent-wall/r2/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/watch-lantern/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/watch-lantern/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/water-cask/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/water-cask/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/winding-drum/r1",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "library/winding-drum/r1/asset.glb",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": ".github/workflows/publish.yml",
+          "confidence": "config"
+        },
+        {
+          "by": "scripts/smoke.mjs",
+          "call": "readFileSync",
+          "confidence": "ast"
+        }
+      ],
+      "target": "package.json",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/088e157ffbd33f7f9d3bfb5771492f6721909844381e21bd73f5ea2ba0df2ac9.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/0b0dc0584225e1d2b559af5b37745a99b657de257139818c985c82cfb0f440fc.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/0b6294f54c0847ae78989c4bca952de9a2fb46e12651364d6d60dd97c381ba23.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/1db9de47c418073d8c6e99c9dd5a69afad3ce141e1c86c4716bfcdaf120c98f5.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/2477bdf053946c060b1119973606a34cd88ce2203cb2cc7c1ec19035e6c63e6d.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/3c878d6aff128475316656c6f1d90ab2146aaa89cf5b307e884a04a9d8f059c5.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/3e96c9f727ffd40859593699f4c722b7e0b12a4a90797fb80917a5ab3faf8120.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/3f2d0e4546af11ea75512a9c02e85854445f7e01ca4cf11573e7921da9ef140b.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/49e758e85d7ba5a49b12f36adbc11a8a78ad54c814cc8f861299d7c6d8db5ecb.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/4bab5b98d9685f728b926110f4ef617c9c3db582f0450a379d656335e53c65a6.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/4e09e79ef191b79b765d2d7696a85612bfc99872e0eb9eeba2af23cfb1681f27.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/4e50b3d15a70f83a67c39e16c9a74cb967e7c67d0bb39bb7a40317c9663c5148.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/4f138e3cf42980093d42cc66b1ee754ad67a4bfb76afc388779a909707230ad0.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/53112cd0056991edd8a08aaa2927b76ace838b22e73acf4a04a70b014d76bf8a.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/59894ff1c5532f1f7718176c9330aed59eadf08ecf18db0f1fd63ea6bbcb1c1a.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/6e9fe468c86b7ba435411928ec51e767110ee531d512dc505c9adf91aa0e5942.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/929894dcb3672cc7e51dd6285953f35e051a4bc76eef3b8269801faa673dc775.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/99b2844b07e0e1cb37755878a0a0435e1fe79475b36ae80bf4a327378f7fb172.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/9f4b04207b2f4f065bd120a3983e3554373326a2e45152b7e10254961094871d.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/a67106ab3c4e425f361edfc971b97794497edd2206ceed319aea74fc0020454f.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/b00d97e6a7500099d282f693ad3a098dc66148e9fdfbc7f8243f51680e61be23.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/b15a9935f18060993829e2e9ad3b70e93e360dc3f25e91581a8802a720571465.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/b306d6a20cdba90058b83f5c1e5d47824fddbfb75804fe2ebce648d08f3e3802.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/b421d9b3434a5fe63bd779fbb57fb3f4bd743046dcadc0014f77721d1b160c43.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/b48303ebd626587573e61a1b3f9a5b3496725346cb4899ff2bb3ee6aa0890dee.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/b8c1c01c7c1fc9891bd01561975bef7a268cde71a15fd66c541252390430cb1b.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/change-level-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/check-delivery-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/clamp-work-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/close-passage-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/cross-gap-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/d66c171badc8bf3554b0ed3b398305f0aeb7d1330506cb5749f068b1ba5c40f0.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/dc4a28d4b1af15fe12e8b10b7a6387883c3aa2967c0180762f82633fcb560256.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/drain-water-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/ed81e9c156934bfa1957316b71e1bf6ad846e7b2ca8f5afdd1db13cc62298ef5.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/enclose-bay-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/f5e37c93aaf8dcf461a8725c77f46229904357aa3b596257d3e9b7e1f561f790.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/f8b0b7efe4976ff6d5578295c43367ab169e1c06e848f41607e597c0b225b4ec.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/guard-corner-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/guard-edge-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/guard-long-edge-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/haul-load-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/lay-boards-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/light-bench-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/light-path-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/mark-entry-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/moor-boat-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/night-repairs-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/open-passage-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/pave-floor-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/pour-metal-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/provide-seat-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "godot/studio.gd",
+          "call": "literal",
+          "confidence": "ast"
+        }
+      ],
+      "target": "previews/river-ward.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/shape-metal-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/signal-harbor-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/sound-alarm-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/stack-cargo-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/stage-cargo-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/store-tools-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/store-water-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/support-bell-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "previews/vent-heat-set.png",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog.mjs",
+          "call": "existsSync",
+          "confidence": "ast"
+        }
+      ],
+      "target": "site",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/catalog.mjs",
+          "call": "readFileSync",
+          "confidence": "ast"
+        },
+        {
+          "by": "test/catalog.test.mjs",
+          "call": "readFileSync",
+          "confidence": "ast",
+          "fromTests": true
+        }
+      ],
+      "target": "site/catalog-files.json",
+      "writers": []
+    },
+    {
+      "readers": [],
+      "target": "site/dist",
+      "tracked": false,
+      "writers": [
+        {
+          "by": "site/catalog.mjs",
+          "confidence": "ast",
+          "unless": [
+            "main"
+          ]
+        }
+      ]
+    },
+    {
+      "readers": [
+        {
+          "by": "site/astro.config.mjs",
+          "call": "content-collection",
+          "confidence": "ast"
+        }
+      ],
+      "target": "site/src/content/docs",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "site/astro.config.mjs",
+          "call": "autogenerate",
+          "confidence": "ast"
+        }
+      ],
+      "target": "site/src/content/docs/handbook",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "package-lock.json",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "test/cli.test.mjs",
+          "call": "literal",
+          "confidence": "ast",
+          "fromTests": true
+        },
+        {
+          "by": "test/combined.test.mjs",
+          "call": "literal",
+          "confidence": "ast",
+          "fromTests": true
+        }
+      ],
+      "target": "supply.mjs",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "index.html",
+          "call": "script",
+          "confidence": "ast"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "web/shelf.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "web/intent.js",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "index.html",
+          "call": "script",
+          "confidence": "ast"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "test/catalog.test.mjs",
+          "call": "literal",
+          "confidence": "ast",
+          "fromTests": true
+        },
+        {
+          "by": "web/shelf.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "web/shelf.js",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
+          "by": "index.html",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "index.html",
+          "call": "stylesheet",
+          "confidence": "ast"
+        },
+        {
+          "by": "site/catalog-files.json",
+          "call": "literal",
+          "confidence": "text"
+        },
+        {
+          "by": "web/shelf.html",
+          "call": "literal",
+          "confidence": "text"
+        }
+      ],
+      "target": "web/style.css",
+      "writers": []
+    }
+  ],
+  "manifests": [
+    {
+      "name": "@charter-worlds/scene-supply",
+      "path": "package.json",
+      "role": "root",
+      "roleFrom": "the root manifest",
+      "version": "0.1.0"
+    },
+    {
+      "name": "site",
+      "path": "site/package.json",
+      "private": true,
+      "role": "installed",
+      "roleFrom": "door Verify, job verify, step 4: npm ci in site",
+      "version": "0.0.1"
+    }
+  ],
+  "overlaps": [],
+  "packageDependencies": [
+    {
+      "field": "dependencies",
+      "kind": "registry",
+      "manifest": "site/package.json",
+      "name": "@astrojs/starlight",
+      "purl": "pkg:npm/%40astrojs/starlight",
+      "range": "^0.42.0",
+      "version": "0.42.11",
+      "versionFrom": "site/package-lock.json"
+    },
+    {
+      "field": "dependencies",
+      "kind": "registry",
+      "manifest": "site/package.json",
+      "name": "@mcptoolshop/site-theme",
+      "purl": "pkg:npm/%40mcptoolshop/site-theme",
+      "range": "^2.4.3",
+      "version": "2.4.3",
+      "versionFrom": "site/package-lock.json"
+    },
+    {
+      "field": "dependencies",
+      "kind": "registry",
+      "manifest": "site/package.json",
+      "name": "@tailwindcss/vite",
+      "purl": "pkg:npm/%40tailwindcss/vite",
+      "range": "^4.2.0",
+      "version": "4.3.5",
+      "versionFrom": "site/package-lock.json"
+    },
+    {
+      "field": "dependencies",
+      "kind": "registry",
+      "manifest": "site/package.json",
+      "name": "astro",
+      "purl": "pkg:npm/astro",
+      "range": "^7.3.1",
+      "version": "7.5.8",
+      "versionFrom": "site/package-lock.json"
+    },
+    {
+      "field": "dependencies",
+      "kind": "registry",
+      "manifest": "site/package.json",
+      "name": "tailwindcss",
+      "purl": "pkg:npm/tailwindcss",
+      "range": "^4.2.0",
+      "version": "4.3.5",
+      "versionFrom": "site/package-lock.json"
+    }
+  ],
+  "packageFacts": 1,
+  "packagesPublished": [
+    {
+      "doors": [
+        "Publish"
+      ],
+      "how": "named by the publish",
+      "manifest": "package.json",
+      "name": "@charter-worlds/scene-supply",
+      "purl": "pkg:npm/%40charter-worlds/scene-supply",
+      "repository": "https://github.com/charter-worlds/scene-supply",
+      "version": "0.1.0"
+    }
+  ],
+  "submodules": [],
+  "symlinks": [],
+  "testFiles": 5,
+  "unassigned": []
+}

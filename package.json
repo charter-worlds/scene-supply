@@ -1,14 +1,68 @@
 {
-  "name": "scene-supply",
-  "private": true,
-  "version": "0.0.0",
+  "name": "@charter-worlds/scene-supply",
+  "version": "0.1.0",
+  "description": "Build modular Godot rooms with 24 models, 30 assemblies and a searchable offline catalog.",
+  "author": "Charter Worlds",
+  "license": "MIT AND CC-BY-4.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/charter-worlds/scene-supply.git"
+  },
+  "homepage": "https://charter-worlds.github.io/scene-supply/",
+  "bugs": {
+    "url": "https://github.com/charter-worlds/scene-supply/issues"
+  },
+  "keywords": [
+    "godot",
+    "gamedev",
+    "scene",
+    "godot4",
+    "gltf",
+    "modular",
+    "environment-art"
+  ],
   "type": "module",
   "engines": {
     "node": ">=22"
   },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "bin": {
+    "scene-supply": "supply.mjs"
+  },
+  "exports": {
+    ".": "./lib/library.mjs",
+    "./intent": "./kit/intent.mjs"
+  },
+  "files": [
+    "LICENSE",
+    "ART.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "HANDBOOK.md",
+    "docs",
+    "godot",
+    "!godot/.godot",
+    "!**/*.uid",
+    "!**/*.import",
+    "supply.mjs",
+    "project.godot",
+    "index.html",
+    "web",
+    "lib",
+    "kit",
+    "examples",
+    "library",
+    "previews"
+  ],
   "scripts": {
-    "test": "node --test --test-concurrency=1",
+    "test": "node --test --test-concurrency=1 test/*.test.mjs",
     "check": "node supply.mjs check",
-    "catalog": "node supply.mjs catalog"
+    "catalog": "node supply.mjs catalog",
+    "verify": "npm test && npm run check && node supply.mjs find night-repairs && npm run smoke",
+    "coverage": "node --experimental-test-coverage --test-coverage-include=lib/*.mjs --test-coverage-include=kit/*.mjs --test-coverage-include=supply.mjs --test-coverage-lines=90 --test --test-concurrency=1 test/*.test.mjs",
+    "smoke": "node scripts/smoke.mjs"
   }
 }

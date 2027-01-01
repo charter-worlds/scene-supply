@@ -37,7 +37,7 @@ function detail(r){
   ${r.anchors.map(a=>'<p>'+esc(a.id)+' · '+esc(a.kind)+'<br><code>('+esc(a.at.map(v=>+v.toFixed(4)).join(', '))+') m</code></p>').join('')}</details>
   ${r.purposes?.length?'<details open><summary>Uses</summary><p>'+esc(r.purposes.join(' · '))+'</p></details>':''}
   <details><summary>Materials and tags</summary><p>${esc(r.materials.join(' · '))}</p><p>${esc(r.tags.join(' · '))}</p></details>
-  <details><summary>Source and use</summary><p>${esc(r.source.author)} · ${esc(r.source.origin)}</p><p>${esc(r.source.tool)}</p><p>${esc(r.source.terms)} · Private</p>${r.source.recipe?'<p>Seed '+esc(r.source.recipe.seed)+' · '+esc(r.source.recipe.settings)+'</p><code>Workflow '+esc(r.source.recipe.workflowSha256)+'</code>':''}<code>GLB '+esc(r.sha256)+'</code></details>
+  <details><summary>Source and use</summary><p>${esc(r.source.author)} · ${esc(r.source.origin)}</p><p>${esc(r.source.tool)}</p><p>${esc(r.source.terms)}${r.source.scope==='private'?' · Private':''}</p>${r.source.recipe?'<p>Seed '+esc(r.source.recipe.seed)+' · '+esc(r.source.recipe.settings)+'</p><code>Workflow '+esc(r.source.recipe.workflowSha256)+'</code>':''}<code>GLB '+esc(r.sha256)+'</code></details>
   <details><summary>Revisions (${revisions.length})</summary><div class="actions">${revisions.map(x=>'<button data-ref="'+esc(x.key)+'">r'+x.revision+'</button>').join('')}</div></details></div>`
   $('pin').onclick=()=>toggle(r.key)
   $('back').onclick=closeDetail
