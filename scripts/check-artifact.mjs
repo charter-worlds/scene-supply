@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
+import { appendFileSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
+import { verifiedArchive } from "./verified-archive.mjs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
@@ -47,6 +48,11 @@ try {
     assert.equal(result.checked, 1, gate + " must check the published root");
     if (gate === "secrets") assert.ok(result.filesScanned > 0, "No files scanned");
     console.log(gate, result);
+  }
+  const archive = verifiedArchive(".", pack.integrity);
+  assert.equal(archive, "./" + pack.filename);
+  if (process.env.GITHUB_OUTPUT) {
+    appendFileSync(process.env.GITHUB_OUTPUT, "archive=" + archive + "\n");
   }
   console.log(pack.filename, pack.files.length, "files", pack.integrity);
 } finally {

@@ -6,6 +6,10 @@ on:
         description: Exact package version without the v prefix
         required: true
         type: string
+      integrity:
+        description: Reviewed main archive integrity (sha512- followed by base64)
+        required: true
+        type: string
       confirm:
         description: Publish this tag to the public npm registry
         required: true
@@ -42,4 +46,13 @@ jobs:
       - run: npm run verify
       - run: npx --yes @mcptoolshop/shipcheck@1.0.13 audit
       - run: npm run check:artifact
-      - run: npm publish ./*.tgz --access public --provenance
+      - name: Verify the reviewed archive and publish that file
+        shell: bash
+        env:
+          REVIEWED_INTEGRITY: ${{ inputs.integrity }}
+        run: |
+          archive=$(node --input-type=module -e '
+            import { verifiedArchive } from "./scripts/verified-archive.mjs";
+            console.log(verifiedArchive(".", process.env.REVIEWED_INTEGRITY));
+          ')
+          npm publish "$archive" --access public --provenance

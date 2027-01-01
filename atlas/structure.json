@@ -9,7 +9,7 @@
       "externals": 0,
       "files": [
         {
-          "hash": "0ea2357748b55ac3425310936e8f995ef98697773b085d19394acc2d0d6aca35",
+          "hash": "d6e268319f187b1a32e376bae73da6164905491a38d1bfdd22f084945b9f4db6",
           "path": ".github/workflows/ci.yml"
         },
         {
@@ -17,7 +17,7 @@
           "path": ".github/workflows/pages.yml"
         },
         {
-          "hash": "e5ede46fe978d738660cb89f27bb867a8c0ef0a5a9cad66a048abd5b7ae32ff4",
+          "hash": "9cc468af91cdc4f2ea76044cf767e760f9b9a0e24781c9cf328130330ba2908e",
           "path": ".github/workflows/release.yml"
         }
       ],
@@ -2610,7 +2610,7 @@
       "unresolvedSites": 0
     },
     {
-      "dynamicReads": 0,
+      "dynamicReads": 2,
       "dynamicSpawns": 6,
       "dynamicSpawnsInTests": 0,
       "dynamicWrites": 0,
@@ -2621,14 +2621,17 @@
           "failurePaths": [
             {
               "kind": "catch",
-              "line": 41
+              "line": 42
             },
             {
               "kind": "throw",
-              "line": 44
+              "line": 45
             }
           ],
-          "hash": "b8703edf499b8ba821a08260c842a7bf9bae422d15fd613d5802eadc706f81bc",
+          "hash": "1032511387765af6ab9830e3a757b7923fdff60c78e547aa271b0320d3a47c84",
+          "importsFiles": [
+            "scripts/verified-archive.mjs"
+          ],
           "path": "scripts/check-artifact.mjs"
         },
         {
@@ -2640,6 +2643,30 @@
           ],
           "path": "scripts/smoke.mjs",
           "sequences": []
+        },
+        {
+          "exports": [
+            "verifiedArchive"
+          ],
+          "failurePaths": [
+            {
+              "in": "verifiedArchive",
+              "kind": "throw",
+              "line": 8
+            },
+            {
+              "in": "verifiedArchive",
+              "kind": "throw",
+              "line": 12
+            },
+            {
+              "in": "verifiedArchive",
+              "kind": "throw",
+              "line": 15
+            }
+          ],
+          "hash": "ae08bcf6e2ad4cdab585f59955dc831ad1343c83751ba26909dd2d50fe403a9a",
+          "path": "scripts/verified-archive.mjs"
         }
       ],
       "globs": [
@@ -2650,6 +2677,13 @@
       "origin": "authored",
       "outsidePlaces": [
         {
+          "reads": 0,
+          "where": [
+            "caller"
+          ],
+          "writes": 1
+        },
+        {
           "reads": 3,
           "where": [
             "temp"
@@ -2658,9 +2692,12 @@
         }
       ],
       "outsideReads": 3,
-      "outsideWrites": 2,
+      "outsideWrites": 3,
       "role": "code",
-      "testedBy": 0,
+      "testRunners": [
+        "node --test"
+      ],
+      "testedBy": 1,
       "unresolvedSites": 0
     },
     {
@@ -3057,6 +3094,14 @@
           ],
           "path": "test/library.test.mjs",
           "testFramework": "node --test"
+        },
+        {
+          "hash": "c09554f6c5d08dd2c6e0f51082d90e708a3429e9613dfaa151c8461dfc66b3fc",
+          "importsFiles": [
+            "scripts/verified-archive.mjs"
+          ],
+          "path": "test/verified-archive.test.mjs",
+          "testFramework": "node --test"
         }
       ],
       "globs": [
@@ -3268,7 +3313,7 @@
         {
           "boundary": "scripts",
           "depth": 0,
-          "files": 2
+          "files": 3
         },
         {
           "boundary": "site",
@@ -3278,7 +3323,7 @@
         {
           "boundary": "test",
           "depth": 0,
-          "files": 5
+          "files": 6
         },
         {
           "boundary": "kit",
@@ -3359,7 +3404,7 @@
       "stages": [],
       "tests": [
         {
-          "files": 5,
+          "files": 6,
           "job": "verify",
           "runner": "node --test",
           "step": "5",
@@ -3370,7 +3415,7 @@
         },
         {
           "coverage": true,
-          "files": 5,
+          "files": 6,
           "job": "verify",
           "runner": "node --test",
           "step": "6",
@@ -3613,9 +3658,10 @@
           "dir": "",
           "job": "publish",
           "programs": [
+            "node",
             "npm"
           ],
-          "step": "7"
+          "step": "Verify the reviewed archive and publish that file"
         }
       ],
       "elsewhere": [],
@@ -3628,7 +3674,7 @@
           "pushes": false,
           "sends": [
             "publishesTo:npm",
-            "packages:{\"dir\":\"\",\"name\":\"@charter-worlds/scene-supply\",\"registry\":\"npm\"}"
+            "packages:{\"chosenBy\":\"run\",\"registry\":\"npm\"}"
           ],
           "stages": [],
           "when": {
@@ -3676,6 +3722,10 @@
         {
           "job": "publish",
           "path": "package.json"
+        },
+        {
+          "job": "publish",
+          "path": "scripts/verified-archive.mjs"
         }
       ],
       "name": "Publish",
@@ -3693,12 +3743,12 @@
         {
           "boundary": "scripts",
           "depth": 0,
-          "files": 2
+          "files": 3
         },
         {
           "boundary": "test",
           "depth": 0,
-          "files": 5
+          "files": 6
         },
         {
           "boundary": "kit",
@@ -3796,7 +3846,7 @@
       "stages": [],
       "tests": [
         {
-          "files": 5,
+          "files": 6,
           "job": "publish",
           "runner": "node --test",
           "step": "4",
@@ -3866,6 +3916,7 @@
       },
       "stages": [],
       "triggers": [],
+      "unpublished": true,
       "uses": [],
       "usesWorkflowToken": false
     },
@@ -4006,13 +4057,19 @@
       "from": "test",
       "fromTests": true,
       "kind": "file",
+      "to": "scripts"
+    },
+    {
+      "from": "test",
+      "fromTests": true,
+      "kind": "file",
       "to": "site"
     }
   ],
   "engine": "1.29.0",
   "generatedFrom": {
-    "commit": "b55bfc1eb2524522c72cb3cf389f639469b69799",
-    "tracked": 222
+    "commit": "6a7a7f78ac8cf1c18a06fac155afb144a79a8f5d",
+    "tracked": 224
   },
   "landings": [
     {
@@ -5719,6 +5776,16 @@
     {
       "readers": [
         {
+          "by": ".github/workflows/release.yml",
+          "confidence": "config"
+        }
+      ],
+      "target": "scripts/verified-archive.mjs",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
           "by": "site/catalog.mjs",
           "call": "existsSync",
           "confidence": "ast"
@@ -5959,21 +6026,9 @@
     }
   ],
   "packageFacts": 1,
-  "packagesPublished": [
-    {
-      "doors": [
-        "Publish"
-      ],
-      "how": "named by the publish",
-      "manifest": "package.json",
-      "name": "@charter-worlds/scene-supply",
-      "purl": "pkg:npm/%40charter-worlds/scene-supply",
-      "repository": "https://github.com/charter-worlds/scene-supply",
-      "version": "0.1.0"
-    }
-  ],
+  "packagesPublished": [],
   "submodules": [],
   "symlinks": [],
-  "testFiles": 5,
+  "testFiles": 6,
   "unassigned": []
 }

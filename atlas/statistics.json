@@ -162,14 +162,16 @@
         "collapsed": false,
         "confidence": "low",
         "importsAndCoChanges": [],
-        "importsOnly": []
+        "importsOnly": [
+          "test"
+        ]
       },
       "cohesion": null,
       "cohesionDropped": false,
       "confidence": "low",
       "highWater": null,
       "name": "scripts",
-      "qualifyingSourceCommits": 0,
+      "qualifyingSourceCommits": 1,
       "rebaseline": null
     },
     {
@@ -232,8 +234,8 @@
         "path": ".gitattributes"
       },
       {
-        "commits": 1,
-        "lines": 23,
+        "commits": 2,
+        "lines": 56,
         "path": ".github/workflows/ci.yml"
       },
       {
@@ -247,8 +249,13 @@
         "path": ".github/workflows/publish.yml"
       },
       {
-        "commits": 3,
-        "lines": 20,
+        "commits": 1,
+        "lines": 4,
+        "path": ".github/workflows/release.yml"
+      },
+      {
+        "commits": 4,
+        "lines": 21,
         "path": ".gitignore"
       },
       {
@@ -272,48 +279,48 @@
         "path": "LICENSE"
       },
       {
-        "commits": 1,
-        "lines": 54,
+        "commits": 2,
+        "lines": 57,
         "path": "README.es.md"
       },
       {
-        "commits": 1,
-        "lines": 54,
+        "commits": 2,
+        "lines": 57,
         "path": "README.fr.md"
       },
       {
-        "commits": 1,
-        "lines": 54,
+        "commits": 2,
+        "lines": 57,
         "path": "README.hi.md"
       },
       {
-        "commits": 1,
-        "lines": 54,
+        "commits": 2,
+        "lines": 57,
         "path": "README.it.md"
       },
       {
-        "commits": 1,
-        "lines": 54,
+        "commits": 2,
+        "lines": 57,
         "path": "README.ja.md"
       },
       {
-        "commits": 3,
-        "lines": 180,
+        "commits": 4,
+        "lines": 183,
         "path": "README.md"
       },
       {
-        "commits": 1,
-        "lines": 54,
+        "commits": 2,
+        "lines": 57,
         "path": "README.pt-BR.md"
       },
       {
-        "commits": 1,
-        "lines": 54,
+        "commits": 2,
+        "lines": 57,
         "path": "README.zh.md"
       },
       {
-        "commits": 1,
-        "lines": 23,
+        "commits": 2,
+        "lines": 30,
         "path": "SCORECARD.md"
       },
       {
@@ -322,13 +329,13 @@
         "path": "SECURITY.md"
       },
       {
-        "commits": 1,
-        "lines": 60,
+        "commits": 2,
+        "lines": 62,
         "path": "SHIP_GATE.md"
       },
       {
-        "commits": 3,
-        "lines": 123,
+        "commits": 4,
+        "lines": 147,
         "path": "atlas/README.md"
       },
       {
@@ -337,18 +344,18 @@
         "path": "atlas/boundaries.yaml"
       },
       {
-        "commits": 3,
-        "lines": 563,
+        "commits": 4,
+        "lines": 627,
         "path": "atlas/page.json"
       },
       {
-        "commits": 3,
-        "lines": 1727,
+        "commits": 4,
+        "lines": 1775,
         "path": "atlas/statistics.json"
       },
       {
-        "commits": 3,
-        "lines": 5943,
+        "commits": 4,
+        "lines": 6055,
         "path": "atlas/structure.json"
       },
       {
@@ -842,8 +849,8 @@
         "path": "package-lock.json"
       },
       {
-        "commits": 2,
-        "lines": 78,
+        "commits": 3,
+        "lines": 81,
         "path": "package.json"
       },
       {
@@ -1173,6 +1180,11 @@
       },
       {
         "commits": 1,
+        "lines": 54,
+        "path": "scripts/check-artifact.mjs"
+      },
+      {
+        "commits": 1,
         "lines": 35,
         "path": "scripts/smoke.mjs"
       },
@@ -1367,9 +1379,9 @@
     "level": "low",
     "reason": "fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions"
   },
-  "generatedAt": "2027-01-01T11:50:24.324Z",
+  "generatedAt": "2027-01-01T11:53:50.949Z",
   "generatedFrom": {
-    "commit": "b55bfc1eb2524522c72cb3cf389f639469b69799"
+    "commit": "6a7a7f78ac8cf1c18a06fac155afb144a79a8f5d"
   },
   "packageImports": {
     "filesWithLeftOutImports": 0,
@@ -1390,16 +1402,16 @@
     "floor": "fallen",
     "floorHeld": false,
     "floorTrigger": "both",
-    "headDate": "2027-01-01T06:28:04-05:00",
-    "inScopeFiles": 227,
+    "headDate": "2027-01-01T06:50:53-05:00",
+    "inScopeFiles": 229,
     "pinnedStart": null,
     "priorFloor": "fallen",
-    "qualifyingCommits": 3,
+    "qualifyingCommits": 4,
     "qualifyingMinimum": 30,
     "revisions": 5,
     "shared": 10,
     "sharedFloorUsed": 3,
-    "since": "2026-07-05T11:28:04.000Z",
+    "since": "2026-07-05T11:50:53.000Z",
     "sourceExtensions": [
       ".js",
       ".mjs",

@@ -56,7 +56,9 @@
     {
       "doors": 2,
       "importedBy": [],
-      "importedByTests": [],
+      "importedByTests": [
+        "test"
+      ],
       "kind": "part",
       "name": "scripts",
       "partLabel": "scripts"
@@ -72,9 +74,9 @@
   ],
   "changes": {
     "fileCounts": {
-      "added": 1,
+      "added": 2,
       "assigned": 0,
-      "changed": 14,
+      "changed": 3,
       "moved": 0,
       "parts": 3,
       "removed": 0,
@@ -82,38 +84,30 @@
     },
     "items": [
       {
-        "kind": "door",
-        "sentence": "Verify now also runs scripts/check-artifact.mjs.",
+        "kind": "import-added",
+        "sentence": "test now imports scripts.",
         "subjects": [
-          ".github/workflows/ci.yml",
-          "scripts/check-artifact.mjs"
-        ]
-      },
-      {
-        "kind": "door",
-        "sentence": "Publish now also runs scripts/check-artifact.mjs.",
-        "subjects": [
-          ".github/workflows/release.yml",
-          "scripts/check-artifact.mjs"
+          "test",
+          "scripts"
         ]
       },
       {
         "kind": "landing",
-        "sentence": "package.json is now also read by scripts/check-artifact.mjs.",
+        "sentence": "scripts/verified-archive.mjs is now read by .github/workflows/release.yml.",
         "subjects": [
-          "package.json",
-          "scripts/check-artifact.mjs"
+          "scripts/verified-archive.mjs",
+          ".github/workflows/release.yml"
         ]
       },
       {
         "kind": "counts",
-        "sentence": "1 file added and 14 changed content, across 3 parts.",
+        "sentence": "2 files added and 3 changed content, across 3 parts.",
         "subjects": []
       }
     ],
     "since": {
-      "commit": "479ccc40c0deef1a0769aa5bacd257932cbcf14e",
-      "generatedAt": "2027-01-01T11:26:13.039Z"
+      "commit": "b55bfc1eb2524522c72cb3cf389f639469b69799",
+      "generatedAt": "2027-01-01T11:50:24.324Z"
     },
     "unchanged": false
   },
@@ -122,9 +116,9 @@
     "Window: 180 days; a pair counts from 3 shared commits, since the window holds fewer than 30 qualifying commits."
   ],
   "changesTogetherWithTests": 0,
-  "commit": "b55bfc1eb2524522c72cb3cf389f639469b69799",
+  "commit": "6a7a7f78ac8cf1c18a06fac155afb144a79a8f5d",
   "defaultBranch": "release/scene-supply-010",
-  "derived": "13 parts, mostly JavaScript (22 files), GDScript (6), CSS (4), Astro (3), HTML (2), TypeScript (2) and shell (1). Work enters through 6 doors; Verify and Publish each reach 6 parts, and Verify is followed because a pull request goes through it. It publishes to npm. It deploys a site to GitHub Pages. People run scene-supply. People import @charter-worlds/scene-supply. People run the game.",
+  "derived": "13 parts, mostly JavaScript (24 files), GDScript (6), CSS (4), Astro (3), HTML (2), TypeScript (2) and shell (1). Work enters through 6 doors; Verify and Publish each reach 6 parts, and Verify is followed because a pull request goes through it. It publishes a package to npm, chosen at run time. It deploys a site to GitHub Pages. People run scene-supply. People run the game.",
   "doors": [
     {
       "checks": [],
@@ -144,7 +138,7 @@
         {
           "boundary": "scripts",
           "depth": 0,
-          "files": 2
+          "files": 3
         },
         {
           "boundary": "site",
@@ -154,7 +148,7 @@
         {
           "boundary": "test",
           "depth": 0,
-          "files": 5
+          "files": 6
         },
         {
           "boundary": "kit",
@@ -177,7 +171,7 @@
         "test/"
       ],
       "runsCount": 7,
-      "runsMore": 9,
+      "runsMore": 10,
       "sends": [
         "uploads coverage to Codecov"
       ],
@@ -204,7 +198,7 @@
             "supply.mjs",
             "test/"
           ],
-          "runsMore": 5,
+          "runsMore": 6,
           "when": "on a tag push"
         }
       ],
@@ -221,12 +215,12 @@
         {
           "boundary": "scripts",
           "depth": 0,
-          "files": 2
+          "files": 3
         },
         {
           "boundary": "test",
           "depth": 0,
-          "files": 5
+          "files": 6
         },
         {
           "boundary": "kit",
@@ -248,7 +242,7 @@
       "runsCount": 0,
       "runsMore": 0,
       "sends": [
-        "publishes to npm on a tag push"
+        "publishes a package to npm, chosen at run time, on a tag push"
       ],
       "stages": [],
       "triggers": [
@@ -363,7 +357,8 @@
       "runsMore": 0,
       "sends": [],
       "stages": [],
-      "triggers": []
+      "triggers": [],
+      "unpublished": true
     },
     {
       "app": "game",
@@ -425,17 +420,22 @@
     {
       "from": "test",
       "fromTests": true,
+      "to": "scripts"
+    },
+    {
+      "from": "test",
+      "fromTests": true,
       "to": "site"
     }
   ],
   "engine": "1.29.0",
   "generated": [],
-  "generatedAt": "2027-01-01T11:50:24.324Z",
+  "generatedAt": "2027-01-01T11:53:50.949Z",
   "limits": [
     "1 import could not be resolved: `test/cli.test.mjs` imports a path built at run time.",
-    "6 writes and 22 reads use paths built at run time and are not named here.",
+    "6 writes and 24 reads use paths built at run time and are not named here.",
     "1 write goes to places this repository does not track, so it is not listed as generated.",
-    "9 writes and 21 reads go to a path their caller passes, not to this repository.",
+    "10 writes and 21 reads go to a path their caller passes, not to this repository.",
     "9 reads go to the directory the command is run in (godot/, index.html, kit/ and 3 more places), not to this repository.",
     "5 writes and 3 reads go to a temporary directory, not to this repository.",
     "7 commands are built at run time and not followed.",
@@ -481,12 +481,12 @@
   ],
   "summary": "Build modular Godot rooms with 24 models, 30 assemblies and a searchable offline catalog.",
   "summaryFrom": "person",
-  "testFiles": 5,
+  "testFiles": 6,
   "testedBy": {
     "godot": 0,
     "kit": 4,
     "lib": 4,
-    "scripts": 0,
+    "scripts": 1,
     "web": 1
   },
   "testedCodeParts": 5,
@@ -498,11 +498,6 @@
     {
       "part": "godot",
       "partLabel": "godot",
-      "testedBy": 0
-    },
-    {
-      "part": "scripts",
-      "partLabel": "scripts",
       "testedBy": 0
     }
   ],
