@@ -51,12 +51,23 @@ function bell(m,mark,solid) {
   mark("clapper","socket",[0,-1.366,0],down);
 }
 
-function yoke(m,mark,solid) {
+function yoke(m,mark,solid,combined) {
   for(const sign of [-1,1]) {
     const x=.823*sign;
     m.box("basalt",[x,.112,0],[.35,.224,.805],.02,"chip");
     m.box("bronze",[x,.25,0],[.279,.104,.38],.011,"brass");
-    m.box("heartwood",[x,1.261,0],[.206,2.102,.237],.013,"oak");
+    if (combined) {
+      // octagonal upright, flared hand-cut shoes and bearing blocks
+      m.turn("heartwood",[x,0,0],Y,[[.21,.126],[.46,.132,"oak"],[.60,.115],[.88,.108,"heartwood"],[1.44,.105],[1.84,.124,"oak"],[1.92,.137],[2.27,.134]],8)
+      m.box("oak",[x,2.14,0],[.269,.284,.259],.035,"honey")
+      m.box("iron",[x,1.86,0],[.275,.061,.279],.018)
+      for(const side of [-1,1]){
+        m.rod("iron",[x+.065*sign,.529,.091*side],[x+.065*sign,1.86,.091*side],.019)
+        m.stud([x,2.122,.133*side],mul(Z,side),.047,"bronze")
+      }
+    } else {
+      m.box("heartwood",[x,1.261,0],[.206,2.102,.237],.013,"oak");
+    }
     for(const side of [-1,1]) {
       m.beam("oak",[x,.24,side*.326],[x,1.025,side*.095],.108,.123,.009,X);
       m.box("iron",[x,.302,side*.313],[.146,.174,.118],.006);
@@ -71,8 +82,17 @@ function yoke(m,mark,solid) {
     solid([x,.112,0],[.35,.224,.805]);
     solid([x,1.259,0],[.238,2.07,.27]);
   }
-  m.box("oak",[0,2.359,0],[1.991,.231,.265],.015,"honey");
-  m.box("iron",[0,2.477,0],[1.99,.038,.282],.006);
+  if (combined) {
+    m.prism("oak",[[-.994,2.338],[-.76,2.244],[.76,2.244],[.994,2.338],[.994,2.399],[.622,2.455],[0,2.484],[-.622,2.455],[-.994,2.399]],-.137,.137,"z",.018,"honey")
+    for (const side of [-1,1]){
+      m.beam("iron",[0,2.476,0],[side*.99,2.409,0],.038,.307,.007)
+      m.prism("heartwood",[[side*.794,1.85],[side*.752,1.89],[side*.609,2.078],[side*.412,2.176],[side*.252,2.244],[side*.794,2.319]],-.116,.116,"z",.014,"oak")
+      m.beam("bronze",[side*.77,1.898,.124],[side*.406,2.24,.124],.047,.042,.009)
+    }
+  } else {
+    m.box("oak",[0,2.359,0],[1.991,.231,.265],.015,"honey");
+    m.box("iron",[0,2.477,0],[1.99,.038,.282],.006);
+  }
   for(const s of [-1,1]) {
     m.box("bronze",[0,2.276,.109*s],[.149,.426,.054],.006,"brass");
     m.stud([0,2.338,.137*s],mul(Z,s),.03,"iron");
@@ -170,8 +190,8 @@ function winch(m,mark,solid) {
   mark("axle","hinge",[-.628,.733,0],mul(X,-1));
 }
 
-export function foundry(make) {
+export function foundry(make,combined=false) {
   make("winding-drum","Brake and winding drum","machine",["winch","hemp","ratchet"],"iron",winch);
   make("sounding-bell","River warning bell","prop",["bell","hanging","hollow"],"bronze",bell);
-  make("bell-yoke","Proof frame and axle","machine",["timber","suspension"],"oak",yoke);
+  make("bell-yoke","Proof frame and axle","machine",["timber","suspension"],"oak",(...args)=>yoke(...args,combined));
 }

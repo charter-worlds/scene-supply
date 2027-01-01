@@ -1,0 +1,508 @@
+{
+  "authored": [
+    ".github/",
+    "docs/",
+    "examples/",
+    "library/",
+    "previews/",
+    "root",
+    "site/"
+  ],
+  "breaks": [
+    {
+      "doors": 4,
+      "importedBy": [
+        "root"
+      ],
+      "importedByTests": [
+        "test"
+      ],
+      "kind": "part",
+      "name": "kit",
+      "partLabel": "kit"
+    },
+    {
+      "doors": 4,
+      "importedBy": [
+        "root"
+      ],
+      "importedByTests": [
+        "test"
+      ],
+      "kind": "part",
+      "name": "lib",
+      "partLabel": "lib"
+    },
+    {
+      "doors": 3,
+      "importedBy": [],
+      "importedByTests": [
+        "test"
+      ],
+      "kind": "part",
+      "name": "root",
+      "partLabel": "the repository root"
+    },
+    {
+      "doors": 3,
+      "importedBy": [],
+      "importedByTests": [
+        "test"
+      ],
+      "kind": "part",
+      "name": "site",
+      "partLabel": "the site"
+    },
+    {
+      "doors": 2,
+      "importedBy": [],
+      "importedByTests": [
+        "test"
+      ],
+      "kind": "part",
+      "name": "scripts",
+      "partLabel": "scripts"
+    },
+    {
+      "doors": 2,
+      "importedBy": [],
+      "importedByTests": [],
+      "kind": "part",
+      "name": "test",
+      "partLabel": "test"
+    }
+  ],
+  "changes": {
+    "fileCounts": {
+      "added": 2,
+      "assigned": 0,
+      "changed": 3,
+      "moved": 0,
+      "parts": 3,
+      "removed": 0,
+      "unassigned": 0
+    },
+    "items": [
+      {
+        "kind": "import-added",
+        "sentence": "test now imports scripts.",
+        "subjects": [
+          "test",
+          "scripts"
+        ]
+      },
+      {
+        "kind": "landing",
+        "sentence": "scripts/verified-archive.mjs is now read by .github/workflows/release.yml.",
+        "subjects": [
+          "scripts/verified-archive.mjs",
+          ".github/workflows/release.yml"
+        ]
+      },
+      {
+        "kind": "counts",
+        "sentence": "2 files added and 3 changed content, across 3 parts.",
+        "subjects": []
+      }
+    ],
+    "since": {
+      "commit": "b55bfc1eb2524522c72cb3cf389f639469b69799",
+      "generatedAt": "2027-01-01T11:50:24.324Z"
+    },
+    "unchanged": false
+  },
+  "changesTogether": [],
+  "changesTogetherNote": [
+    "Window: 180 days; a pair counts from 3 shared commits, since the window holds fewer than 30 qualifying commits."
+  ],
+  "changesTogetherWithTests": 0,
+  "commit": "6a7a7f78ac8cf1c18a06fac155afb144a79a8f5d",
+  "defaultBranch": "release/scene-supply-010",
+  "derived": "13 parts, mostly JavaScript (24 files), GDScript (6), CSS (4), Astro (3), HTML (2), TypeScript (2) and shell (1). Work enters through 6 doors; Verify and Publish each reach 6 parts, and Verify is followed because a pull request goes through it. It publishes a package to npm, chosen at run time. It deploys a site to GitHub Pages. People run scene-supply. People run the game.",
+  "doors": [
+    {
+      "checks": [],
+      "checksCount": 0,
+      "checksMore": 0,
+      "file": ".github/workflows/ci.yml",
+      "id": ".github/workflows/ci.yml",
+      "landings": [],
+      "name": "Verify",
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "root",
+          "depth": 0,
+          "files": 1
+        },
+        {
+          "boundary": "scripts",
+          "depth": 0,
+          "files": 3
+        },
+        {
+          "boundary": "site",
+          "depth": 0,
+          "files": 8
+        },
+        {
+          "boundary": "test",
+          "depth": 0,
+          "files": 6
+        },
+        {
+          "boundary": "kit",
+          "depth": 1,
+          "files": 8
+        },
+        {
+          "boundary": "lib",
+          "depth": 1,
+          "files": 2
+        }
+      ],
+      "runs": [
+        "scripts/check-artifact.mjs",
+        "scripts/smoke.mjs",
+        "site/catalog.mjs",
+        "supply.mjs",
+        "site/astro.config.mjs",
+        "site/src/",
+        "test/"
+      ],
+      "runsCount": 7,
+      "runsMore": 10,
+      "sends": [
+        "uploads coverage to Codecov"
+      ],
+      "stages": [],
+      "triggers": [
+        "on a pull request",
+        "on a push"
+      ],
+      "untracked": "site/dist/, which is not tracked"
+    },
+    {
+      "checks": [],
+      "checksCount": 0,
+      "checksMore": 0,
+      "file": ".github/workflows/release.yml",
+      "held": [
+        {
+          "checks": [],
+          "checksMore": 0,
+          "lead": "on a tag push",
+          "runs": [
+            "scripts/check-artifact.mjs",
+            "scripts/smoke.mjs",
+            "supply.mjs",
+            "test/"
+          ],
+          "runsMore": 6,
+          "when": "on a tag push"
+        }
+      ],
+      "id": ".github/workflows/release.yml",
+      "landings": [],
+      "name": "Publish",
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "root",
+          "depth": 0,
+          "files": 1
+        },
+        {
+          "boundary": "scripts",
+          "depth": 0,
+          "files": 3
+        },
+        {
+          "boundary": "test",
+          "depth": 0,
+          "files": 6
+        },
+        {
+          "boundary": "kit",
+          "depth": 1,
+          "files": 8
+        },
+        {
+          "boundary": "lib",
+          "depth": 1,
+          "files": 2
+        },
+        {
+          "boundary": "site",
+          "depth": 1,
+          "files": 1
+        }
+      ],
+      "runs": [],
+      "runsCount": 0,
+      "runsMore": 0,
+      "sends": [
+        "publishes a package to npm, chosen at run time, on a tag push"
+      ],
+      "stages": [],
+      "triggers": [
+        "by hand"
+      ]
+    },
+    {
+      "checks": [],
+      "checksCount": 0,
+      "checksMore": 0,
+      "file": ".github/workflows/pages.yml",
+      "held": [
+        {
+          "checks": [],
+          "checksMore": 0,
+          "lead": "on main",
+          "runs": [
+            "site/catalog.mjs",
+            "site/astro.config.mjs",
+            "site/src/"
+          ],
+          "runsMore": 0,
+          "when": "on main"
+        }
+      ],
+      "id": ".github/workflows/pages.yml",
+      "landings": [],
+      "name": "Documentation",
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "site",
+          "depth": 0,
+          "files": 8
+        }
+      ],
+      "runs": [],
+      "runsCount": 0,
+      "runsMore": 0,
+      "sends": [
+        "deploys the site when run by hand with publish true"
+      ],
+      "stages": [],
+      "triggers": [
+        "by hand"
+      ],
+      "untracked": "site/dist/, which is not tracked"
+    },
+    {
+      "checks": [],
+      "checksCount": 0,
+      "checksMore": 0,
+      "file": "package.json",
+      "id": "package.json#scene-supply",
+      "kind": "command",
+      "landings": [],
+      "name": "scene-supply",
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "root",
+          "depth": 0,
+          "files": 1
+        },
+        {
+          "boundary": "kit",
+          "depth": 1,
+          "files": 8
+        },
+        {
+          "boundary": "lib",
+          "depth": 1,
+          "files": 2
+        }
+      ],
+      "runs": [
+        "supply.mjs"
+      ],
+      "runsCount": 1,
+      "runsMore": 0,
+      "sends": [],
+      "stages": [],
+      "triggers": []
+    },
+    {
+      "checks": [],
+      "checksCount": 0,
+      "checksMore": 0,
+      "file": "package.json",
+      "id": "package.json#@charter-worlds/scene-supply",
+      "kind": "package",
+      "landings": [],
+      "name": "@charter-worlds/scene-supply",
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "kit",
+          "depth": 0,
+          "files": 1
+        },
+        {
+          "boundary": "lib",
+          "depth": 0,
+          "files": 2
+        }
+      ],
+      "runs": [
+        "lib/library.mjs",
+        "kit/intent.mjs"
+      ],
+      "runsCount": 2,
+      "runsMore": 0,
+      "sends": [],
+      "stages": [],
+      "triggers": [],
+      "unpublished": true
+    },
+    {
+      "app": "game",
+      "checks": [],
+      "checksCount": 0,
+      "checksMore": 0,
+      "file": "project.godot",
+      "id": "project.godot#the game",
+      "kind": "command",
+      "landings": [],
+      "name": "the game",
+      "pushes": false,
+      "reach": [
+        {
+          "boundary": "godot",
+          "depth": 0,
+          "files": 4
+        }
+      ],
+      "runs": [
+        "godot/studio.tscn"
+      ],
+      "runsCount": 1,
+      "runsMore": 0,
+      "sends": [],
+      "stages": [],
+      "triggers": []
+    }
+  ],
+  "duplicates": [],
+  "duplicatesLead": null,
+  "duplicatesNote": [],
+  "edges": [
+    {
+      "from": "root",
+      "fromTests": false,
+      "to": "kit"
+    },
+    {
+      "from": "root",
+      "fromTests": false,
+      "to": "lib"
+    },
+    {
+      "from": "test",
+      "fromTests": true,
+      "to": "kit"
+    },
+    {
+      "from": "test",
+      "fromTests": true,
+      "to": "lib"
+    },
+    {
+      "from": "test",
+      "fromTests": true,
+      "to": "root"
+    },
+    {
+      "from": "test",
+      "fromTests": true,
+      "to": "scripts"
+    },
+    {
+      "from": "test",
+      "fromTests": true,
+      "to": "site"
+    }
+  ],
+  "engine": "1.29.0",
+  "generated": [],
+  "generatedAt": "2027-01-01T11:53:50.949Z",
+  "limits": [
+    "1 import could not be resolved: `test/cli.test.mjs` imports a path built at run time.",
+    "6 writes and 24 reads use paths built at run time and are not named here.",
+    "1 write goes to places this repository does not track, so it is not listed as generated.",
+    "10 writes and 21 reads go to a path their caller passes, not to this repository.",
+    "9 reads go to the directory the command is run in (godot/, index.html, kit/ and 3 more places), not to this repository.",
+    "5 writes and 3 reads go to a temporary directory, not to this repository.",
+    "7 commands are built at run time and not followed.",
+    "Statistics confidence is low: fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions."
+  ],
+  "mainDoor": ".github/workflows/ci.yml",
+  "partLabels": {
+    ".github": ".github",
+    "docs": "docs",
+    "examples": "examples",
+    "godot": "godot",
+    "kit": "kit",
+    "lib": "lib",
+    "library": "library",
+    "previews": "previews",
+    "root": "the repository root",
+    "scripts": "scripts",
+    "site": "the site",
+    "test": "test",
+    "web": "web"
+  },
+  "parts": 13,
+  "readers": [],
+  "repo": "charter-worlds/scene-supply",
+  "sequences": [],
+  "startBeside": [
+    {
+      "files": [
+        "kit/fittings.mjs",
+        "kit/foundry.mjs",
+        "kit/workshop.mjs"
+      ],
+      "from": "kit/river.mjs"
+    }
+  ],
+  "startDoor": ".github/workflows/ci.yml",
+  "startHere": [
+    ".github/workflows/ci.yml",
+    "supply.mjs",
+    "kit/river.mjs",
+    "kit/architecture.mjs",
+    "kit/mesh.mjs"
+  ],
+  "summary": "Build modular Godot rooms with 24 models, 30 assemblies and a searchable offline catalog.",
+  "summaryFrom": "person",
+  "testFiles": 6,
+  "testedBy": {
+    "godot": 0,
+    "kit": 4,
+    "lib": 4,
+    "scripts": 1,
+    "web": 1
+  },
+  "testedCodeParts": 5,
+  "unnamedWrites": 6,
+  "unread": [],
+  "unreadFiles": 0,
+  "unreadNote": [],
+  "untested": [
+    {
+      "part": "godot",
+      "partLabel": "godot",
+      "testedBy": 0
+    }
+  ],
+  "untestedNote": [
+    "verify.sh runs in no workflow."
+  ],
+  "written": 0
+}

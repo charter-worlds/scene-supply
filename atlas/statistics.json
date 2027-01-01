@@ -1,0 +1,1435 @@
+{
+  "authorship": {
+    "parts": [],
+    "places": []
+  },
+  "boundaries": [
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": ".github",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "docs",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "examples",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "godot",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": [
+          "root",
+          "test"
+        ]
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "kit",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": [
+          "root",
+          "test"
+        ]
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "lib",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "library",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "previews",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": [
+          "test"
+        ]
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "root",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": [
+          "test"
+        ]
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "scripts",
+      "qualifyingSourceCommits": 1,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": [
+          "test"
+        ]
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "site",
+      "qualifyingSourceCommits": 1,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "test",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    },
+    {
+      "breakage": {
+        "coChangesOnly": [],
+        "collapsed": false,
+        "confidence": "low",
+        "importsAndCoChanges": [],
+        "importsOnly": []
+      },
+      "cohesion": null,
+      "cohesionDropped": false,
+      "confidence": "low",
+      "highWater": null,
+      "name": "web",
+      "qualifyingSourceCommits": 0,
+      "rebaseline": null
+    }
+  ],
+  "churn": {
+    "definition": "commits is how many commits in the window touch the file, including merges and commits dropped from coupling. lines is added plus deleted in those commits.",
+    "files": [
+      {
+        "commits": 1,
+        "lines": 4,
+        "path": ".gitattributes"
+      },
+      {
+        "commits": 2,
+        "lines": 56,
+        "path": ".github/workflows/ci.yml"
+      },
+      {
+        "commits": 1,
+        "lines": 43,
+        "path": ".github/workflows/pages.yml"
+      },
+      {
+        "commits": 1,
+        "lines": 45,
+        "path": ".github/workflows/publish.yml"
+      },
+      {
+        "commits": 1,
+        "lines": 4,
+        "path": ".github/workflows/release.yml"
+      },
+      {
+        "commits": 4,
+        "lines": 21,
+        "path": ".gitignore"
+      },
+      {
+        "commits": 1,
+        "lines": 15,
+        "path": "ART.md"
+      },
+      {
+        "commits": 1,
+        "lines": 11,
+        "path": "CHANGELOG.md"
+      },
+      {
+        "commits": 1,
+        "lines": 96,
+        "path": "HANDBOOK.md"
+      },
+      {
+        "commits": 1,
+        "lines": 26,
+        "path": "LICENSE"
+      },
+      {
+        "commits": 2,
+        "lines": 57,
+        "path": "README.es.md"
+      },
+      {
+        "commits": 2,
+        "lines": 57,
+        "path": "README.fr.md"
+      },
+      {
+        "commits": 2,
+        "lines": 57,
+        "path": "README.hi.md"
+      },
+      {
+        "commits": 2,
+        "lines": 57,
+        "path": "README.it.md"
+      },
+      {
+        "commits": 2,
+        "lines": 57,
+        "path": "README.ja.md"
+      },
+      {
+        "commits": 4,
+        "lines": 183,
+        "path": "README.md"
+      },
+      {
+        "commits": 2,
+        "lines": 57,
+        "path": "README.pt-BR.md"
+      },
+      {
+        "commits": 2,
+        "lines": 57,
+        "path": "README.zh.md"
+      },
+      {
+        "commits": 2,
+        "lines": 30,
+        "path": "SCORECARD.md"
+      },
+      {
+        "commits": 1,
+        "lines": 9,
+        "path": "SECURITY.md"
+      },
+      {
+        "commits": 2,
+        "lines": 62,
+        "path": "SHIP_GATE.md"
+      },
+      {
+        "commits": 4,
+        "lines": 147,
+        "path": "atlas/README.md"
+      },
+      {
+        "commits": 1,
+        "lines": 54,
+        "path": "atlas/boundaries.yaml"
+      },
+      {
+        "commits": 4,
+        "lines": 627,
+        "path": "atlas/page.json"
+      },
+      {
+        "commits": 4,
+        "lines": 1775,
+        "path": "atlas/statistics.json"
+      },
+      {
+        "commits": 4,
+        "lines": 6055,
+        "path": "atlas/structure.json"
+      },
+      {
+        "commits": 1,
+        "lines": 28,
+        "path": "docs/design.md"
+      },
+      {
+        "commits": 1,
+        "lines": 56,
+        "path": "docs/import.md"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "docs/mark.png"
+      },
+      {
+        "commits": 2,
+        "lines": 12,
+        "path": "examples/bench.json"
+      },
+      {
+        "commits": 2,
+        "lines": 42,
+        "path": "examples/river-ward.json"
+      },
+      {
+        "commits": 2,
+        "lines": 106,
+        "path": "godot/bake.gd"
+      },
+      {
+        "commits": 1,
+        "lines": 14,
+        "path": "godot/finish/CREDITS.md"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "godot/finish/bronze.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "godot/finish/iron.png"
+      },
+      {
+        "commits": 1,
+        "lines": 6,
+        "path": "godot/finish/manifest.json"
+      },
+      {
+        "commits": 1,
+        "lines": 98,
+        "path": "godot/finish/patina.gdshader"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "godot/finish/slate.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "godot/finish/wood.png"
+      },
+      {
+        "commits": 1,
+        "lines": 14,
+        "path": "godot/halo.gdshader"
+      },
+      {
+        "commits": 1,
+        "lines": 254,
+        "path": "godot/studio.gd"
+      },
+      {
+        "commits": 1,
+        "lines": 6,
+        "path": "godot/studio.tscn"
+      },
+      {
+        "commits": 2,
+        "lines": 212,
+        "path": "godot/supply.gd"
+      },
+      {
+        "commits": 1,
+        "lines": 152,
+        "path": "godot/verify.gd"
+      },
+      {
+        "commits": 2,
+        "lines": 52,
+        "path": "godot/verify_baked.gd"
+      },
+      {
+        "commits": 2,
+        "lines": 77,
+        "path": "godot/ward.gd"
+      },
+      {
+        "commits": 2,
+        "lines": 38,
+        "path": "index.html"
+      },
+      {
+        "commits": 2,
+        "lines": 99,
+        "path": "kit/README.md"
+      },
+      {
+        "commits": 2,
+        "lines": 324,
+        "path": "kit/architecture.mjs"
+      },
+      {
+        "commits": 1,
+        "lines": 148,
+        "path": "kit/fittings.mjs"
+      },
+      {
+        "commits": 2,
+        "lines": 209,
+        "path": "kit/foundry.mjs"
+      },
+      {
+        "commits": 1,
+        "lines": 99,
+        "path": "kit/glb.mjs"
+      },
+      {
+        "commits": 2,
+        "lines": 288,
+        "path": "kit/intent.mjs"
+      },
+      {
+        "commits": 1,
+        "lines": 144,
+        "path": "kit/mesh.mjs"
+      },
+      {
+        "commits": 2,
+        "lines": 31,
+        "path": "kit/river.mjs"
+      },
+      {
+        "commits": 2,
+        "lines": 272,
+        "path": "kit/workshop.mjs"
+      },
+      {
+        "commits": 2,
+        "lines": 219,
+        "path": "lib/library.mjs"
+      },
+      {
+        "commits": 1,
+        "lines": 106,
+        "path": "lib/model.mjs"
+      },
+      {
+        "commits": 1,
+        "lines": 1,
+        "path": "library/.gdignore"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/arch-doorway/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 473,
+        "path": "library/arch-doorway/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/arch-doorway/r2/asset.glb"
+      },
+      {
+        "commits": 1,
+        "lines": 469,
+        "path": "library/arch-doorway/r2/record.json"
+      },
+      {
+        "commits": 2,
+        "lines": 860,
+        "path": "library/assemblies.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/banded-crate/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 113,
+        "path": "library/banded-crate/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/bell-yoke/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 162,
+        "path": "library/bell-yoke/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/bell-yoke/r2/asset.glb"
+      },
+      {
+        "commits": 1,
+        "lines": 158,
+        "path": "library/bell-yoke/r2/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/bench-vise/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 134,
+        "path": "library/bench-vise/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/bronze-rail/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 124,
+        "path": "library/bronze-rail/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/cargo-pallet/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 158,
+        "path": "library/cargo-pallet/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/drain-floor/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 155,
+        "path": "library/drain-floor/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/fitters-bench/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 222,
+        "path": "library/fitters-bench/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/fitters-bench/r2/asset.glb"
+      },
+      {
+        "commits": 1,
+        "lines": 218,
+        "path": "library/fitters-bench/r2/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/forge-wall/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 142,
+        "path": "library/forge-wall/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/forge-wall/r2/asset.glb"
+      },
+      {
+        "commits": 1,
+        "lines": 139,
+        "path": "library/forge-wall/r2/record.json"
+      },
+      {
+        "commits": 2,
+        "lines": 157,
+        "path": "library/index.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/mooring-bollard/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 135,
+        "path": "library/mooring-bollard/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/oak-door/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 387,
+        "path": "library/oak-door/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/oak-floor/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 136,
+        "path": "library/oak-floor/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/oak-floor/r2/asset.glb"
+      },
+      {
+        "commits": 1,
+        "lines": 132,
+        "path": "library/oak-floor/r2/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/pour-ladle/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 121,
+        "path": "library/pour-ladle/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/rail-post/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 205,
+        "path": "library/rail-post/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/shop-stool/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 95,
+        "path": "library/shop-stool/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/slate-floor/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 139,
+        "path": "library/slate-floor/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/slate-floor/r2/asset.glb"
+      },
+      {
+        "commits": 1,
+        "lines": 135,
+        "path": "library/slate-floor/r2/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/smith-anvil/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 133,
+        "path": "library/smith-anvil/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/sounding-bell/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 157,
+        "path": "library/sounding-bell/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/stone-stair/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 172,
+        "path": "library/stone-stair/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/tool-chest/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 112,
+        "path": "library/tool-chest/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/vent-wall/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 157,
+        "path": "library/vent-wall/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/vent-wall/r2/asset.glb"
+      },
+      {
+        "commits": 1,
+        "lines": 154,
+        "path": "library/vent-wall/r2/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/watch-lantern/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 122,
+        "path": "library/watch-lantern/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/water-cask/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 98,
+        "path": "library/water-cask/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "library/winding-drum/r1/asset.glb"
+      },
+      {
+        "commits": 2,
+        "lines": 200,
+        "path": "library/winding-drum/r1/record.json"
+      },
+      {
+        "commits": 1,
+        "lines": 19,
+        "path": "package-lock.json"
+      },
+      {
+        "commits": 3,
+        "lines": 81,
+        "path": "package.json"
+      },
+      {
+        "commits": 1,
+        "lines": 1,
+        "path": "previews/.gdignore"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/088e157ffbd33f7f9d3bfb5771492f6721909844381e21bd73f5ea2ba0df2ac9.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/0b0dc0584225e1d2b559af5b37745a99b657de257139818c985c82cfb0f440fc.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "previews/0b6294f54c0847ae78989c4bca952de9a2fb46e12651364d6d60dd97c381ba23.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/1db9de47c418073d8c6e99c9dd5a69afad3ce141e1c86c4716bfcdaf120c98f5.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/2477bdf053946c060b1119973606a34cd88ce2203cb2cc7c1ec19035e6c63e6d.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/3c878d6aff128475316656c6f1d90ab2146aaa89cf5b307e884a04a9d8f059c5.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/3e96c9f727ffd40859593699f4c722b7e0b12a4a90797fb80917a5ab3faf8120.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/3f2d0e4546af11ea75512a9c02e85854445f7e01ca4cf11573e7921da9ef140b.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/49e758e85d7ba5a49b12f36adbc11a8a78ad54c814cc8f861299d7c6d8db5ecb.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/4bab5b98d9685f728b926110f4ef617c9c3db582f0450a379d656335e53c65a6.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "previews/4e09e79ef191b79b765d2d7696a85612bfc99872e0eb9eeba2af23cfb1681f27.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/4e50b3d15a70f83a67c39e16c9a74cb967e7c67d0bb39bb7a40317c9663c5148.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/4f138e3cf42980093d42cc66b1ee754ad67a4bfb76afc388779a909707230ad0.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "previews/53112cd0056991edd8a08aaa2927b76ace838b22e73acf4a04a70b014d76bf8a.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/59894ff1c5532f1f7718176c9330aed59eadf08ecf18db0f1fd63ea6bbcb1c1a.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "previews/6e9fe468c86b7ba435411928ec51e767110ee531d512dc505c9adf91aa0e5942.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/929894dcb3672cc7e51dd6285953f35e051a4bc76eef3b8269801faa673dc775.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/99b2844b07e0e1cb37755878a0a0435e1fe79475b36ae80bf4a327378f7fb172.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/9f4b04207b2f4f065bd120a3983e3554373326a2e45152b7e10254961094871d.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/a67106ab3c4e425f361edfc971b97794497edd2206ceed319aea74fc0020454f.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/b00d97e6a7500099d282f693ad3a098dc66148e9fdfbc7f8243f51680e61be23.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "previews/b15a9935f18060993829e2e9ad3b70e93e360dc3f25e91581a8802a720571465.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/b306d6a20cdba90058b83f5c1e5d47824fddbfb75804fe2ebce648d08f3e3802.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/b421d9b3434a5fe63bd779fbb57fb3f4bd743046dcadc0014f77721d1b160c43.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/b48303ebd626587573e61a1b3f9a5b3496725346cb4899ff2bb3ee6aa0890dee.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "previews/b8c1c01c7c1fc9891bd01561975bef7a268cde71a15fd66c541252390430cb1b.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/change-level-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/check-delivery-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/clamp-work-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/close-passage-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/cross-gap-set.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "previews/d66c171badc8bf3554b0ed3b398305f0aeb7d1330506cb5749f068b1ba5c40f0.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/dc4a28d4b1af15fe12e8b10b7a6387883c3aa2967c0180762f82633fcb560256.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/drain-water-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/ed81e9c156934bfa1957316b71e1bf6ad846e7b2ca8f5afdd1db13cc62298ef5.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/enclose-bay-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/f5e37c93aaf8dcf461a8725c77f46229904357aa3b596257d3e9b7e1f561f790.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/f8b0b7efe4976ff6d5578295c43367ab169e1c06e848f41607e597c0b225b4ec.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/guard-corner-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/guard-edge-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/guard-long-edge-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/haul-load-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/lay-boards-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/light-bench-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/light-path-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/mark-entry-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/moor-boat-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/night-repairs-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/open-passage-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/pave-floor-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/pour-metal-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/provide-seat-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/river-ward.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/shape-metal-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/signal-harbor-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/sound-alarm-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/stack-cargo-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/stage-cargo-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/store-tools-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/store-water-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/support-bell-set.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "previews/vent-heat-set.png"
+      },
+      {
+        "commits": 1,
+        "lines": 22,
+        "path": "project.godot"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "release.yml}"
+      },
+      {
+        "commits": 1,
+        "lines": 54,
+        "path": "scripts/check-artifact.mjs"
+      },
+      {
+        "commits": 1,
+        "lines": 35,
+        "path": "scripts/smoke.mjs"
+      },
+      {
+        "commits": 2,
+        "lines": 36,
+        "path": "site/astro.config.mjs"
+      },
+      {
+        "commits": 1,
+        "lines": 98,
+        "path": "site/catalog-files.json"
+      },
+      {
+        "commits": 1,
+        "lines": 32,
+        "path": "site/catalog.mjs"
+      },
+      {
+        "commits": 1,
+        "lines": 6635,
+        "path": "site/package-lock.json"
+      },
+      {
+        "commits": 1,
+        "lines": 24,
+        "path": "site/package.json"
+      },
+      {
+        "commits": 2,
+        "lines": 9,
+        "path": "site/public/favicon.svg"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "site/public/media/close-passage.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "site/public/media/combined.png"
+      },
+      {
+        "commits": 2,
+        "lines": 0,
+        "path": "site/public/media/icon.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "site/public/media/night-repairs.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "site/public/media/original.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "site/public/media/sound-alarm.png"
+      },
+      {
+        "commits": 1,
+        "lines": 0,
+        "path": "site/src/assets/logo.png"
+      },
+      {
+        "commits": 1,
+        "lines": 17,
+        "path": "site/src/components/MarkdownContent.astro"
+      },
+      {
+        "commits": 1,
+        "lines": 32,
+        "path": "site/src/components/Search.astro"
+      },
+      {
+        "commits": 1,
+        "lines": 8,
+        "path": "site/src/content.config.ts"
+      },
+      {
+        "commits": 1,
+        "lines": 38,
+        "path": "site/src/content/docs/handbook/getting-started.md"
+      },
+      {
+        "commits": 1,
+        "lines": 29,
+        "path": "site/src/content/docs/handbook/index.md"
+      },
+      {
+        "commits": 1,
+        "lines": 48,
+        "path": "site/src/content/docs/handbook/reference.md"
+      },
+      {
+        "commits": 1,
+        "lines": 3,
+        "path": "site/src/content/i18n/en.json"
+      },
+      {
+        "commits": 2,
+        "lines": 118,
+        "path": "site/src/pages/index.astro"
+      },
+      {
+        "commits": 1,
+        "lines": 23,
+        "path": "site/src/site-config.ts"
+      },
+      {
+        "commits": 1,
+        "lines": 3,
+        "path": "site/src/styles/global.css"
+      },
+      {
+        "commits": 2,
+        "lines": 48,
+        "path": "site/src/styles/showcase.css"
+      },
+      {
+        "commits": 1,
+        "lines": 101,
+        "path": "site/src/styles/starlight-custom.css"
+      },
+      {
+        "commits": 1,
+        "lines": 5,
+        "path": "site/tsconfig.json"
+      },
+      {
+        "commits": 2,
+        "lines": 146,
+        "path": "supply.mjs"
+      },
+      {
+        "commits": 1,
+        "lines": 23,
+        "path": "test/catalog.test.mjs"
+      },
+      {
+        "commits": 1,
+        "lines": 55,
+        "path": "test/cli.test.mjs"
+      },
+      {
+        "commits": 1,
+        "lines": 80,
+        "path": "test/combined.test.mjs"
+      },
+      {
+        "commits": 2,
+        "lines": 71,
+        "path": "test/intent.test.mjs"
+      },
+      {
+        "commits": 1,
+        "lines": 161,
+        "path": "test/library.test.mjs"
+      },
+      {
+        "commits": 1,
+        "lines": 3,
+        "path": "verify.sh"
+      },
+      {
+        "commits": 2,
+        "lines": 293,
+        "path": "web/intent.js"
+      },
+      {
+        "commits": 2,
+        "lines": 36,
+        "path": "web/shelf.html"
+      },
+      {
+        "commits": 2,
+        "lines": 188,
+        "path": "web/shelf.js"
+      },
+      {
+        "commits": 1,
+        "lines": 49,
+        "path": "web/style.css"
+      }
+    ]
+  },
+  "confidence": {
+    "level": "low",
+    "reason": "fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions"
+  },
+  "generatedAt": "2027-01-01T11:53:50.949Z",
+  "generatedFrom": {
+    "commit": "6a7a7f78ac8cf1c18a06fac155afb144a79a8f5d"
+  },
+  "packageImports": {
+    "filesWithLeftOutImports": 0,
+    "importSitesNotPackageNames": 0,
+    "importSitesPackageInternal": 0,
+    "importSitesResolvedInRepository": 0,
+    "namesLeftOut": {},
+    "namesLeftOutOmitted": 0
+  },
+  "pairs": [],
+  "parameters": {
+    "appliedChangesetLimit": 50,
+    "changeset": 50,
+    "changesetFraction": 0.25,
+    "cohesionDrop": 0.2,
+    "couplingPopulation": "source",
+    "fallenShared": 3,
+    "floor": "fallen",
+    "floorHeld": false,
+    "floorTrigger": "both",
+    "headDate": "2027-01-01T06:50:53-05:00",
+    "inScopeFiles": 229,
+    "pinnedStart": null,
+    "priorFloor": "fallen",
+    "qualifyingCommits": 4,
+    "qualifyingMinimum": 30,
+    "revisions": 5,
+    "shared": 10,
+    "sharedFloorUsed": 3,
+    "since": "2026-07-05T11:50:53.000Z",
+    "sourceExtensions": [
+      ".js",
+      ".mjs",
+      ".cjs",
+      ".jsx",
+      ".ts",
+      ".tsx",
+      ".mts",
+      ".cts",
+      ".py",
+      ".rs",
+      ".gd"
+    ],
+    "sourceFileReach": 20,
+    "sourceFileRise": 25,
+    "sourceFilesReachingStrongFloor": 0,
+    "strength": 0.5,
+    "windowDays": 180
+  },
+  "strengthDefinition": "strength is the shared qualifying commits divided by either. either is the number of qualifying commits that touch either file."
+}

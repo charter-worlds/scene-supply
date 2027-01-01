@@ -9,3 +9,13 @@ out/
 scratch/
 coverage/
 library/.importing/
+
+/dist/
+/site/.astro/
+/site/dist/
+/site/node_modules/
+.polyglot-cache.json
+*.tgz
+!site/public/media/*.mp4
+!site/public/media/*.webm
+/coverage.lcov

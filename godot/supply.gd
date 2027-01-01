@@ -36,6 +36,7 @@ func _build(id: String, revision: int, expected: String) -> Node3D:
 	var piece := Node3D.new()
 	piece.name = id
 	piece.set_meta("supply_id", "%s@%d" % [id, revision])
+	piece.set_meta("river_ward", raw.source.get("scope") == "cc-by-4.0" and raw.source.get("author") == "Charter Worlds" and raw.source.get("origin","").begins_with("River Ward · kit/river.mjs"))
 	piece.set_meta("surface", raw.surface)
 	piece.set_meta("sha256", raw.sha256)
 	piece.set_meta("bounds", raw.bounds)
@@ -65,7 +66,7 @@ func _build(id: String, revision: int, expected: String) -> Node3D:
 			body.add_child(collision)
 	return piece
 
-func piece(id: String, revision: int = 1, expected: String = "") -> Node3D:
+func piece(id: String, revision: int = 1, expected: String = "", apply_finish := true) -> Node3D:
 	var ref := "%s@%d" % [id, revision]
 	if not _templates.has(ref):
 		var fresh := _build(id, revision, expected)
@@ -75,7 +76,9 @@ func piece(id: String, revision: int = 1, expected: String = "") -> Node3D:
 	var model: Node3D = _templates[ref]
 	if not expected.is_empty() and model.get_meta("sha256") != expected:
 		return null
-	return model.duplicate() as Node3D
+	var result := model.duplicate() as Node3D
+	if apply_finish and result.get_meta("river_ward"): shade(result)
+	return result
 
 ## Give both pieces the same parent. Rotate the guest first. This preserves
 ## yaw and rejects different kinds and non-opposing faces without moving it.
@@ -105,16 +108,99 @@ func assembly(id: String) -> Node3D:
 	var group := Node3D.new()
 	group.name = id
 	for placement in plans[id]:
-		var item := piece(placement.id, int(placement.revision))
+		var item := piece(placement.id, int(placement.revision), "", false)
 		if not item:
 			group.free()
 			return null
 		group.add_child(item, true)
 		item.position = vec(placement.at)
 		item.rotation_degrees.y = placement.yaw
+	shade(group)
 	return group
 
 func dispose() -> void:
 	for node in _templates.values():
 		node.free()
 	_templates.clear()
+
+const FINISH_FILES = ["patina.gdshader","wood.png","iron.png","bronze.png","slate.png","CREDITS.md"]
+var sheets := {}
+var _shader: Shader
+
+# Use the shader shipped with this script. A foreign pack never supplies
+# executable shader code to the baker. All resources embed in the saved scene.
+func _load_finish() -> bool:
+	if _shader: return true
+	var base: String = get_script().resource_path.get_base_dir()
+	var folder := base.path_join(".finish" if DirAccess.dir_exists_absolute(base.path_join(".finish")) else "finish")
+	var shader_file := folder.path_join("patina.gdshader")
+	if not FileAccess.file_exists(shader_file): return false
+	for name in ["slate","wood","bronze","iron"]:
+		var pixels := Image.load_from_file(folder.path_join(name+".png"))
+		if pixels == null: return false
+		pixels.generate_mipmaps()
+		sheets[["slate","wood","bronze","iron"].find(name)] = ImageTexture.create_from_image(pixels)
+	_shader = Shader.new()
+	_shader.code = FileAccess.get_file_as_string(shader_file)
+	return true
+
+## Call after placing a custom room. Footprints are stored in room space so
+## moving the baked assembly cannot drag its contact shadows over the floor.
+func shade(room: Node3D) -> void:
+	var parts := [room] if room.has_meta("supply_id") else room.get_children()
+	if not _load_finish(): return
+	var corners := PackedVector4Array()
+	var axes := PackedVector4Array()
+	for part in parts:
+		if not part.get_meta("river_ward",false): continue
+		if not part.has_node("Solid") or "floor" in str(part.get_meta("supply_id")):
+			continue
+		for box in part.get_node("Solid").get_children():
+			var half: Vector3 = box.shape.size * .5
+			var at: Vector3 = part.transform * box.position
+			if at.y - half.y > .06: continue
+			corners.append(Vector4(at.x,at.z,half.x,half.z))
+			axes.append(Vector4(part.basis.x.x,part.basis.x.z,part.basis.z.x,part.basis.z.z))
+	var count := mini(64,corners.size())
+	corners.resize(64)
+	axes.resize(64)
+	for part in parts:
+		if not part.get_meta("river_ward",false): continue
+		var key: String = part.get_meta("supply_id").split("@")[0]
+		var pos: Vector3 = part.position
+		for mesh in part.get_node("Art").find_children("*","MeshInstance3D",true,false):
+			# Surface overrides keep renderer references alive during a headless
+			# physics unload. Give the part its own surfaces instead.
+			var base_mesh: Mesh = mesh.get_meta("stock_mesh",mesh.mesh)
+			mesh.set_meta("stock_mesh",base_mesh)
+			var painted: Mesh = base_mesh.duplicate()
+			for i in base_mesh.get_surface_count():
+				var src := base_mesh.surface_get_material(i) as StandardMaterial3D
+				if not src: continue
+				var k := src.resource_name
+				if k.is_empty(): k = mesh.mesh.surface_get_name(i)
+				if k in ["ember","amber","pitch","rope"]: continue
+				var family := 0
+				if k in ["heartwood","honey","oak"]: family=1
+				elif k in ["bronze","brass","patina","verdigris"]: family=2
+				elif k in ["iron","steel"]: family=3
+				var finish := ShaderMaterial.new()
+				finish.shader = _shader
+				finish.set_shader_parameter("installed",part.basis)
+				finish.set_shader_parameter("placement",pos)
+				finish.set_shader_parameter("field",sheets[family])
+				finish.set_shader_parameter("pigment",src.albedo_color)
+				finish.set_shader_parameter("family",family)
+				finish.set_shader_parameter("metal",src.metallic)
+				finish.set_shader_parameter("matte",src.roughness)
+				finish.set_shader_parameter("upgrain",key in ["oak-door","water-cask","shop-stool"])
+				finish.set_shader_parameter("offset",Vector3(cos(pos.x*7.+pos.z),sin(pos.z*2.+pos.x),cos(pos.z)))
+				finish.set_shader_parameter("flue",key=="vent-wall")
+				finish.set_shader_parameter("post_height",2.24 if key=="bell-yoke" else (.694 if key=="fitters-bench" else -1.0))
+				if key.ends_with("floor"):
+					finish.set_shader_parameter("apron",true)
+					finish.set_shader_parameter("bounds_xz",corners)
+					finish.set_shader_parameter("axes",axes)
+					finish.set_shader_parameter("shadow_count",count)
+				painted.surface_set_material(i,finish)
+			mesh.mesh = painted

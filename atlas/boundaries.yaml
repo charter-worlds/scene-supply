@@ -1,0 +1,54 @@
+summary: "Build modular Godot rooms with 24 models, 30 assemblies and a searchable offline catalog."
+boundaries:
+  - name: .github
+    globs:
+      - .github/**
+    role: config
+  - name: docs
+    globs:
+      - docs/**
+    role: docs
+  - name: examples
+    globs:
+      - examples/**
+    role: data
+  - name: godot
+    globs:
+      - godot/**
+    role: code
+  - name: kit
+    globs:
+      - kit/**
+    role: code
+  - name: lib
+    globs:
+      - lib/**
+    role: code
+  - name: library
+    globs:
+      - library/**
+    role: data
+  - name: previews
+    globs:
+      - previews/**
+    role: data
+  - name: root
+    globs:
+      - "*"
+    role: config
+  - name: scripts
+    globs:
+      - scripts/**
+    role: code
+  - name: site
+    globs:
+      - site/**
+    role: site
+  - name: test
+    globs:
+      - test/**
+    role: test
+  - name: web
+    globs:
+      - web/**
+    role: code

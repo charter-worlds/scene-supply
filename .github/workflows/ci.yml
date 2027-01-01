@@ -1,0 +1,64 @@
+name: Verify
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: npm audit --audit-level=high
+      - run: npm ci --ignore-scripts && npm audit --audit-level=high && npm run build
+        working-directory: site
+      - run: npm run verify
+      - run: npm run coverage
+      - run: npx --yes @mcptoolshop/shipcheck@1.0.13 audit
+      - id: archive
+        run: npm run check:artifact
+      - name: Retain the checked package for review
+        if: >-
+          github.event.repository.private == false &&
+          ((github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository) ||
+           (github.event_name == 'push' && github.ref == 'refs/heads/main'))
+        uses: actions/upload-artifact@v4
+        with:
+          name: verified-package
+          path: ${{ steps.archive.outputs.archive }}
+          if-no-files-found: error
+          retention-days: 2
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.repository.private == false
+        with:
+          name: coverage
+          path: coverage.lcov
+          if-no-files-found: error
+          retention-days: 1
+
+  coverage:
+    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: coverage
+      - uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
+        with:
+          use_oidc: true
+          files: ./coverage.lcov
+          disable_search: true
+          fail_ci_if_error: true

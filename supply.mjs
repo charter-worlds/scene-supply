@@ -1,8 +1,9 @@
+#!/usr/bin/env node
 import {execFileSync} from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
 import {fileURLToPath} from 'node:url'
-import {tasks,findTasks,words} from './kit/intent.mjs'
+import {tasks,findTasks,words,relief} from './kit/intent.mjs'
 import {assemblies,catalog,folder,json,key,manifest,newest,pack,read,register,verifyPack} from './lib/library.mjs'
 import {expect} from './lib/model.mjs'
 
@@ -51,9 +52,12 @@ export async function main([cmd,...args]){
   if (!cmd || cmd==='--help') return console.log(usage)
   if (cmd==='river') {
     const {riverKit}=await import('./kit/river.mjs')
-    const source={author:'Charter Worlds',origin:'River Ward · kit/river.mjs · revision 1',
-      tool:'Scene Supply procedural kit 1',scope:'private',terms:'Original art for internal studio use'}
-    console.log(register(root,riverKit().map(r=>({...r,source,revision:1})))+' new revisions')
+    const edition=(r,n)=>({...r,revision:n,source:{
+      author:'Charter Worlds',origin:'River Ward · kit/river.mjs · revision '+n,
+      tool:'Scene Supply procedural kit '+n,scope:'cc-by-4.0',terms:'CC BY 4.0 · Charter Worlds · https://creativecommons.org/licenses/by/4.0/'}})
+    const originals=riverKit().map(r=>edition(r,1))
+    const revised=riverKit({combined:true}).filter(r=>relief.has(r.id)).map(r=>edition(r,2))
+    console.log(register(root,[...originals,...revised])+' new revisions')
     return refresh()
   }
   if (cmd==='import' && args.length===1) {
@@ -74,7 +78,7 @@ export async function main([cmd,...args]){
     return
   }
   if(cmd==='bake' && args.length===2) {
-    verifyPack(args[0])
+    verifyPack(args[0],here('godot/supply.gd'))
     expect(!fs.existsSync(args[1]),'Choose a fresh destination')
     const bin=process.env.GODOT_BIN || (process.platform==='win32'?'godot_console.exe':'godot')
     const opts=['--headless','--path',base,'--script','res://godot/bake.gd','--',...args.map(a=>path.resolve(a))]
@@ -105,7 +109,7 @@ export async function main([cmd,...args]){
     for(const r of newest(rows)) {
       const terms=[r.title,r.id,r.category,...r.tags,...r.materials,r.surface,...r.anchors.map(a=>a.kind)].join(' ').toLowerCase()
       if(args.every(q=>terms.includes(q.toLowerCase())) || (query.length &&
-        r.purposes?.some(p=>query.every(w=>words(p).includes(w))))) console.log(key(r).padEnd(24),r.title.padEnd(25),r.bounds.size.join(' × ')+' m')
+        r.purposes?.some(p=>query.every(w=>words(p).includes(w))))) console.log(key(r).padEnd(24),r.title.padEnd(25),r.bounds.size.join(' × ')+' m',rows.filter(x=>x.id===r.id && x.revision<r.revision).map(x=>'also '+key(x)).join(' '))
     }
     return
   }
@@ -116,6 +120,11 @@ export async function main([cmd,...args]){
   }
   throw new Error(usage)
 }
-if (process.argv[1] && path.resolve(process.argv[1])===fileURLToPath(import.meta.url)) {
-  main(process.argv.slice(2)).catch(e=>{console.error(e.message);process.exitCode=1})
+if (process.argv[1] && fs.realpathSync(process.argv[1])===fileURLToPath(import.meta.url)) {
+  main(process.argv.slice(2)).catch(e=>{
+    const runtime=['EACCES','EPERM','ENOSPC','ETIMEDOUT'].includes(e.code) || e.status!=null || e.syscall?.startsWith('spawn')
+    const message=e.code==='ENOENT'?'Required input or executable is missing':e.code||e.status!=null?'File operation or Godot bake failed':e instanceof SyntaxError?'Invalid JSON':e.message
+    console.error('SUPPLY_'+(runtime?'RUNTIME':'INPUT')+' · '+message+'\nHint: '+(runtime?'Check access, disk space and GODOT_BIN.':'Check the file, selection and destination. See scene-supply --help.'))
+    process.exitCode=runtime?2:1
+  })
 }

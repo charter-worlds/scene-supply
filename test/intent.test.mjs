@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import {assemblies,catalog,key,pack,read,verifyPack} from '../lib/library.mjs'
-import {findTasks,tasks} from '../kit/intent.mjs'
+import {findTasks,tasks,riverPin} from '../kit/intent.mjs'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
@@ -14,7 +14,10 @@ test('all authored names and IDs find their own assembly',()=>{
   const rows=catalog('library')
   assert.equal(Object.keys(assemblies(rows,tasks)).length,30)
   for(const r of rows.filter(r=>r.revision===1 && r.tags.includes('river-ward'))){
-    assert.ok(tasks.some(t=>t.selection.includes(key(r))),r.id)
+    const pins=tasks.flatMap(t=>t.selection)
+    assert.ok(pins.includes(riverPin(r.id)),r.id)
+    assert.ok(rows.some(item=>key(item)===riverPin(r.id)))
+    assert.equal(pins.includes(key(r)),riverPin(r.id)===key(r))
   }
 })
 test('different phrases locate the same job, and an unmet constraint gives no answer',()=>{
@@ -41,7 +44,7 @@ test('different phrases locate the same job, and an unmet constraint gives no an
   for(const [q,id] of Object.entries(cases))assert.equal(findTasks(q)[0]?.id,id,q)
   for(const q of ['an arch with 1.5 m clear width','arch at least 7 feet high','climb 2 m',
     'no timber','',null,'unknownz'])assert.deepEqual(findTasks(q),[],q)
-  assert.ok(!findTasks('floor without wood').some(t=>t.selection.includes('oak-floor@1')))
+  assert.ok(!findTasks('floor without wood').some(t=>t.selection.includes(riverPin('oak-floor'))))
 })
 test('recipe instances carry pinned revisions, and repeated posts need only one copy',t=>{
   const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'supply-assembly-'))

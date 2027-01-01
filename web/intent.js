@@ -1,12 +1,15 @@
 // Generated from kit/intent.mjs by supply.mjs catalog
 window.recipes=(()=>{
+// Recipe revisions are fixed even if a local maker imports a newer variant.
+const relief = new Set(["arch-doorway","bell-yoke","fitters-bench","forge-wall","oak-floor","slate-floor","vent-wall"]);
+const riverPin = id => id + (relief.has(id) ? "@2" : "@1");
 // A recipe is a local assembly. Its placements are relative to one shared origin.
 // Keep selection derived from instances so repeated parts need only one export.
 function place(id,x=0,y=0,z=0,yaw=0) {
   return {id,at:[x,y,z],yaw};
 }
 function task(id,title,why,phrases,...placements) {
-  const selection = [...new Set(placements.map(p => p.id + "@1"))];
+  const selection = [...new Set(placements.map(p => riverPin(p.id)))];
   return {id,title,terms:phrases.split("|"),why,selection,
     placements:placements.map(p=>place(p.id,...p.at,p.yaw))};
 }

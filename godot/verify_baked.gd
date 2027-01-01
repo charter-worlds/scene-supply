@@ -22,10 +22,17 @@ func _initialize() -> void:
 		var instance := model.instantiate()
 		var meshes := instance.find_children("*","MeshInstance3D",true,false)
 		var valid := not meshes.is_empty()
+		var coated := false
 		for mesh in meshes:
 			valid = valid and mesh.mesh != null and mesh.mesh.get_surface_count()>0
 			for i in mesh.mesh.get_surface_count():
-				valid = valid and mesh.get_active_material(i) != null
+				var material = mesh.get_active_material(i)
+				valid = valid and material != null
+				if material is ShaderMaterial:
+					var field = material.get_shader_parameter("field")
+					valid = valid and material.shader != null and field is Texture2D and field.get_width()==736
+					coated = true
+		valid = valid and coated
 		for type_name in ["Marker3D","CollisionShape3D"]:
 			valid = valid and not instance.find_children("*",type_name,true,false).is_empty()
 		if file=="set-night-repairs.scn":

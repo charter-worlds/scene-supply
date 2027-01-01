@@ -1,0 +1,158 @@
+{
+  "format": "scene-supply/1",
+  "id": "bell-yoke",
+  "revision": 2,
+  "title": "Proof frame and axle",
+  "category": "machine",
+  "tags": [
+    "river-ward",
+    "timber",
+    "suspension"
+  ],
+  "materials": [
+    "basalt",
+    "chip",
+    "bronze",
+    "brass",
+    "heartwood",
+    "oak",
+    "honey",
+    "iron",
+    "steel",
+    "patina",
+    "verdigris"
+  ],
+  "surface": "oak",
+  "anchors": [
+    {
+      "id": "foot",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "axle",
+      "kind": "suspension",
+      "at": [
+        0,
+        2.09,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "pin",
+      "kind": "hinge",
+      "at": [
+        0,
+        2.09,
+        0.181
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        -0.823,
+        0.112,
+        0
+      ],
+      "size": [
+        0.35,
+        0.224,
+        0.805
+      ]
+    },
+    {
+      "center": [
+        -0.823,
+        1.259,
+        0
+      ],
+      "size": [
+        0.238,
+        2.07,
+        0.27
+      ]
+    },
+    {
+      "center": [
+        0.823,
+        0.112,
+        0
+      ],
+      "size": [
+        0.35,
+        0.224,
+        0.805
+      ]
+    },
+    {
+      "center": [
+        0.823,
+        1.259,
+        0
+      ],
+      "size": [
+        0.238,
+        2.07,
+        0.27
+      ]
+    },
+    {
+      "center": [
+        0,
+        2.37,
+        0
+      ],
+      "size": [
+        1.99,
+        0.252,
+        0.282
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 2",
+    "tool": "Scene Supply procedural kit 2",
+    "terms": "CC BY 4.0 · Charter Worlds · https://creativecommons.org/licenses/by/4.0/",
+    "scope": "cc-by-4.0"
+  },
+  "bounds": {
+    "min": [
+      -0.998,
+      0,
+      -0.4025
+    ],
+    "max": [
+      0.998,
+      2.494484,
+      0.4025
+    ],
+    "size": [
+      1.996,
+      2.494484,
+      0.805
+    ],
+    "triangles": 3088
+  },
+  "sha256": "b8c1c01c7c1fc9891bd01561975bef7a268cde71a15fd66c541252390430cb1b"
+}
