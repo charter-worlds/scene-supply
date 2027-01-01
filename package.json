@@ -62,7 +62,8 @@
     "check": "node supply.mjs check",
     "catalog": "node supply.mjs catalog",
     "verify": "npm test && npm run check && node supply.mjs find night-repairs && npm run smoke",
-    "coverage": "node --experimental-test-coverage --test-coverage-include=lib/*.mjs --test-coverage-include=kit/*.mjs --test-coverage-include=supply.mjs --test-coverage-lines=90 --test --test-concurrency=1 test/*.test.mjs",
+    "check:artifact": "node scripts/check-artifact.mjs",
+    "coverage": "node --experimental-test-coverage --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=coverage.lcov --test-coverage-include=lib/*.mjs --test-coverage-include=kit/*.mjs --test-coverage-include=supply.mjs --test-coverage-lines=90 --test --test-concurrency=1 test/*.test.mjs",
     "smoke": "node scripts/smoke.mjs"
   }
 }

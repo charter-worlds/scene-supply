@@ -40,6 +40,6 @@ jobs:
           test "$GITHUB_SHA" = "$(git rev-parse HEAD)"
       - run: npm ci --ignore-scripts
       - run: npm run verify
-      - run: npx --yes @mcptoolshop/shipcheck audit
-      - run: npm pack --pack-destination . --silent
+      - run: npx --yes @mcptoolshop/shipcheck@1.0.13 audit
+      - run: npm run check:artifact
       - run: npm publish ./*.tgz --access public --provenance

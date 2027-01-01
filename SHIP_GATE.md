@@ -53,7 +53,7 @@ For the 0.1.0 candidate, run `npm run verify`, `npm run smoke` and the executed 
 - [x] `[all]` Logo in README header
 - [x] `[all]` README in eight languages
 - [x] `[org]` Landing page and handbook
-- [ ] `[all]` Repository metadata applied on GitHub
+- [x] `[all]` Repository metadata applied on GitHub (2027-01-01)
 
 ## Release checks
 

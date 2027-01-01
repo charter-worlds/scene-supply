@@ -72,35 +72,59 @@
   ],
   "changes": {
     "fileCounts": {
-      "added": 0,
+      "added": 1,
       "assigned": 0,
-      "changed": 5,
+      "changed": 14,
       "moved": 0,
-      "parts": 1,
+      "parts": 3,
       "removed": 0,
       "unassigned": 0
     },
     "items": [
       {
+        "kind": "door",
+        "sentence": "Verify now also runs scripts/check-artifact.mjs.",
+        "subjects": [
+          ".github/workflows/ci.yml",
+          "scripts/check-artifact.mjs"
+        ]
+      },
+      {
+        "kind": "door",
+        "sentence": "Publish now also runs scripts/check-artifact.mjs.",
+        "subjects": [
+          ".github/workflows/release.yml",
+          "scripts/check-artifact.mjs"
+        ]
+      },
+      {
+        "kind": "landing",
+        "sentence": "package.json is now also read by scripts/check-artifact.mjs.",
+        "subjects": [
+          "package.json",
+          "scripts/check-artifact.mjs"
+        ]
+      },
+      {
         "kind": "counts",
-        "sentence": "Nothing structural changed since 2027-01-01; 5 files changed content.",
+        "sentence": "1 file added and 14 changed content, across 3 parts.",
         "subjects": []
       }
     ],
     "since": {
-      "commit": "4e87e4c3dd39911a8843ce4761de2b21b2fbed8c",
-      "generatedAt": "2027-01-01T11:10:21.795Z"
+      "commit": "479ccc40c0deef1a0769aa5bacd257932cbcf14e",
+      "generatedAt": "2027-01-01T11:26:13.039Z"
     },
-    "unchanged": true
+    "unchanged": false
   },
   "changesTogether": [],
   "changesTogetherNote": [
     "Window: 180 days; a pair counts from 3 shared commits, since the window holds fewer than 30 qualifying commits."
   ],
   "changesTogetherWithTests": 0,
-  "commit": "479ccc40c0deef1a0769aa5bacd257932cbcf14e",
+  "commit": "b55bfc1eb2524522c72cb3cf389f639469b69799",
   "defaultBranch": "release/scene-supply-010",
-  "derived": "13 parts, mostly JavaScript (21 files), GDScript (6), CSS (4), Astro (3), HTML (2), TypeScript (2) and shell (1). Work enters through 6 doors; Verify and Publish each reach 6 parts, and Verify is followed because a pull request goes through it. It publishes to npm. It deploys a site to GitHub Pages. People run scene-supply. People import @charter-worlds/scene-supply. People run the game.",
+  "derived": "13 parts, mostly JavaScript (22 files), GDScript (6), CSS (4), Astro (3), HTML (2), TypeScript (2) and shell (1). Work enters through 6 doors; Verify and Publish each reach 6 parts, and Verify is followed because a pull request goes through it. It publishes to npm. It deploys a site to GitHub Pages. People run scene-supply. People import @charter-worlds/scene-supply. People run the game.",
   "doors": [
     {
       "checks": [],
@@ -120,7 +144,7 @@
         {
           "boundary": "scripts",
           "depth": 0,
-          "files": 1
+          "files": 2
         },
         {
           "boundary": "site",
@@ -144,6 +168,7 @@
         }
       ],
       "runs": [
+        "scripts/check-artifact.mjs",
         "scripts/smoke.mjs",
         "site/catalog.mjs",
         "supply.mjs",
@@ -151,9 +176,11 @@
         "site/src/",
         "test/"
       ],
-      "runsCount": 6,
-      "runsMore": 8,
-      "sends": [],
+      "runsCount": 7,
+      "runsMore": 9,
+      "sends": [
+        "uploads coverage to Codecov"
+      ],
       "stages": [],
       "triggers": [
         "on a pull request",
@@ -172,11 +199,12 @@
           "checksMore": 0,
           "lead": "on a tag push",
           "runs": [
+            "scripts/check-artifact.mjs",
             "scripts/smoke.mjs",
             "supply.mjs",
             "test/"
           ],
-          "runsMore": 0,
+          "runsMore": 5,
           "when": "on a tag push"
         }
       ],
@@ -193,7 +221,7 @@
         {
           "boundary": "scripts",
           "depth": 0,
-          "files": 1
+          "files": 2
         },
         {
           "boundary": "test",
@@ -402,15 +430,15 @@
   ],
   "engine": "1.29.0",
   "generated": [],
-  "generatedAt": "2027-01-01T11:26:13.039Z",
+  "generatedAt": "2027-01-01T11:50:24.324Z",
   "limits": [
     "1 import could not be resolved: `test/cli.test.mjs` imports a path built at run time.",
     "6 writes and 22 reads use paths built at run time and are not named here.",
     "1 write goes to places this repository does not track, so it is not listed as generated.",
     "9 writes and 21 reads go to a path their caller passes, not to this repository.",
     "9 reads go to the directory the command is run in (godot/, index.html, kit/ and 3 more places), not to this repository.",
-    "4 writes and 1 read go to a temporary directory, not to this repository.",
-    "3 commands are built at run time and not followed.",
+    "5 writes and 3 reads go to a temporary directory, not to this repository.",
+    "7 commands are built at run time and not followed.",
     "Statistics confidence is low: fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions."
   ],
   "mainDoor": ".github/workflows/ci.yml",
