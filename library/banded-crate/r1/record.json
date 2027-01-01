@@ -1,0 +1,109 @@
+{
+  "format": "scene-supply/1",
+  "id": "banded-crate",
+  "revision": 1,
+  "title": "Banded goods crate",
+  "category": "prop",
+  "tags": [
+    "river-ward",
+    "cargo",
+    "stackable",
+    "packing"
+  ],
+  "materials": [
+    "pitch",
+    "oak",
+    "heartwood",
+    "honey",
+    "iron",
+    "steel",
+    "brass",
+    "bronze",
+    "fireclay"
+  ],
+  "surface": "oak",
+  "anchors": [
+    {
+      "id": "foot",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "stack",
+      "kind": "mount",
+      "at": [
+        0,
+        0.74,
+        0
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "label",
+      "kind": "socket",
+      "at": [
+        0.126,
+        0.215,
+        0.336
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        0,
+        0.37,
+        0
+      ],
+      "size": [
+        0.82,
+        0.74,
+        0.68
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 1",
+    "tool": "Scene Supply procedural kit 1",
+    "terms": "Original art for internal studio use",
+    "scope": "private"
+  },
+  "bounds": {
+    "min": [
+      -0.41,
+      0,
+      -0.34
+    ],
+    "max": [
+      0.41,
+      0.74,
+      0.34
+    ],
+    "size": [
+      0.82,
+      0.74,
+      0.68
+    ],
+    "triangles": 2456
+  },
+  "sha256": "a67106ab3c4e425f361edfc971b97794497edd2206ceed319aea74fc0020454f"
+}

@@ -1,0 +1,28 @@
+{
+  "selection": [
+    "slate-floor@1",
+    "oak-floor@1",
+    "forge-wall@1",
+    "vent-wall@1",
+    "arch-doorway@1",
+    "oak-door@1",
+    "rail-post@1",
+    "bronze-rail@1",
+    "watch-lantern@1",
+    "winding-drum@1",
+    "sounding-bell@1",
+    "bell-yoke@1",
+    "tool-chest@1",
+    "pour-ladle@1",
+    "fitters-bench@1",
+    "bench-vise@1",
+    "shop-stool@1",
+    "smith-anvil@1",
+    "cargo-pallet@1",
+    "banded-crate@1",
+    "water-cask@1",
+    "mooring-bollard@1",
+    "stone-stair@1",
+    "drain-floor@1"
+  ]
+}

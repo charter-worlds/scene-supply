@@ -1,0 +1,117 @@
+{
+  "format": "scene-supply/1",
+  "id": "pour-ladle",
+  "revision": 1,
+  "title": "Clay-lined pouring ladle",
+  "category": "prop",
+  "tags": [
+    "river-ward",
+    "casting",
+    "tool"
+  ],
+  "materials": [
+    "iron",
+    "steel",
+    "bronze",
+    "fireclay",
+    "oak",
+    "brass"
+  ],
+  "surface": "iron",
+  "anchors": [
+    {
+      "id": "foot",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "grip",
+      "kind": "socket",
+      "at": [
+        0.86,
+        0.187,
+        0
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "pour",
+      "kind": "socket",
+      "at": [
+        -0.279,
+        0.261,
+        0
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        0,
+        0.133,
+        0
+      ],
+      "size": [
+        0.416,
+        0.266,
+        0.416
+      ]
+    },
+    {
+      "center": [
+        0.641,
+        0.187,
+        0
+      ],
+      "size": [
+        0.914,
+        0.1,
+        0.1
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 1",
+    "tool": "Scene Supply procedural kit 1",
+    "terms": "Original art for internal studio use",
+    "scope": "private"
+  },
+  "bounds": {
+    "min": [
+      -0.290796,
+      0,
+      -0.221
+    ],
+    "max": [
+      1.102,
+      0.278877,
+      0.221
+    ],
+    "size": [
+      1.392796,
+      0.278877,
+      0.442
+    ],
+    "triangles": 1512
+  },
+  "sha256": "3f2d0e4546af11ea75512a9c02e85854445f7e01ca4cf11573e7921da9ef140b"
+}

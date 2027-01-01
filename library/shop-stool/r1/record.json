@@ -1,0 +1,91 @@
+{
+  "format": "scene-supply/1",
+  "id": "shop-stool",
+  "revision": 1,
+  "title": "Three-legged shop stool",
+  "category": "prop",
+  "tags": [
+    "river-ward",
+    "seat",
+    "tripod"
+  ],
+  "materials": [
+    "oak",
+    "heartwood",
+    "honey",
+    "bronze",
+    "pitch",
+    "patina"
+  ],
+  "surface": "oak",
+  "anchors": [
+    {
+      "id": "foot",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "seat",
+      "kind": "mount",
+      "at": [
+        0,
+        0.452,
+        0
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        0,
+        0.226,
+        0
+      ],
+      "size": [
+        0.36,
+        0.452,
+        0.36
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 1",
+    "tool": "Scene Supply procedural kit 1",
+    "terms": "Original art for internal studio use",
+    "scope": "private"
+  },
+  "bounds": {
+    "min": [
+      -0.196,
+      0,
+      -0.196
+    ],
+    "max": [
+      0.198,
+      0.4525,
+      0.196
+    ],
+    "size": [
+      0.394,
+      0.4525,
+      0.392
+    ],
+    "triangles": 1128
+  },
+  "sha256": "b306d6a20cdba90058b83f5c1e5d47824fddbfb75804fe2ebce648d08f3e3802"
+}

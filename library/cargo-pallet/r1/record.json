@@ -1,0 +1,154 @@
+{
+  "format": "scene-supply/1",
+  "id": "cargo-pallet",
+  "revision": 1,
+  "title": "Fork-channel skid",
+  "category": "prop",
+  "tags": [
+    "river-ward",
+    "pallet",
+    "loading",
+    "freight"
+  ],
+  "materials": [
+    "heartwood",
+    "oak",
+    "iron",
+    "honey"
+  ],
+  "surface": "oak",
+  "anchors": [
+    {
+      "id": "foot",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "load",
+      "kind": "mount",
+      "at": [
+        0,
+        0.15,
+        0
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "left-fork",
+      "kind": "socket",
+      "at": [
+        -0.27,
+        0.053,
+        0.46
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "right-fork",
+      "kind": "socket",
+      "at": [
+        0.27,
+        0.053,
+        0.46
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        -0.54,
+        0.053,
+        0
+      ],
+      "size": [
+        0.137,
+        0.106,
+        0.92
+      ]
+    },
+    {
+      "center": [
+        0,
+        0.053,
+        0
+      ],
+      "size": [
+        0.137,
+        0.106,
+        0.92
+      ]
+    },
+    {
+      "center": [
+        0.54,
+        0.053,
+        0
+      ],
+      "size": [
+        0.137,
+        0.106,
+        0.92
+      ]
+    },
+    {
+      "center": [
+        0,
+        0.128,
+        0
+      ],
+      "size": [
+        1.28,
+        0.044,
+        0.92
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 1",
+    "tool": "Scene Supply procedural kit 1",
+    "terms": "Original art for internal studio use",
+    "scope": "private"
+  },
+  "bounds": {
+    "min": [
+      -0.64,
+      0,
+      -0.461
+    ],
+    "max": [
+      0.64,
+      0.1504,
+      0.461
+    ],
+    "size": [
+      1.28,
+      0.1504,
+      0.922
+    ],
+    "triangles": 1668
+  },
+  "sha256": "ed81e9c156934bfa1957316b71e1bf6ad846e7b2ca8f5afdd1db13cc62298ef5"
+}

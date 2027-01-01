@@ -1,0 +1,122 @@
+[
+  {
+    "id": "arch-doorway",
+    "revision": 1,
+    "sha256": "4e50b3d15a70f83a67c39e16c9a74cb967e7c67d0bb39bb7a40317c9663c5148"
+  },
+  {
+    "id": "banded-crate",
+    "revision": 1,
+    "sha256": "a67106ab3c4e425f361edfc971b97794497edd2206ceed319aea74fc0020454f"
+  },
+  {
+    "id": "bell-yoke",
+    "revision": 1,
+    "sha256": "3e96c9f727ffd40859593699f4c722b7e0b12a4a90797fb80917a5ab3faf8120"
+  },
+  {
+    "id": "bench-vise",
+    "revision": 1,
+    "sha256": "f8b0b7efe4976ff6d5578295c43367ab169e1c06e848f41607e597c0b225b4ec"
+  },
+  {
+    "id": "bronze-rail",
+    "revision": 1,
+    "sha256": "1db9de47c418073d8c6e99c9dd5a69afad3ce141e1c86c4716bfcdaf120c98f5"
+  },
+  {
+    "id": "cargo-pallet",
+    "revision": 1,
+    "sha256": "ed81e9c156934bfa1957316b71e1bf6ad846e7b2ca8f5afdd1db13cc62298ef5"
+  },
+  {
+    "id": "drain-floor",
+    "revision": 1,
+    "sha256": "99b2844b07e0e1cb37755878a0a0435e1fe79475b36ae80bf4a327378f7fb172"
+  },
+  {
+    "id": "fitters-bench",
+    "revision": 1,
+    "sha256": "b00d97e6a7500099d282f693ad3a098dc66148e9fdfbc7f8243f51680e61be23"
+  },
+  {
+    "id": "forge-wall",
+    "revision": 1,
+    "sha256": "59894ff1c5532f1f7718176c9330aed59eadf08ecf18db0f1fd63ea6bbcb1c1a"
+  },
+  {
+    "id": "mooring-bollard",
+    "revision": 1,
+    "sha256": "3c878d6aff128475316656c6f1d90ab2146aaa89cf5b307e884a04a9d8f059c5"
+  },
+  {
+    "id": "oak-door",
+    "revision": 1,
+    "sha256": "f5e37c93aaf8dcf461a8725c77f46229904357aa3b596257d3e9b7e1f561f790"
+  },
+  {
+    "id": "oak-floor",
+    "revision": 1,
+    "sha256": "dc4a28d4b1af15fe12e8b10b7a6387883c3aa2967c0180762f82633fcb560256"
+  },
+  {
+    "id": "pour-ladle",
+    "revision": 1,
+    "sha256": "3f2d0e4546af11ea75512a9c02e85854445f7e01ca4cf11573e7921da9ef140b"
+  },
+  {
+    "id": "rail-post",
+    "revision": 1,
+    "sha256": "088e157ffbd33f7f9d3bfb5771492f6721909844381e21bd73f5ea2ba0df2ac9"
+  },
+  {
+    "id": "shop-stool",
+    "revision": 1,
+    "sha256": "b306d6a20cdba90058b83f5c1e5d47824fddbfb75804fe2ebce648d08f3e3802"
+  },
+  {
+    "id": "slate-floor",
+    "revision": 1,
+    "sha256": "b48303ebd626587573e61a1b3f9a5b3496725346cb4899ff2bb3ee6aa0890dee"
+  },
+  {
+    "id": "smith-anvil",
+    "revision": 1,
+    "sha256": "2477bdf053946c060b1119973606a34cd88ce2203cb2cc7c1ec19035e6c63e6d"
+  },
+  {
+    "id": "sounding-bell",
+    "revision": 1,
+    "sha256": "4f138e3cf42980093d42cc66b1ee754ad67a4bfb76afc388779a909707230ad0"
+  },
+  {
+    "id": "stone-stair",
+    "revision": 1,
+    "sha256": "49e758e85d7ba5a49b12f36adbc11a8a78ad54c814cc8f861299d7c6d8db5ecb"
+  },
+  {
+    "id": "tool-chest",
+    "revision": 1,
+    "sha256": "b421d9b3434a5fe63bd779fbb57fb3f4bd743046dcadc0014f77721d1b160c43"
+  },
+  {
+    "id": "vent-wall",
+    "revision": 1,
+    "sha256": "929894dcb3672cc7e51dd6285953f35e051a4bc76eef3b8269801faa673dc775"
+  },
+  {
+    "id": "watch-lantern",
+    "revision": 1,
+    "sha256": "9f4b04207b2f4f065bd120a3983e3554373326a2e45152b7e10254961094871d"
+  },
+  {
+    "id": "water-cask",
+    "revision": 1,
+    "sha256": "0b0dc0584225e1d2b559af5b37745a99b657de257139818c985c82cfb0f440fc"
+  },
+  {
+    "id": "winding-drum",
+    "revision": 1,
+    "sha256": "4bab5b98d9685f728b926110f4ef617c9c3db582f0450a379d656335e53c65a6"
+  }
+]

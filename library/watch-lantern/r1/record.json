@@ -1,0 +1,118 @@
+{
+  "format": "scene-supply/1",
+  "id": "watch-lantern",
+  "revision": 1,
+  "title": "Amber watch lantern",
+  "category": "light",
+  "tags": [
+    "river-ward",
+    "portable",
+    "lamp",
+    "warm"
+  ],
+  "materials": [
+    "bronze",
+    "patina",
+    "brass",
+    "amber",
+    "iron",
+    "verdigris"
+  ],
+  "surface": "bronze",
+  "anchors": [
+    {
+      "id": "foot",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "flame",
+      "kind": "socket",
+      "at": [
+        0,
+        0.311,
+        0
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "bail",
+      "kind": "suspension",
+      "at": [
+        0,
+        0.822,
+        0
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        0,
+        0.26,
+        0
+      ],
+      "size": [
+        0.365,
+        0.52,
+        0.365
+      ]
+    },
+    {
+      "center": [
+        0,
+        0.666,
+        0
+      ],
+      "size": [
+        0.21,
+        0.34,
+        0.105
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 1",
+    "tool": "Scene Supply procedural kit 1",
+    "terms": "Original art for internal studio use",
+    "scope": "private"
+  },
+  "bounds": {
+    "min": [
+      -0.202,
+      0,
+      -0.202
+    ],
+    "max": [
+      0.202,
+      0.846,
+      0.202
+    ],
+    "size": [
+      0.404,
+      0.846,
+      0.404
+    ],
+    "triangles": 2508
+  },
+  "sha256": "9f4b04207b2f4f065bd120a3983e3554373326a2e45152b7e10254961094871d"
+}

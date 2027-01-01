@@ -1,0 +1,94 @@
+{
+  "format": "scene-supply/1",
+  "id": "water-cask",
+  "revision": 1,
+  "title": "Cooper’s water cask",
+  "category": "prop",
+  "tags": [
+    "river-ward",
+    "barrel",
+    "water",
+    "staves"
+  ],
+  "materials": [
+    "pitch",
+    "oak",
+    "heartwood",
+    "honey",
+    "iron",
+    "steel",
+    "brass",
+    "bronze"
+  ],
+  "surface": "oak",
+  "anchors": [
+    {
+      "id": "foot",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "bung",
+      "kind": "socket",
+      "at": [
+        0.105,
+        0.95,
+        0.097
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        0,
+        0.458,
+        0
+      ],
+      "size": [
+        0.608,
+        0.916,
+        0.608
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 1",
+    "tool": "Scene Supply procedural kit 1",
+    "terms": "Original art for internal studio use",
+    "scope": "private"
+  },
+  "bounds": {
+    "min": [
+      -0.316,
+      0,
+      -0.311199
+    ],
+    "max": [
+      0.316,
+      0.95,
+      0.321
+    ],
+    "size": [
+      0.632,
+      0.95,
+      0.632199
+    ],
+    "triangles": 1568
+  },
+  "sha256": "0b0dc0584225e1d2b559af5b37745a99b657de257139818c985c82cfb0f440fc"
+}

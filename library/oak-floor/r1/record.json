@@ -1,0 +1,132 @@
+{
+  "format": "scene-supply/1",
+  "id": "oak-floor",
+  "revision": 1,
+  "title": "Riveted oak walk",
+  "category": "floor",
+  "tags": [
+    "river-ward",
+    "timber",
+    "planks"
+  ],
+  "materials": [
+    "pitch",
+    "heartwood",
+    "honey",
+    "iron",
+    "oak"
+  ],
+  "surface": "oak",
+  "anchors": [
+    {
+      "id": "west",
+      "kind": "edge",
+      "at": [
+        -1,
+        0,
+        0
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "east",
+      "kind": "edge",
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "north",
+      "kind": "edge",
+      "at": [
+        0,
+        0,
+        -1
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "south",
+      "kind": "edge",
+      "at": [
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "centre",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        0,
+        -0.09,
+        0
+      ],
+      "size": [
+        2,
+        0.18,
+        2
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 1",
+    "tool": "Scene Supply procedural kit 1",
+    "terms": "Original art for internal studio use",
+    "scope": "private"
+  },
+  "bounds": {
+    "min": [
+      -1,
+      -0.18,
+      -1
+    ],
+    "max": [
+      1,
+      0,
+      1
+    ],
+    "size": [
+      2,
+      0.18,
+      2
+    ],
+    "triangles": 2156
+  },
+  "sha256": "dc4a28d4b1af15fe12e8b10b7a6387883c3aa2967c0180762f82633fcb560256"
+}

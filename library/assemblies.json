@@ -1,0 +1,812 @@
+{
+  "guard-edge": [
+    {
+      "id": "rail-post",
+      "revision": 1,
+      "at": [
+        -1,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "bronze-rail",
+      "revision": 1,
+      "at": [
+        0,
+        0.32,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "rail-post",
+      "revision": 1,
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "yaw": 0
+    }
+  ],
+  "guard-corner": [
+    {
+      "id": "rail-post",
+      "revision": 1,
+      "at": [
+        -1,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "bronze-rail",
+      "revision": 1,
+      "at": [
+        0,
+        0.32,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "rail-post",
+      "revision": 1,
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "bronze-rail",
+      "revision": 1,
+      "at": [
+        1,
+        0.32,
+        1
+      ],
+      "yaw": -90
+    },
+    {
+      "id": "rail-post",
+      "revision": 1,
+      "at": [
+        1,
+        0,
+        2
+      ],
+      "yaw": 0
+    }
+  ],
+  "sound-alarm": [
+    {
+      "id": "bell-yoke",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "sounding-bell",
+      "revision": 1,
+      "at": [
+        0,
+        2.09,
+        0
+      ],
+      "yaw": 0
+    }
+  ],
+  "open-passage": [
+    {
+      "id": "arch-doorway",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    }
+  ],
+  "close-passage": [
+    {
+      "id": "arch-doorway",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "oak-door",
+      "revision": 1,
+      "at": [
+        -0.66,
+        0,
+        0.33
+      ],
+      "yaw": 0
+    }
+  ],
+  "light-path": [
+    {
+      "id": "watch-lantern",
+      "revision": 1,
+      "at": [
+        -0.88,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "watch-lantern",
+      "revision": 1,
+      "at": [
+        0.88,
+        0,
+        0
+      ],
+      "yaw": 0
+    }
+  ],
+  "haul-load": [
+    {
+      "id": "oak-floor",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "winding-drum",
+      "revision": 1,
+      "at": [
+        -0.19,
+        0,
+        -0.14
+      ],
+      "yaw": 0
+    }
+  ],
+  "store-tools": [
+    {
+      "id": "oak-floor",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "tool-chest",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        -0.37
+      ],
+      "yaw": 0
+    }
+  ],
+  "pour-metal": [
+    {
+      "id": "slate-floor",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "vent-wall",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        -1
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "pour-ladle",
+      "revision": 1,
+      "at": [
+        -0.34,
+        0,
+        0.14
+      ],
+      "yaw": 0
+    }
+  ],
+  "vent-heat": [
+    {
+      "id": "vent-wall",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    }
+  ],
+  "enclose-bay": [
+    {
+      "id": "forge-wall",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    }
+  ],
+  "pave-floor": [
+    {
+      "id": "slate-floor",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    }
+  ],
+  "lay-boards": [
+    {
+      "id": "oak-floor",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    }
+  ],
+  "light-bench": [
+    {
+      "id": "fitters-bench",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "watch-lantern",
+      "revision": 1,
+      "at": [
+        0.55,
+        0.88,
+        -0.115
+      ],
+      "yaw": 0
+    }
+  ],
+  "clamp-work": [
+    {
+      "id": "fitters-bench",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "bench-vise",
+      "revision": 1,
+      "at": [
+        -0.48,
+        0.88,
+        0.16
+      ],
+      "yaw": 0
+    }
+  ],
+  "night-repairs": [
+    {
+      "id": "fitters-bench",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "bench-vise",
+      "revision": 1,
+      "at": [
+        -0.48,
+        0.88,
+        0.16
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "watch-lantern",
+      "revision": 1,
+      "at": [
+        0.55,
+        0.88,
+        -0.115
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "shop-stool",
+      "revision": 1,
+      "at": [
+        0.15,
+        0,
+        0.79
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "tool-chest",
+      "revision": 1,
+      "at": [
+        1.53,
+        0,
+        -0.05
+      ],
+      "yaw": 0
+    }
+  ],
+  "provide-seat": [
+    {
+      "id": "shop-stool",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    }
+  ],
+  "shape-metal": [
+    {
+      "id": "slate-floor",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "smith-anvil",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    }
+  ],
+  "stage-cargo": [
+    {
+      "id": "cargo-pallet",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "banded-crate",
+      "revision": 1,
+      "at": [
+        0,
+        0.15,
+        0
+      ],
+      "yaw": 0
+    }
+  ],
+  "stack-cargo": [
+    {
+      "id": "cargo-pallet",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "banded-crate",
+      "revision": 1,
+      "at": [
+        0,
+        0.15,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "banded-crate",
+      "revision": 1,
+      "at": [
+        0,
+        0.89,
+        0
+      ],
+      "yaw": 0
+    }
+  ],
+  "store-water": [
+    {
+      "id": "water-cask",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    }
+  ],
+  "moor-boat": [
+    {
+      "id": "slate-floor",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "mooring-bollard",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0.58
+      ],
+      "yaw": 0
+    }
+  ],
+  "change-level": [
+    {
+      "id": "stone-stair",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "slate-floor",
+      "revision": 1,
+      "at": [
+        0,
+        1,
+        -2
+      ],
+      "yaw": 0
+    }
+  ],
+  "drain-water": [
+    {
+      "id": "drain-floor",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    }
+  ],
+  "support-bell": [
+    {
+      "id": "bell-yoke",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    }
+  ],
+  "cross-gap": [
+    {
+      "id": "oak-floor",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        -2
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "oak-floor",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "oak-floor",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        2
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "rail-post",
+      "revision": 1,
+      "at": [
+        -0.81,
+        0,
+        -1
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "bronze-rail",
+      "revision": 1,
+      "at": [
+        -0.81,
+        0.32,
+        0
+      ],
+      "yaw": -90
+    },
+    {
+      "id": "rail-post",
+      "revision": 1,
+      "at": [
+        -0.81,
+        0,
+        1
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "rail-post",
+      "revision": 1,
+      "at": [
+        0.81,
+        0,
+        -1
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "bronze-rail",
+      "revision": 1,
+      "at": [
+        0.81,
+        0.32,
+        0
+      ],
+      "yaw": -90
+    },
+    {
+      "id": "rail-post",
+      "revision": 1,
+      "at": [
+        0.81,
+        0,
+        1
+      ],
+      "yaw": 0
+    }
+  ],
+  "mark-entry": [
+    {
+      "id": "arch-doorway",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "watch-lantern",
+      "revision": 1,
+      "at": [
+        -0.92,
+        0,
+        0.57
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "watch-lantern",
+      "revision": 1,
+      "at": [
+        0.92,
+        0,
+        0.57
+      ],
+      "yaw": 0
+    }
+  ],
+  "guard-long-edge": [
+    {
+      "id": "rail-post",
+      "revision": 1,
+      "at": [
+        -2,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "bronze-rail",
+      "revision": 1,
+      "at": [
+        -1,
+        0.32,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "rail-post",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "bronze-rail",
+      "revision": 1,
+      "at": [
+        1,
+        0.32,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "rail-post",
+      "revision": 1,
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "yaw": 0
+    }
+  ],
+  "check-delivery": [
+    {
+      "id": "cargo-pallet",
+      "revision": 1,
+      "at": [
+        -0.97,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "banded-crate",
+      "revision": 1,
+      "at": [
+        -0.97,
+        0.15,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "fitters-bench",
+      "revision": 1,
+      "at": [
+        0.74,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "watch-lantern",
+      "revision": 1,
+      "at": [
+        0.1,
+        0.88,
+        0.126
+      ],
+      "yaw": 0
+    }
+  ],
+  "signal-harbor": [
+    {
+      "id": "bell-yoke",
+      "revision": 1,
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "sounding-bell",
+      "revision": 1,
+      "at": [
+        0,
+        2.09,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "watch-lantern",
+      "revision": 1,
+      "at": [
+        -1.31,
+        0,
+        0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "watch-lantern",
+      "revision": 1,
+      "at": [
+        1.31,
+        0,
+        0
+      ],
+      "yaw": 0
+    }
+  ]
+}

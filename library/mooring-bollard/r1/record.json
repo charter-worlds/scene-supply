@@ -1,0 +1,131 @@
+{
+  "format": "scene-supply/1",
+  "id": "mooring-bollard",
+  "revision": 1,
+  "title": "Twin mooring bitts",
+  "category": "prop",
+  "tags": [
+    "river-ward",
+    "mooring",
+    "dock",
+    "rope"
+  ],
+  "materials": [
+    "basalt",
+    "chip",
+    "patina",
+    "verdigris",
+    "steel",
+    "bronze",
+    "brass"
+  ],
+  "surface": "bronze",
+  "anchors": [
+    {
+      "id": "left-bitt",
+      "kind": "socket",
+      "at": [
+        -0.139,
+        0.332,
+        0.091
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "right-bitt",
+      "kind": "socket",
+      "at": [
+        0.139,
+        0.332,
+        0.091
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "foot",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        -0.139,
+        0.36,
+        0
+      ],
+      "size": [
+        0.246,
+        0.37,
+        0.246
+      ]
+    },
+    {
+      "center": [
+        0.139,
+        0.36,
+        0
+      ],
+      "size": [
+        0.246,
+        0.37,
+        0.246
+      ]
+    },
+    {
+      "center": [
+        0,
+        0.087,
+        0
+      ],
+      "size": [
+        0.716,
+        0.174,
+        0.5
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 1",
+    "tool": "Scene Supply procedural kit 1",
+    "terms": "Original art for internal studio use",
+    "scope": "private"
+  },
+  "bounds": {
+    "min": [
+      -0.358,
+      0,
+      -0.25
+    ],
+    "max": [
+      0.358,
+      0.545,
+      0.25
+    ],
+    "size": [
+      0.716,
+      0.545,
+      0.5
+    ],
+    "triangles": 1664
+  },
+  "sha256": "3c878d6aff128475316656c6f1d90ab2146aaa89cf5b307e884a04a9d8f059c5"
+}

@@ -1,0 +1,151 @@
+{
+  "format": "scene-supply/1",
+  "id": "drain-floor",
+  "revision": 1,
+  "title": "Culvert paving",
+  "category": "floor",
+  "tags": [
+    "river-ward",
+    "drain",
+    "grate",
+    "runoff"
+  ],
+  "materials": [
+    "grout",
+    "shale",
+    "chip",
+    "slate",
+    "patina",
+    "verdigris",
+    "brass",
+    "iron",
+    "steel"
+  ],
+  "surface": "stone",
+  "anchors": [
+    {
+      "id": "centre",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "west",
+      "kind": "edge",
+      "at": [
+        -1,
+        0,
+        0
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "east",
+      "kind": "edge",
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "north",
+      "kind": "edge",
+      "at": [
+        0,
+        0,
+        -1
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "south",
+      "kind": "edge",
+      "at": [
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "outlet",
+      "kind": "socket",
+      "at": [
+        0,
+        -0.092,
+        1
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        0,
+        -0.09,
+        0
+      ],
+      "size": [
+        2,
+        0.18,
+        2
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 1",
+    "tool": "Scene Supply procedural kit 1",
+    "terms": "Original art for internal studio use",
+    "scope": "private"
+  },
+  "bounds": {
+    "min": [
+      -1,
+      -0.18,
+      -1
+    ],
+    "max": [
+      1,
+      0,
+      1
+    ],
+    "size": [
+      2,
+      0.18,
+      2
+    ],
+    "triangles": 1852
+  },
+  "sha256": "99b2844b07e0e1cb37755878a0a0435e1fe79475b36ae80bf4a327378f7fb172"
+}

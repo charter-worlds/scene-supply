@@ -1,0 +1,130 @@
+{
+  "format": "scene-supply/1",
+  "id": "bench-vise",
+  "revision": 1,
+  "title": "Bronze screw vise",
+  "category": "prop",
+  "tags": [
+    "river-ward",
+    "clamp",
+    "vice",
+    "grip"
+  ],
+  "materials": [
+    "iron",
+    "steel",
+    "brass",
+    "patina",
+    "verdigris",
+    "bronze"
+  ],
+  "surface": "iron",
+  "anchors": [
+    {
+      "id": "foot",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "jaw",
+      "kind": "socket",
+      "at": [
+        0,
+        0.215,
+        0.029
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "handle",
+      "kind": "socket",
+      "at": [
+        0,
+        0.103,
+        0.247
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        0,
+        0.073,
+        0.033
+      ],
+      "size": [
+        0.302,
+        0.146,
+        0.368
+      ]
+    },
+    {
+      "center": [
+        0,
+        0.186,
+        -0.065
+      ],
+      "size": [
+        0.218,
+        0.083,
+        0.1
+      ]
+    },
+    {
+      "center": [
+        0,
+        0.186,
+        0.123
+      ],
+      "size": [
+        0.218,
+        0.083,
+        0.1
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 1",
+    "tool": "Scene Supply procedural kit 1",
+    "terms": "Original art for internal studio use",
+    "scope": "private"
+  },
+  "bounds": {
+    "min": [
+      -0.166,
+      0,
+      -0.151
+    ],
+    "max": [
+      0.151,
+      0.2275,
+      0.247
+    ],
+    "size": [
+      0.317,
+      0.2275,
+      0.398
+    ],
+    "triangles": 1124
+  },
+  "sha256": "f8b0b7efe4976ff6d5578295c43367ab169e1c06e848f41607e597c0b225b4ec"
+}

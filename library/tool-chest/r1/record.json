@@ -1,0 +1,108 @@
+{
+  "format": "scene-supply/1",
+  "id": "tool-chest",
+  "revision": 1,
+  "title": "Moulder’s strap chest",
+  "category": "prop",
+  "tags": [
+    "river-ward",
+    "storage",
+    "timber"
+  ],
+  "materials": [
+    "pitch",
+    "heartwood",
+    "oak",
+    "honey",
+    "iron",
+    "steel",
+    "brass",
+    "bronze",
+    "patina"
+  ],
+  "surface": "oak",
+  "anchors": [
+    {
+      "id": "foot",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "clasp",
+      "kind": "socket",
+      "at": [
+        0.03,
+        0.369,
+        0.341
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "lid",
+      "kind": "mount",
+      "at": [
+        0,
+        0.582,
+        0
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        0,
+        0.297,
+        0
+      ],
+      "size": [
+        1.1,
+        0.594,
+        0.578
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 1",
+    "tool": "Scene Supply procedural kit 1",
+    "terms": "Original art for internal studio use",
+    "scope": "private"
+  },
+  "bounds": {
+    "min": [
+      -0.564,
+      0,
+      -0.302015
+    ],
+    "max": [
+      0.564,
+      0.601,
+      0.356
+    ],
+    "size": [
+      1.128,
+      0.601,
+      0.658015
+    ],
+    "triangles": 2968
+  },
+  "sha256": "b421d9b3434a5fe63bd779fbb57fb3f4bd743046dcadc0014f77721d1b160c43"
+}

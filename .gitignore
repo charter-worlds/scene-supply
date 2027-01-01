@@ -8,3 +8,4 @@ node_modules/
 out/
 scratch/
 coverage/
+library/.importing/

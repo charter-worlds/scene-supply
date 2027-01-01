@@ -1,0 +1,120 @@
+{
+  "format": "scene-supply/1",
+  "id": "bronze-rail",
+  "revision": 1,
+  "title": "Lozenge gallery rail",
+  "category": "railing",
+  "tags": [
+    "river-ward",
+    "guard",
+    "span"
+  ],
+  "materials": [
+    "iron",
+    "steel",
+    "patina",
+    "verdigris",
+    "brass",
+    "bronze",
+    "honey"
+  ],
+  "surface": "bronze",
+  "anchors": [
+    {
+      "id": "west-low",
+      "kind": "socket",
+      "at": [
+        -0.91,
+        0,
+        0
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "east-low",
+      "kind": "socket",
+      "at": [
+        0.91,
+        0,
+        0
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "west-high",
+      "kind": "socket",
+      "at": [
+        -0.91,
+        0.63,
+        0
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "east-high",
+      "kind": "socket",
+      "at": [
+        0.91,
+        0.63,
+        0
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        0,
+        0.323,
+        0
+      ],
+      "size": [
+        1.82,
+        0.74,
+        0.104
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 1",
+    "tool": "Scene Supply procedural kit 1",
+    "terms": "Original art for internal studio use",
+    "scope": "private"
+  },
+  "bounds": {
+    "min": [
+      -0.91,
+      -0.046,
+      -0.051
+    ],
+    "max": [
+      0.91,
+      0.6925,
+      0.06
+    ],
+    "size": [
+      1.82,
+      0.7385,
+      0.111
+    ],
+    "triangles": 1608
+  },
+  "sha256": "1db9de47c418073d8c6e99c9dd5a69afad3ce141e1c86c4716bfcdaf120c98f5"
+}

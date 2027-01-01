@@ -1,0 +1,201 @@
+{
+  "format": "scene-supply/1",
+  "id": "rail-post",
+  "revision": 1,
+  "title": "Four-way rail standard",
+  "category": "railing",
+  "tags": [
+    "river-ward",
+    "guard",
+    "socket"
+  ],
+  "materials": [
+    "basalt",
+    "chip",
+    "bronze",
+    "brass",
+    "steel",
+    "patina"
+  ],
+  "surface": "bronze",
+  "anchors": [
+    {
+      "id": "north-low",
+      "kind": "socket",
+      "at": [
+        0,
+        0.32,
+        -0.09
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "south-low",
+      "kind": "socket",
+      "at": [
+        0,
+        0.32,
+        0.09
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "west-low",
+      "kind": "socket",
+      "at": [
+        -0.09,
+        0.32,
+        0
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "east-low",
+      "kind": "socket",
+      "at": [
+        0.09,
+        0.32,
+        0
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "north-high",
+      "kind": "socket",
+      "at": [
+        0,
+        0.95,
+        -0.09
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "south-high",
+      "kind": "socket",
+      "at": [
+        0,
+        0.95,
+        0.09
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "west-high",
+      "kind": "socket",
+      "at": [
+        -0.09,
+        0.95,
+        0
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "east-high",
+      "kind": "socket",
+      "at": [
+        0.09,
+        0.95,
+        0
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "foot",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        0,
+        0.085,
+        0
+      ],
+      "size": [
+        0.294,
+        0.17,
+        0.294
+      ]
+    },
+    {
+      "center": [
+        0,
+        0.66,
+        0
+      ],
+      "size": [
+        0.18,
+        0.98,
+        0.18
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 1",
+    "tool": "Scene Supply procedural kit 1",
+    "terms": "Original art for internal studio use",
+    "scope": "private"
+  },
+  "bounds": {
+    "min": [
+      -0.147,
+      0,
+      -0.147
+    ],
+    "max": [
+      0.147,
+      1.158,
+      0.147
+    ],
+    "size": [
+      0.294,
+      1.158,
+      0.294
+    ],
+    "triangles": 632
+  },
+  "sha256": "088e157ffbd33f7f9d3bfb5771492f6721909844381e21bd73f5ea2ba0df2ac9"
+}

@@ -1,0 +1,129 @@
+{
+  "format": "scene-supply/1",
+  "id": "smith-anvil",
+  "revision": 1,
+  "title": "Smith’s stump anvil",
+  "category": "prop",
+  "tags": [
+    "river-ward",
+    "smithing",
+    "forging",
+    "horn"
+  ],
+  "materials": [
+    "heartwood",
+    "iron",
+    "bronze",
+    "steel",
+    "brass"
+  ],
+  "surface": "steel",
+  "anchors": [
+    {
+      "id": "foot",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "strike",
+      "kind": "socket",
+      "at": [
+        0,
+        0.857,
+        0
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "horn",
+      "kind": "socket",
+      "at": [
+        -0.467,
+        0.802,
+        0
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        0,
+        0.26,
+        0
+      ],
+      "size": [
+        0.515,
+        0.52,
+        0.515
+      ]
+    },
+    {
+      "center": [
+        0,
+        0.632,
+        0
+      ],
+      "size": [
+        0.36,
+        0.225,
+        0.259
+      ]
+    },
+    {
+      "center": [
+        -0.08,
+        0.8,
+        0
+      ],
+      "size": [
+        0.773,
+        0.114,
+        0.187
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 1",
+    "tool": "Scene Supply procedural kit 1",
+    "terms": "Original art for internal studio use",
+    "scope": "private"
+  },
+  "bounds": {
+    "min": [
+      -0.467,
+      0,
+      -0.276955
+    ],
+    "max": [
+      0.306,
+      0.879,
+      0.276955
+    ],
+    "size": [
+      0.773,
+      0.879,
+      0.553909
+    ],
+    "triangles": 1428
+  },
+  "sha256": "2477bdf053946c060b1119973606a34cd88ce2203cb2cc7c1ec19035e6c63e6d"
+}

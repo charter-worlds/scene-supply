@@ -1,0 +1,196 @@
+{
+  "format": "scene-supply/1",
+  "id": "winding-drum",
+  "revision": 1,
+  "title": "Brake and winding drum",
+  "category": "machine",
+  "tags": [
+    "river-ward",
+    "winch",
+    "hemp",
+    "ratchet"
+  ],
+  "materials": [
+    "heartwood",
+    "honey",
+    "oak",
+    "patina",
+    "verdigris",
+    "brass",
+    "iron",
+    "bronze",
+    "rope",
+    "steel"
+  ],
+  "surface": "iron",
+  "anchors": [
+    {
+      "id": "foot",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "lead",
+      "kind": "socket",
+      "at": [
+        0.263,
+        0.913,
+        0.462
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "crank",
+      "kind": "socket",
+      "at": [
+        0.927,
+        0.958,
+        -0.196
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "axle",
+      "kind": "hinge",
+      "at": [
+        -0.628,
+        0.733,
+        0
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        -0.468,
+        0.091,
+        0
+      ],
+      "size": [
+        0.189,
+        0.182,
+        1.009
+      ]
+    },
+    {
+      "center": [
+        -0.468,
+        0.483,
+        0
+      ],
+      "size": [
+        0.177,
+        0.602,
+        0.536
+      ]
+    },
+    {
+      "center": [
+        0.468,
+        0.091,
+        0
+      ],
+      "size": [
+        0.189,
+        0.182,
+        1.009
+      ]
+    },
+    {
+      "center": [
+        0.468,
+        0.483,
+        0
+      ],
+      "size": [
+        0.177,
+        0.602,
+        0.536
+      ]
+    },
+    {
+      "center": [
+        0.015,
+        0.733,
+        0
+      ],
+      "size": [
+        1.45,
+        0.624,
+        0.624
+      ]
+    },
+    {
+      "center": [
+        0.81,
+        0.958,
+        -0.196
+      ],
+      "size": [
+        0.234,
+        0.09,
+        0.09
+      ]
+    },
+    {
+      "center": [
+        0,
+        0.093,
+        0
+      ],
+      "size": [
+        1.153,
+        0.139,
+        0.814
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 1",
+    "tool": "Scene Supply procedural kit 1",
+    "terms": "Original art for internal studio use",
+    "scope": "private"
+  },
+  "bounds": {
+    "min": [
+      -0.628,
+      0,
+      -0.5045
+    ],
+    "max": [
+      0.927,
+      1.045,
+      0.5045
+    ],
+    "size": [
+      1.555,
+      1.045,
+      1.009
+    ],
+    "triangles": 9572
+  },
+  "sha256": "4bab5b98d9685f728b926110f4ef617c9c3db582f0450a379d656335e53c65a6"
+}

@@ -1,0 +1,153 @@
+{
+  "format": "scene-supply/1",
+  "id": "vent-wall",
+  "revision": 1,
+  "title": "Hot flue register",
+  "category": "wall",
+  "tags": [
+    "river-ward",
+    "stone",
+    "vent",
+    "hot"
+  ],
+  "materials": [
+    "grout",
+    "basalt",
+    "chip",
+    "shale",
+    "arris",
+    "slate",
+    "ash",
+    "bronze",
+    "brass",
+    "iron",
+    "ember",
+    "patina",
+    "verdigris"
+  ],
+  "surface": "stone",
+  "anchors": [
+    {
+      "id": "register",
+      "kind": "mount",
+      "at": [
+        0,
+        1.58,
+        0.33
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "west",
+      "kind": "edge",
+      "at": [
+        -1,
+        0,
+        0
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "east",
+      "kind": "edge",
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "foot",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "head",
+      "kind": "edge",
+      "at": [
+        0,
+        3,
+        0
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        0,
+        1.545,
+        0.275
+      ],
+      "size": [
+        1.62,
+        1.4,
+        0.15
+      ]
+    },
+    {
+      "center": [
+        0,
+        1.5,
+        0
+      ],
+      "size": [
+        2,
+        3,
+        0.4
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 1",
+    "tool": "Scene Supply procedural kit 1",
+    "terms": "Original art for internal studio use",
+    "scope": "private"
+  },
+  "bounds": {
+    "min": [
+      -1,
+      0,
+      -0.2
+    ],
+    "max": [
+      1,
+      3,
+      0.352
+    ],
+    "size": [
+      2,
+      3,
+      0.552
+    ],
+    "triangles": 2744
+  },
+  "sha256": "929894dcb3672cc7e51dd6285953f35e051a4bc76eef3b8269801faa673dc775"
+}

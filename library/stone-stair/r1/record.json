@@ -1,0 +1,168 @@
+{
+  "format": "scene-supply/1",
+  "id": "stone-stair",
+  "revision": 1,
+  "title": "Six quay steps",
+  "category": "stair",
+  "tags": [
+    "river-ward",
+    "steps",
+    "rise",
+    "stone"
+  ],
+  "materials": [
+    "basalt",
+    "grout",
+    "slate",
+    "chip",
+    "bronze",
+    "brass",
+    "iron",
+    "shale"
+  ],
+  "surface": "stone",
+  "anchors": [
+    {
+      "id": "bottom",
+      "kind": "edge",
+      "at": [
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "top",
+      "kind": "edge",
+      "at": [
+        0,
+        1,
+        -1
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "foot",
+      "kind": "mount",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ]
+    }
+  ],
+  "colliders": [
+    {
+      "center": [
+        0,
+        0.08333333333333333,
+        0.8333333333333334
+      ],
+      "size": [
+        2,
+        0.16666666666666666,
+        0.3333333333333333
+      ]
+    },
+    {
+      "center": [
+        0,
+        0.16666666666666666,
+        0.5
+      ],
+      "size": [
+        2,
+        0.3333333333333333,
+        0.3333333333333333
+      ]
+    },
+    {
+      "center": [
+        0,
+        0.25,
+        0.16666666666666663
+      ],
+      "size": [
+        2,
+        0.5,
+        0.3333333333333333
+      ]
+    },
+    {
+      "center": [
+        0,
+        0.3333333333333333,
+        -0.16666666666666674
+      ],
+      "size": [
+        2,
+        0.6666666666666666,
+        0.3333333333333333
+      ]
+    },
+    {
+      "center": [
+        0,
+        0.4166666666666667,
+        -0.5
+      ],
+      "size": [
+        2,
+        0.8333333333333334,
+        0.3333333333333333
+      ]
+    },
+    {
+      "center": [
+        0,
+        0.5,
+        -0.8333333333333333
+      ],
+      "size": [
+        2,
+        1,
+        0.3333333333333333
+      ]
+    }
+  ],
+  "source": {
+    "author": "Charter Worlds",
+    "origin": "River Ward · kit/river.mjs · revision 1",
+    "tool": "Scene Supply procedural kit 1",
+    "terms": "Original art for internal studio use",
+    "scope": "private"
+  },
+  "bounds": {
+    "min": [
+      -1,
+      0,
+      -1
+    ],
+    "max": [
+      1,
+      1,
+      1
+    ],
+    "size": [
+      2,
+      1,
+      2
+    ],
+    "triangles": 1992
+  },
+  "sha256": "49e758e85d7ba5a49b12f36adbc11a8a78ad54c814cc8f861299d7c6d8db5ecb"
+}
