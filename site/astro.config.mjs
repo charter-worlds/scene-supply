@@ -12,6 +12,7 @@ export default defineConfig({
       title: 'Scene Supply',
       logo: { src: './src/assets/logo.png', replacesTitle: false },
       description: 'Build modular Godot rooms with 24 models, 30 assemblies and a searchable offline catalog.',
+      favicon: '/favicon.svg',
       disable404Route: true,
       components: {
         Search: './src/components/Search.astro',

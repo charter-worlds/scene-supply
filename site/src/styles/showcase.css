@@ -4,7 +4,7 @@ html{scroll-behavior:smooth;scroll-padding:24px}body{margin:0;background:var(--b
 main,header,footer{width:min(1220px,91vw);margin:auto}header,nav,.eyebrow,.choice,.controls,.bar,footer,.directions{display:flex;align-items:center}
 header,footer,.bar,.controls,.directions{justify-content:space-between}header{height:76px;border-bottom:1px solid var(--rule)}
 a{color:inherit;text-underline-offset:.26em}header a,footer a{text-decoration:none}a:hover{color:var(--gold)}nav{gap:28px;font-size:14px}.brand{display:flex;align-items:center;gap:12px;font:600 15px var(--face);letter-spacing:.15em;text-transform:uppercase}
-.brand svg{width:38px;color:var(--gold)}button,code,pre{font:inherit}button{color:var(--paper);cursor:pointer;background:transparent;border:0}
+.brand img{width:38px;height:auto}button,code,pre{font:inherit}button{color:var(--paper);cursor:pointer;background:transparent;border:0}
 :focus-visible{outline:3px solid #f9c074;outline-offset:4px}
 .eyebrow,.no,.tag,.clock,small{font:600 12px/1.35 ui-monospace,Consolas,monospace;text-transform:uppercase;color:var(--gold);letter-spacing:.13em}
 .eyebrow{gap:12px}.eyebrow:before{content:"";width:26px;height:1px;background:currentColor}
@@ -34,7 +34,7 @@ pre{font:15px/1.85 ui-monospace,Consolas,monospace;background:#112326;border-lef
 .cards a{color:var(--gold);font-size:15px}.cards a:hover{text-decoration-thickness:2px}
 footer{border-top:1px solid var(--rule);padding:30px 0 46px;font-size:14px;color:var(--dim);gap:16px;flex-wrap:wrap}
 @media(max-width:920px){.hero{align-items:start;flex-direction:column}.choice{align-self:start}.section{grid-template-columns:1fr;gap:22px}.cards{gap:22px}.cards h3{font-size:26px}.controls{flex-wrap:wrap;gap:10px}.media,.workshop .media{aspect-ratio:1.6}.tag{top:12px;left:12px;font-size:10px}.jump{padding:9px}}
-@media(max-width:660px){.brand{font-size:12px;letter-spacing:.09em;gap:6px}.brand svg{width:25px}header{height:64px}nav{gap:13px;font-size:13px}nav .examples{display:none}.hero{padding:28px 0 16px;gap:17px}h1{font-size:clamp(44px,12vw,66px)}.choice{width:100%}.choice button{flex:1;padding:9px 5px;font-size:13px}.cards{grid-template-columns:1fr;gap:42px}.cards h3{font-size:32px}.controls{padding:12px}.jump{flex-basis:100%}.controls p{font-size:14px}.play{min-width:70px;padding:10px}.tag{top:6px;left:6px;font-size:9px;letter-spacing:.06em;padding:5px 8px}.no{font-size:10px}.divider:after{width:32px;height:32px;font-size:22px}pre{font-size:13px;padding:16px}.section{margin:56px 0}.clock{font-size:11px}}
+@media(max-width:660px){.brand{font-size:12px;letter-spacing:.09em;gap:6px}.brand img{width:25px}header{height:64px}nav{gap:13px;font-size:13px}nav .examples{display:none}.hero{padding:28px 0 16px;gap:17px}h1{font-size:clamp(44px,12vw,66px)}.choice{width:100%}.choice button{flex:1;padding:9px 5px;font-size:13px}.cards{grid-template-columns:1fr;gap:42px}.cards h3{font-size:32px}.controls{padding:12px}.jump{flex-basis:100%}.controls p{font-size:14px}.play{min-width:70px;padding:10px}.tag{top:6px;left:6px;font-size:9px;letter-spacing:.06em;padding:5px 8px}.no{font-size:10px}.divider:after{width:32px;height:32px;font-size:22px}pre{font-size:13px;padding:16px}.section{margin:56px 0}.clock{font-size:11px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .ridge .tag{left:auto;right:16px;top:12px;letter-spacing:.08em}

@@ -1,6 +1,6 @@
 # scene-supply: how it works
 
-Mapped at 2027-01-01 from commit 4e87e4c by Atlas 1.29.0.
+Mapped at 2027-01-01 from commit 479ccc4 by Atlas 1.29.0.
 
 ## What this is
 
@@ -8,12 +8,9 @@ Build modular Godot rooms with 24 models, 30 assemblies and a searchable offline
 
 13 parts, mostly JavaScript (21 files), GDScript (6), CSS (4), Astro (3), HTML (2), TypeScript (2) and shell (1). Work enters through 6 doors; Verify and Publish each reach 6 parts, and Verify is followed because a pull request goes through it. It publishes to npm. It deploys a site to GitHub Pages. People run scene-supply. People import @charter-worlds/scene-supply. People run the game.
 
-## What changed since 2027-01-01 (82d6fcf)
+## What changed since 2027-01-01 (4e87e4c)
 
-- Publish (.github/workflows/publish.yml) is no longer a door.
-- Publish (.github/workflows/release.yml) is a new door. It starts by hand. It runs scripts/smoke.mjs, supply.mjs and test/.
-- package.json is now also read by .github/workflows/release.yml.
-- 1 file moved, across 1 part.
+Nothing structural changed since 2027-01-01; 5 files changed content.
 
 ## What comes in
 
