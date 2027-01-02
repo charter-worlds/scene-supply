@@ -268,20 +268,46 @@ function render(){
   }
   for(const r of visible){
     const el=document.createElement('article')
-    el.innerHTML=`<button class="${r===selected?'active':''}" aria-pressed="${r===selected}" data-inspect="${esc(r.key)}" aria-label="Inspect ${esc(r.title)}">
-      <figure>${photo(r)}</figure><strong>${esc(r.title)}</strong><small>${fmt(r.bounds.size)}</small></button>
-      <button class="pin" data-key="${esc(r.key)}" aria-pressed="${picks.has(r.key)}" aria-label="Pick ${esc(r.title)}">${picks.has(r.key)?'✓':'+'}</button>`
-    el.firstElementChild.onclick=()=>{
+    const inspectBtn=document.createElement('button')
+    if(r===selected)inspectBtn.className='active'
+    inspectBtn.setAttribute('aria-pressed',String(r===selected))
+    inspectBtn.dataset.inspect=r.key
+    inspectBtn.setAttribute('aria-label','Inspect '+r.title)
+    const fig=document.createElement('figure')
+    if(r.preview){
+      const img=document.createElement('img')
+      img.setAttribute('alt',r.title)
+      img.setAttribute('src',r.preview)
+      fig.append(img)
+    }else{
+      const blank=document.createElement('span')
+      blank.className='blank'
+      blank.textContent='Render pending'
+      fig.append(blank)
+    }
+    const strong=document.createElement('strong')
+    strong.textContent=r.title
+    const small=document.createElement('small')
+    small.textContent=fmt(r.bounds.size)
+    inspectBtn.append(fig,strong,small)
+    inspectBtn.onclick=()=>{
       selected=r
       const prev=$('grid').querySelector('.active')
       if(prev){prev.classList.remove('active');prev.setAttribute('aria-pressed','false')}
-      el.firstElementChild.classList.add('active')
-      el.firstElementChild.setAttribute('aria-pressed','true')
+      inspectBtn.classList.add('active')
+      inspectBtn.setAttribute('aria-pressed','true')
       detail(r)
-      if(mobile.matches)openDetail(el.firstElementChild)
+      if(mobile.matches)openDetail(inspectBtn)
       $('details').scrollTop=0
     }
-    el.lastElementChild.onclick=()=>toggle(r.key)
+    const pinBtn=document.createElement('button')
+    pinBtn.className='pin'
+    pinBtn.dataset.key=r.key
+    pinBtn.setAttribute('aria-pressed',String(picks.has(r.key)))
+    pinBtn.setAttribute('aria-label','Pick '+r.title)
+    pinBtn.textContent=picks.has(r.key)?'✓':'+'
+    pinBtn.onclick=()=>toggle(r.key)
+    el.append(inspectBtn,pinBtn)
     $('grid').append(el)
   }
   detail(selected)
