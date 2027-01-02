@@ -1,5 +1,5 @@
 *{box-sizing:border-box}
-:root{color-scheme:dark;--paper:#f9ecd3;--dim:#b0beb7;--gold:#efb970;--bg:#0b171a;--rule:#324548;--face:Georgia,'Times New Roman',serif}
+:root{color-scheme:dark;--paper:#f9ecd3;--dim:#b0beb7;--gold:#efb970;--bg:#0b171a;--rule:#617a7e;--face:Georgia,'Times New Roman',serif}
 html{scroll-behavior:smooth;scroll-padding:24px}body{margin:0;background:var(--bg);color:var(--paper);font:16px/1.55 system-ui,sans-serif}
 main,header,footer{width:min(1220px,91vw);margin:auto}header,nav,.eyebrow,.choice,.controls,.bar,footer,.directions{display:flex;align-items:center}
 header,footer,.bar,.controls,.directions{justify-content:space-between}header{height:76px;border-bottom:1px solid var(--rule)}
@@ -12,9 +12,9 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font:400 clamp(55px,6.6vw,100px)/1 var(--face);lett
 h2{font-size:clamp(37px,4.2vw,64px);margin:14px 0 20px}h3{font-size:clamp(30px,3vw,46px);margin:8px 0 14px}
 h1{margin:8px 0 12px}.hero{padding:clamp(28px,4vw,58px) 0 25px;align-items:end;gap:22px}
 p{color:var(--dim);max-width:60ch}.hero p{font-size:clamp(16px,1.45vw,19px)}
-.choice{flex:none;gap:3px;align-self:flex-end;padding:4px;border:1px solid #52605d;border-radius:5px}.choice button,.play,.jump{font-weight:550;font-size:14px;padding:10px 19px;border-radius:3px}
+.choice{flex:none;gap:3px;align-self:flex-end;padding:4px;border:1px solid var(--rule);border-radius:5px}.choice button,.play,.jump{font-weight:550;font-size:14px;padding:10px 19px;border-radius:3px}
 button:hover{background:#24363a}.choice button[aria-pressed=true],.play{background:var(--paper);color:#172225}.play:hover{background:var(--gold)}.play{min-width:92px}
-.viewer{isolation:isolate;position:relative;overflow:hidden;background:#112125;border:1px solid #3a4746;border-radius:5px 5px 0 0}
+.viewer{isolation:isolate;position:relative;overflow:hidden;background:#112125;border:1px solid var(--rule);border-radius:5px 5px 0 0}
 .media{position:relative;aspect-ratio:2.22;overflow:hidden}.media>*:is(img,video){position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .ridge video{object-position:50% 49%}.ridge #simultaneous,.ridge[data-mode="before"] #travel{visibility:hidden}.ridge[data-mode="before"] #simultaneous{visibility:visible}
 .tag{position:absolute;top:20px;left:20px;border-radius:2px;padding:9px 13px;background:#0e1d20e6;color:#fff1d3;z-index:2;pointer-events:none}
