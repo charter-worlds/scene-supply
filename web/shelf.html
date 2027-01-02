@@ -16,15 +16,15 @@
 <div class="cap">Environment library &nbsp; / &nbsp; GLB</div>
 <div class="line"><h2 id="heading">All pieces</h2><p id="total" aria-live="polite"></p></div>
 <nav aria-label="Search and filters">
-<input type="search" aria-label="Search library" id="q" placeholder="What do you need to do? Try “guard a drop”">
-<select aria-label="Material" id="material"><option value="">Any material</option></select>
-<select aria-label="Attachment kind" id="anchor"><option value="">Any anchor</option></select>
-<select aria-label="Width" id="size"><option value="">Any width</option><option value="1">Up to 1 m</option><option value="2">Up to 2 m</option><option value="4">Up to 4 m</option></select>
+<div class="field field-search"><label for="q">Search</label><input type="search" id="q" placeholder="What do you need to do? Try “guard a drop”"></div>
+<div class="field"><label for="material">Material</label><select id="material"><option value="">Any material</option></select></div>
+<div class="field"><label for="anchor">Anchor</label><select id="anchor"><option value="">Any anchor</option></select></div>
+<div class="field"><label for="size">Width</label><select id="size"><option value="">Any width</option><option value="1">Up to 1 m</option><option value="2">Up to 2 m</option><option value="4">Up to 4 m</option></select></div>
 </nav>
 <div id="bar" role="group" aria-label="Category"></div>
 <div id="guide"></div>
 <div id="grid"></div>
-<p class="hint">Use + to collect pieces. Save the list to pack those exact revisions for Godot. Press / to search. River Ward art by Charter Worlds · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+<p class="hint">Use + to collect pieces. Save the list to pack those exact revisions for Godot. <label class="shortcut-toggle"><input type="checkbox" id="slash-shortcut" checked>Press / to search</label>. River Ward art by Charter Worlds · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
 </section>
 <aside id="details" aria-label="Piece details" tabindex="-1"></aside>
 </main>

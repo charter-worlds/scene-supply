@@ -1,5 +1,5 @@
 {
-  "index.html": "20a1d0e4b81bfdeb35e211de5ac7a5b2e86d8eb508b463ab2440f61708d8b75e",
+  "index.html": "d67bab580eb39c02c0a13c3ffb18c652593fb621471a8753e0011ba9805d053d",
   "library/arch-doorway/r1/asset.glb": "4e50b3d15a70f83a67c39e16c9a74cb967e7c67d0bb39bb7a40317c9663c5148",
   "library/arch-doorway/r2/asset.glb": "0b6294f54c0847ae78989c4bca952de9a2fb46e12651364d6d60dd97c381ba23",
   "library/banded-crate/r1/asset.glb": "a67106ab3c4e425f361edfc971b97794497edd2206ceed319aea74fc0020454f",
@@ -93,6 +93,6 @@
   "previews/support-bell-set.png": "428750ab076b5bab07a8b5063089164777f4d3f71b22a777ce277958269831a5",
   "previews/vent-heat-set.png": "e08d219db4043d90bd7448992d34f7e9563cf2d139cbffdc38f4fadb3b1d0cc8",
   "web/intent.js": "3f0b70503e3f546219c6d84a08f323e43b037fba48cd50dd3ba96c47791639f2",
-  "web/shelf.js": "909066e2ebc091888b0ba12340e6e2b83a34f174e4c465089de922d2b4342f82",
-  "web/style.css": "f2168da48ad49a6a0a025f02853675fa4683dd7f6d3854b823ac2dcbdd1f062d"
+  "web/shelf.js": "50877e51235b9cf7749c66fd584b7f534ab4b6cf93a5ebf36d9cf63d6b74b087",
+  "web/style.css": "9fee177a2460280da93c04cd1475c3238798a99ca11f8ffb651a321221d40530"
 }
