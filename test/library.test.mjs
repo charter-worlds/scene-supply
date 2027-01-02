@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
-import {catalog,folder,key,newest,read,json,manifest,register,pack,verifyPack} from '../lib/library.mjs'
+import {catalog,folder,key,newest,read,json,manifest,register,pack,verifyPack,resolveSelection} from '../lib/library.mjs'
 import {digest,inspect} from '../lib/model.mjs'
 import {riverKit} from '../kit/river.mjs'
 
@@ -158,4 +158,107 @@ test('standing parts meet their floor and working surfaces are at intended heigh
     const box=rows.find(r=>r.id===id && r.revision===1).bounds
     assert.ok(Math.abs(box.max[1]-y)<.005,id+' measured '+box.max[1])
   }
+})
+
+function buildGlb({positions,indices,indexComponentType}) {
+  const posBuf=Buffer.alloc(positions.length*4)
+  for(let i=0;i<positions.length;i++)posBuf.writeFloatLE(positions[i],i*4)
+  const accessors=[{bufferView:0,componentType:5126,count:positions.length/3,type:'VEC3'}]
+  const bufferViews=[{buffer:0,byteOffset:0,byteLength:posBuf.length}]
+  const prim={attributes:{POSITION:0},mode:4}
+  let bin=posBuf
+  if(indices) {
+    const size=indexComponentType===5121?1:indexComponentType===5123?2:4
+    const idxBuf=Buffer.alloc(indices.length*size)
+    for(let i=0;i<indices.length;i++) {
+      if(size===1) idxBuf[i]=indices[i]
+      else if(size===2) idxBuf.writeUInt16LE(indices[i],i*2)
+      else idxBuf.writeUInt32LE(indices[i],i*4)
+    }
+    const pad=(4-(bin.length%4))%4
+    const idxOffset=bin.length+pad
+    bufferViews.push({buffer:0,byteOffset:idxOffset,byteLength:idxBuf.length})
+    accessors.push({bufferView:1,componentType:indexComponentType,count:indices.length,type:'SCALAR'})
+    prim.indices=1
+    bin=Buffer.concat([bin,Buffer.alloc(pad),idxBuf])
+  }
+  const binPad=(4-(bin.length%4))%4
+  const paddedBin=binPad?Buffer.concat([bin,Buffer.alloc(binPad)]):bin
+  const doc={
+    asset:{version:'2.0'},scene:0,scenes:[{nodes:[0]}],nodes:[{mesh:0}],
+    meshes:[{primitives:[prim]}],buffers:[{byteLength:bin.length}],bufferViews,accessors
+  }
+  const jsonBuf=Buffer.from(JSON.stringify(doc),'utf8')
+  const jsonPad=(4-(jsonBuf.length%4))%4
+  const paddedJson=jsonPad?Buffer.concat([jsonBuf,Buffer.alloc(jsonPad,0x20)]):jsonBuf
+  const total=20+paddedJson.length+8+paddedBin.length
+  const header=Buffer.alloc(20)
+  header.write('glTF',0,4,'ascii')
+  header.writeUInt32LE(2,4)
+  header.writeUInt32LE(total,8)
+  header.writeUInt32LE(paddedJson.length,12)
+  header.write('JSON',16,4,'ascii')
+  const binHeader=Buffer.alloc(8)
+  binHeader.writeUInt32LE(paddedBin.length,0)
+  binHeader.writeUInt32LE(0x004e4942,4)
+  return Buffer.concat([header,paddedJson,binHeader,paddedBin])
+}
+
+test('inspect deduplicates shared indexed vertices across index widths and supports non-indexed meshes',()=>{
+  // Vertex 3 is unreferenced NaN and must be ignored when indexed.
+  const positions=[0,0,0, 2,0,0, 0,3,4, NaN,NaN,NaN]
+  for(const componentType of [5121,5123,5125]) {
+    const bounds=inspect(buildGlb({positions,indices:[0,1,2, 2,1,0],indexComponentType:componentType}))
+    assert.deepEqual(bounds,{min:[0,0,0],max:[2,3,4],size:[2,3,4],triangles:2})
+  }
+  const unindexed=inspect(buildGlb({positions:[0,0,0, 1,0,0, 0,2,3]}))
+  assert.deepEqual(unindexed,{min:[0,0,0],max:[1,2,3],size:[1,2,3],triangles:1})
+  assert.throws(()=>inspect(buildGlb({positions:[0,0,0, 1e6,0,0, 0,1,0],indices:[0,1,2],indexComponentType:5121})),/Unusable/)
+  assert.throws(()=>inspect(buildGlb({positions:[0,0,0, 1,0,0, 0,1,0],indices:[0,1,5],indexComponentType:5123})),/out of bounds/)
+})
+
+test('pack verifies only selected revisions and verifyPack catches tampered or unexpected entries',t=>{
+  const tmp=dir(t), root=path.join(tmp,'library'), out=path.join(tmp,'pack-one')
+  const adapter='godot/supply.gd'
+  register(root,[one,two])
+  const records=catalog(root)
+  assert.equal(resolveSelection(records,[key(one)]).length,1)
+  assert.throws(()=>resolveSelection(records,[]),/distinct/)
+  assert.throws(()=>resolveSelection(records,['missing@1']),/Missing/)
+
+  // Corrupt an unselected library asset; packing the other asset must still succeed.
+  fs.writeFileSync(path.join(root,folder(two),'asset.glb'),Buffer.from('corrupt'))
+  assert.equal(pack(root,[key(one)],out,adapter),1)
+  assert.throws(()=>pack(root,[key(two)],path.join(tmp,'pack-two'),adapter),/mismatch|GLB/)
+  for(const badRef of [123,'no-at-sign','a@b@1','bad/id@1']) {
+    assert.throws(()=>pack(root,[badRef],path.join(tmp,'pack-bad'),adapter),/Missing exact revision/)
+  }
+
+  // Verify single-pass pack checks catch tampered files, invalid locks, and unexpected folders.
+  assert.equal(verifyPack(out),1)
+  const lockPath=path.join(out,'supply.lock.json')
+  const origLock=read(lockPath)
+
+  const extraDir=path.join(out,'extra-item','r1')
+  fs.mkdirSync(extraDir,{recursive:true})
+  assert.throws(()=>verifyPack(out),/Unexpected assets/)
+  fs.rmSync(path.join(out,'extra-item'),{recursive:true,force:true})
+
+  fs.writeFileSync(lockPath,json({...origLock,selection:['bad/id@1']}))
+  assert.throws(()=>verifyPack(out),/Invalid pack ID/)
+  fs.writeFileSync(lockPath,json({...origLock,selection:[key(one),key(one)]}))
+  assert.throws(()=>verifyPack(out),/distinct/)
+  fs.writeFileSync(lockPath,json(origLock))
+
+  const glbPath=path.join(out,folder(one),'asset.glb')
+  const origGlb=fs.readFileSync(glbPath)
+  fs.writeFileSync(glbPath,two.glb)
+  assert.throws(()=>verifyPack(out),/Changed/)
+  // Even if the lock hash is rewritten to match the swapped GLB, record metadata verification must fail.
+  const swappedLock={...origLock,files:{...origLock.files,[folder(one)+'/asset.glb']:digest(two.glb)}}
+  fs.writeFileSync(lockPath,json(swappedLock))
+  assert.throws(()=>verifyPack(out),/mismatch/)
+  fs.writeFileSync(glbPath,origGlb)
+  fs.writeFileSync(lockPath,json(origLock))
+  assert.equal(verifyPack(out),1)
 })

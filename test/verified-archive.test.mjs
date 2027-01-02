@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { mkdtempSync, renameSync, rmSync, writeFileSync } from "node:fs";
+import { mkdtempSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { verifiedArchive } from "../scripts/verified-archive.mjs";
@@ -24,4 +24,11 @@ test("only one unchanged archive with an explicit integrity value can be publish
   assert.throws(() => verifiedArchive(dir, sri), /path/);
   writeFileSync(path, body);
   assert.throws(() => verifiedArchive(dir, sri), /exactly one/);
+});
+
+test("smoke test verifies archive integrity and installs offline without running scripts", () => {
+  const smoke = readFileSync(new URL("../scripts/smoke.mjs", import.meta.url), "utf8");
+  assert.match(smoke, /verifiedArchive\(/);
+  assert.match(smoke, /"pack","--ignore-scripts"/);
+  assert.match(smoke, /"install","--offline","--ignore-scripts"/);
 });

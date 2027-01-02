@@ -89,7 +89,7 @@ Use `scene-supply --help` for the available arguments. Normal output goes to std
 
 Keep the saved selection and the original verified pack together. A missing card preview means the catalog needs refreshing. A digest mismatch is a stop condition. Restore the trusted pack or rebuild in a new folder, verify again and then bake. Never fix a mismatch by editing the lock. Import into a checkout, since reinstalling a package can replace its contents.
 
-Use `npm run smoke` to check an actual tarball in a new temporary project. This development check runs npm and may contact the registry. The GLB alone carries base materials. Use a baked scene for the full finish.
+Use `npm run smoke` to check an actual tarball in a new temporary project. This development check packs with `--ignore-scripts`, verifies the archive SHA-512, and installs offline with `--offline --ignore-scripts`. The GLB alone carries base materials. Use a baked scene for the full finish.
 
 ## Reopening an older selection
 
