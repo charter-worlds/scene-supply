@@ -50,18 +50,18 @@
         "test"
       ],
       "kind": "part",
-      "name": "site",
-      "partLabel": "the site"
+      "name": "scripts",
+      "partLabel": "scripts"
     },
     {
-      "doors": 2,
+      "doors": 3,
       "importedBy": [],
       "importedByTests": [
         "test"
       ],
       "kind": "part",
-      "name": "scripts",
-      "partLabel": "scripts"
+      "name": "site",
+      "partLabel": "the site"
     },
     {
       "doors": 2,
@@ -74,40 +74,101 @@
   ],
   "changes": {
     "fileCounts": {
-      "added": 2,
+      "added": 6,
       "assigned": 0,
-      "changed": 3,
+      "changed": 9,
       "moved": 0,
-      "parts": 3,
+      "parts": 6,
       "removed": 0,
       "unassigned": 0
     },
     "items": [
       {
-        "kind": "import-added",
-        "sentence": "test now imports scripts.",
+        "kind": "door",
+        "sentence": "Verify's push trigger now also names `main`.",
         "subjects": [
-          "test",
-          "scripts"
+          ".github/workflows/ci.yml"
+        ]
+      },
+      {
+        "kind": "door",
+        "sentence": "Verify now also runs scripts/check-site.mjs.",
+        "subjects": [
+          ".github/workflows/ci.yml",
+          "scripts/check-site.mjs"
+        ]
+      },
+      {
+        "kind": "door",
+        "sentence": "CodeQL (.github/workflows/codeql.yml) is a new door. It starts on a pull request to main; on a push to main; on a schedule (`23 6 * * 1`), Monday at 06:23 UTC. It runs no file this map can see.",
+        "subjects": [
+          ".github/workflows/codeql.yml"
+        ]
+      },
+      {
+        "kind": "door",
+        "sentence": "And 2 more changes to doors.",
+        "subjects": []
+      },
+      {
+        "kind": "landing",
+        "sentence": "index.html is now also read by test/check-site.test.mjs.",
+        "subjects": [
+          "index.html",
+          "test/check-site.test.mjs"
         ]
       },
       {
         "kind": "landing",
-        "sentence": "scripts/verified-archive.mjs is now read by .github/workflows/release.yml.",
+        "sentence": "scripts/smoke.mjs is now read by test/verified-archive.test.mjs.",
         "subjects": [
-          "scripts/verified-archive.mjs",
-          ".github/workflows/release.yml"
+          "scripts/smoke.mjs",
+          "test/verified-archive.test.mjs"
         ]
       },
       {
+        "kind": "landing",
+        "sentence": "site/ is now also read by scripts/check-site.mjs.",
+        "subjects": [
+          "site/",
+          "scripts/check-site.mjs"
+        ]
+      },
+      {
+        "kind": "sequence",
+        "sentence": "In lib/library.mjs, `register` lost a step, `digest`.",
+        "subjects": [
+          "lib/library.mjs"
+        ]
+      },
+      {
+        "kind": "sequence",
+        "sentence": "In lib/library.mjs, `catalog` lost a step, `digest`.",
+        "subjects": [
+          "lib/library.mjs"
+        ]
+      },
+      {
+        "kind": "sequence",
+        "sentence": "In lib/library.mjs, `register` lost a step, `digest`.",
+        "subjects": [
+          "lib/library.mjs"
+        ]
+      },
+      {
+        "kind": "sequence",
+        "sentence": "And 20 more changes to the order of work.",
+        "subjects": []
+      },
+      {
         "kind": "counts",
-        "sentence": "2 files added and 3 changed content, across 3 parts.",
+        "sentence": "6 files added and 9 changed content, across 6 parts.",
         "subjects": []
       }
     ],
     "since": {
-      "commit": "b55bfc1eb2524522c72cb3cf389f639469b69799",
-      "generatedAt": "2027-01-01T11:50:24.324Z"
+      "commit": "6a7a7f78ac8cf1c18a06fac155afb144a79a8f5d",
+      "generatedAt": "2027-01-01T11:53:50.949Z"
     },
     "unchanged": false
   },
@@ -116,9 +177,9 @@
     "Window: 180 days; a pair counts from 3 shared commits, since the window holds fewer than 30 qualifying commits."
   ],
   "changesTogetherWithTests": 0,
-  "commit": "6a7a7f78ac8cf1c18a06fac155afb144a79a8f5d",
-  "defaultBranch": "release/scene-supply-010",
-  "derived": "13 parts, mostly JavaScript (24 files), GDScript (6), CSS (4), Astro (3), HTML (2), TypeScript (2) and shell (1). Work enters through 6 doors; Verify and Publish each reach 6 parts, and Verify is followed because a pull request goes through it. It publishes a package to npm, chosen at run time. It deploys a site to GitHub Pages. People run scene-supply. People run the game.",
+  "commit": "7ca0149a5798006646c8ed77de49bb64b3bdb9dc",
+  "defaultBranch": "stitch/wave-p-scene-supply",
+  "derived": "13 parts, mostly JavaScript (26 files), GDScript (6), CSS (4), Astro (3), HTML (2), TypeScript (2) and shell (1). Work enters through 8 doors; Verify and Publish each reach 6 parts, and Verify is followed because a pull request goes through it. It publishes a package to npm, chosen at run time. It deploys a site to GitHub Pages. People run scene-supply. People run the game.",
   "doors": [
     {
       "checks": [],
@@ -138,7 +199,7 @@
         {
           "boundary": "scripts",
           "depth": 0,
-          "files": 3
+          "files": 4
         },
         {
           "boundary": "site",
@@ -148,7 +209,7 @@
         {
           "boundary": "test",
           "depth": 0,
-          "files": 6
+          "files": 7
         },
         {
           "boundary": "kit",
@@ -163,6 +224,7 @@
       ],
       "runs": [
         "scripts/check-artifact.mjs",
+        "scripts/check-site.mjs",
         "scripts/smoke.mjs",
         "site/catalog.mjs",
         "supply.mjs",
@@ -170,15 +232,15 @@
         "site/src/",
         "test/"
       ],
-      "runsCount": 7,
-      "runsMore": 10,
+      "runsCount": 8,
+      "runsMore": 12,
       "sends": [
         "uploads coverage to Codecov"
       ],
       "stages": [],
       "triggers": [
         "on a pull request",
-        "on a push"
+        "on a push to main"
       ],
       "untracked": "site/dist/, which is not tracked"
     },
@@ -198,7 +260,7 @@
             "supply.mjs",
             "test/"
           ],
-          "runsMore": 6,
+          "runsMore": 7,
           "when": "on a tag push"
         }
       ],
@@ -215,12 +277,12 @@
         {
           "boundary": "scripts",
           "depth": 0,
-          "files": 3
+          "files": 4
         },
         {
           "boundary": "test",
           "depth": 0,
-          "files": 6
+          "files": 7
         },
         {
           "boundary": "kit",
@@ -260,11 +322,12 @@
           "checksMore": 0,
           "lead": "on main",
           "runs": [
+            "scripts/check-site.mjs",
             "site/catalog.mjs",
             "site/astro.config.mjs",
             "site/src/"
           ],
-          "runsMore": 0,
+          "runsMore": 2,
           "when": "on main"
         }
       ],
@@ -273,6 +336,11 @@
       "name": "Documentation",
       "pushes": false,
       "reach": [
+        {
+          "boundary": "scripts",
+          "depth": 0,
+          "files": 1
+        },
         {
           "boundary": "site",
           "depth": 0,
@@ -290,6 +358,52 @@
         "by hand"
       ],
       "untracked": "site/dist/, which is not tracked"
+    },
+    {
+      "checks": [],
+      "checksCount": 0,
+      "checksMore": 0,
+      "file": ".github/workflows/codeql.yml",
+      "id": ".github/workflows/codeql.yml",
+      "landings": [],
+      "name": "CodeQL",
+      "pushes": false,
+      "reach": [],
+      "runs": [],
+      "runsCount": 0,
+      "runsMore": 0,
+      "sends": [
+        "scans code with CodeQL"
+      ],
+      "stages": [],
+      "triggers": [
+        "on a pull request to main",
+        "on a push to main",
+        "on a schedule (`23 6 * * 1`), Monday at 06:23 UTC"
+      ]
+    },
+    {
+      "checks": [],
+      "checksCount": 0,
+      "checksMore": 0,
+      "file": ".github/workflows/scorecard.yml",
+      "id": ".github/workflows/scorecard.yml",
+      "landings": [],
+      "name": "OpenSSF Scorecard",
+      "pushes": false,
+      "reach": [],
+      "runs": [],
+      "runsCount": 0,
+      "runsMore": 0,
+      "sends": [
+        "uploads a SARIF report to code scanning"
+      ],
+      "stages": [],
+      "triggers": [
+        "on a `branch_protection_rule` event",
+        "on a schedule (`19 2 * * 6`), Saturday at 02:19 UTC",
+        "or by hand"
+      ]
     },
     {
       "checks": [],
@@ -428,16 +542,16 @@
       "to": "site"
     }
   ],
-  "engine": "1.29.0",
+  "engine": "1.28.0",
   "generated": [],
-  "generatedAt": "2027-01-01T11:53:50.949Z",
+  "generatedAt": "2027-01-02T06:38:02.224Z",
   "limits": [
     "1 import could not be resolved: `test/cli.test.mjs` imports a path built at run time.",
     "6 writes and 24 reads use paths built at run time and are not named here.",
     "1 write goes to places this repository does not track, so it is not listed as generated.",
-    "10 writes and 21 reads go to a path their caller passes, not to this repository.",
+    "10 writes and 30 reads go to a path their caller passes, not to this repository.",
+    "5 writes and 5 reads go to a temporary directory, not to this repository.",
     "9 reads go to the directory the command is run in (godot/, index.html, kit/ and 3 more places), not to this repository.",
-    "5 writes and 3 reads go to a temporary directory, not to this repository.",
     "7 commands are built at run time and not followed.",
     "Statistics confidence is low: fewer than 30 qualifying commits in the window, and fewer than 25 source files reach 10 revisions."
   ],
@@ -481,12 +595,12 @@
   ],
   "summary": "Build modular Godot rooms with 24 models, 30 assemblies and a searchable offline catalog.",
   "summaryFrom": "person",
-  "testFiles": 6,
+  "testFiles": 7,
   "testedBy": {
     "godot": 0,
     "kit": 4,
     "lib": 4,
-    "scripts": 1,
+    "scripts": 2,
     "web": 1
   },
   "testedCodeParts": 5,

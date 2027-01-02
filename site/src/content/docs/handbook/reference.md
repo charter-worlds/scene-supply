@@ -39,7 +39,7 @@ If the join fails, compare anchor kinds and make sure their normals oppose each 
 
 ## sound-alarm
 
-The yoke supplies an axle. The bell supplies a crown. Check the swing under the crossbeam before attaching a driver. Align the suspension axis with local Z. The bell's cavity is open, while the simplified collider describes a solid envelope.
+The yoke supplies an axle. The bell supplies a crown. Check the swing under the crossbeam before attaching a driver. In the pinned revisions `bell-yoke@2` and `sounding-bell@1`, the yoke uprights stand at `x = ±0.823` (so clear-swing travel moves along `±Z` when rotating around local X, matching `suspension/1`), while the modelled hinge pin and gudgeon eye are currently oriented along local Z. Do not drive rotation around local Z into the yoke uprights; re-orienting the physical pin and eye to local X requires a new asset revision with regenerated GLB hashes and previews so existing pinned revisions remain immutable. The bell's cavity is open, while the simplified collider describes a solid envelope.
 
 ## Repair a failed check
 

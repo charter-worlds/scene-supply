@@ -3,6 +3,7 @@ import {mkdtempSync,readFileSync,rmSync,writeFileSync,existsSync} from "node:fs"
 import {tmpdir} from "node:os";
 import {join} from "node:path";
 import assert from "node:assert/strict";
+import {verifiedArchive} from "./verified-archive.mjs";
 
 const slug="scene-supply";
 const name="@charter-worlds/"+slug;
@@ -18,8 +19,9 @@ try {
   const files=new Set(pack.files.map(x=>x.path));
   for(const path of ["LICENSE","ART.md","README.md","godot/finish/manifest.json","godot/finish/wood.png","library/forge-wall/r2/asset.glb"])assert.ok(files.has(path),path);
   for(const path of files)assert.doesNotMatch(path,/(^|\/)(node_modules|\.godot|\.env|site|test|packages|\.github)(\/|$)|\.(?:log|uid|import)$/);
+  assert.equal(verifiedArchive(dir,pack.integrity),"./"+pack.filename);
   writeFileSync(join(dir,"package.json"),'{"private":true,"type":"module"}');
-  run(npm,"install","--ignore-scripts","--no-audit","--no-fund","--omit=optional","./"+pack.filename);
+  run(npm,"install","--offline","--ignore-scripts","--no-audit","--no-fund","--omit=optional","./"+pack.filename);
   const base=join(dir,"node_modules",name);
   const entry=join(base,"supply.mjs");
   assert.ok(existsSync(join(dir,"node_modules",".bin",slug+(process.platform==="win32"?".cmd":""))));

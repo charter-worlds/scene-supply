@@ -9,16 +9,28 @@
       "externals": 0,
       "files": [
         {
-          "hash": "d6e268319f187b1a32e376bae73da6164905491a38d1bfdd22f084945b9f4db6",
+          "hash": "581d278b4449324b62a6c255c72e1fea88786cd260aa2aaa0282fa48eb8f1cff",
+          "path": ".github/dependabot.yml"
+        },
+        {
+          "hash": "573434fae5473bce31f2d84d0558222e070e0689d1f57de92cf034dff5ae6072",
           "path": ".github/workflows/ci.yml"
         },
         {
-          "hash": "0a0cadd55ba88aa206b4a4944a144605670b3ad7755c1bcb38ab07b41d96e95b",
+          "hash": "50a3a9ca94c1e783e9221dbc0a89cb7a50dfcba3c49a45ebcb4eeea20857670b",
+          "path": ".github/workflows/codeql.yml"
+        },
+        {
+          "hash": "e5c4832b6ac350b385b6a67ad2bb4e4e521e911f4ef2e6d0e1c2c3cc96b21b59",
           "path": ".github/workflows/pages.yml"
         },
         {
           "hash": "9cc468af91cdc4f2ea76044cf767e760f9b9a0e24781c9cf328130330ba2908e",
           "path": ".github/workflows/release.yml"
+        },
+        {
+          "hash": "7f1df044808627b4e0df774ff29a690abcad78e69e9184f85bb04372e89ad19b",
+          "path": ".github/workflows/scorecard.yml"
         }
       ],
       "globs": [
@@ -485,7 +497,7 @@
       "unresolvedSites": 0
     },
     {
-      "dynamicReads": 1,
+      "dynamicReads": 3,
       "dynamicSpawns": 0,
       "dynamicSpawnsInTests": 0,
       "dynamicWrites": 0,
@@ -495,7 +507,7 @@
       "externals": 0,
       "files": [
         {
-          "entry": "pack",
+          "entry": "verifyPack",
           "entryRule": 4,
           "exports": [
             "assemblies",
@@ -525,15 +537,15 @@
             {
               "in": "pack",
               "kind": "catch",
-              "line": 182
+              "line": 204
             },
             {
               "in": "pack",
               "kind": "throw",
-              "line": 184
+              "line": 206
             }
           ],
-          "hash": "99325e96e4fb1c21c4d1cd73271dc72975beb7cead36725fc15b134bbf06d5e6",
+          "hash": "d0c45b0bf6c231a6e34e0f3b63950ad57fa9d9b869247b5b214d3022a12b9dea",
           "importsFiles": [
             "lib/model.mjs"
           ],
@@ -581,13 +593,6 @@
                 {
                   "line": 45,
                   "name": "inspect",
-                  "target": {
-                    "file": "lib/model.mjs"
-                  }
-                },
-                {
-                  "line": 45,
-                  "name": "digest",
                   "target": {
                     "file": "lib/model.mjs"
                   }
@@ -693,14 +698,6 @@
                   "via": "describe"
                 },
                 {
-                  "line": 45,
-                  "name": "digest",
-                  "target": {
-                    "file": "lib/model.mjs"
-                  },
-                  "via": "describe"
-                },
-                {
                   "line": 82,
                   "name": "expect",
                   "target": {
@@ -741,14 +738,6 @@
                 {
                   "line": 45,
                   "name": "inspect",
-                  "target": {
-                    "file": "lib/model.mjs"
-                  },
-                  "via": "describe"
-                },
-                {
-                  "line": 45,
-                  "name": "digest",
                   "target": {
                     "file": "lib/model.mjs"
                   },
@@ -815,7 +804,173 @@
             {
               "calls": [
                 {
-                  "line": 158,
+                  "line": 168,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 175,
+                  "name": "digest",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 18,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "describe"
+                },
+                {
+                  "line": 14,
+                  "name": "vector",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "local"
+                },
+                {
+                  "line": 21,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "describe"
+                },
+                {
+                  "line": 45,
+                  "name": "inspect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "describe"
+                },
+                {
+                  "line": 176,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                }
+              ],
+              "exported": false,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "loadVerifiedRevision"
+            },
+            {
+              "calls": [
+                {
+                  "line": 180,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 175,
+                  "name": "digest",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "loadVerifiedRevision"
+                },
+                {
+                  "line": 18,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "describe"
+                },
+                {
+                  "line": 14,
+                  "name": "vector",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "local"
+                },
+                {
+                  "line": 21,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "describe"
+                },
+                {
+                  "line": 45,
+                  "name": "inspect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "describe"
+                },
+                {
+                  "line": 176,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  },
+                  "via": "loadVerifiedRevision"
+                }
+              ],
+              "exported": true,
+              "invokedAtTopLevel": false,
+              "isDefaultExport": false,
+              "name": "pack"
+            },
+            {
+              "calls": [
+                {
+                  "line": 213,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 226,
+                  "name": "digest",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 226,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 231,
+                  "name": "digest",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 231,
+                  "name": "expect",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 233,
+                  "name": "digest",
+                  "target": {
+                    "file": "lib/model.mjs"
+                  }
+                },
+                {
+                  "line": 234,
                   "name": "expect",
                   "target": {
                     "file": "lib/model.mjs"
@@ -858,129 +1013,21 @@
                   "via": "describe"
                 },
                 {
-                  "line": 45,
-                  "name": "digest",
-                  "target": {
-                    "file": "lib/model.mjs"
-                  },
-                  "via": "describe"
-                },
-                {
-                  "line": 82,
-                  "name": "expect",
-                  "target": {
-                    "file": "lib/model.mjs"
-                  },
-                  "via": "catalog"
-                },
-                {
-                  "line": 166,
-                  "name": "digest",
-                  "target": {
-                    "file": "lib/model.mjs"
-                  },
-                  "via": "add"
-                },
-                {
-                  "line": 146,
-                  "name": "expect",
-                  "target": {
-                    "file": "lib/model.mjs"
-                  },
-                  "via": "assemblies"
-                },
-                {
-                  "line": 176,
-                  "name": "digest",
-                  "target": {
-                    "file": "lib/model.mjs"
-                  }
-                },
-                {
-                  "line": 176,
-                  "name": "expect",
-                  "target": {
-                    "file": "lib/model.mjs"
-                  }
-                }
-              ],
-              "exported": true,
-              "invokedAtTopLevel": false,
-              "isDefaultExport": false,
-              "name": "pack"
-            },
-            {
-              "calls": [
-                {
-                  "line": 191,
+                  "line": 238,
                   "name": "expect",
                   "target": {
                     "file": "lib/model.mjs"
                   }
                 },
                 {
-                  "line": 200,
+                  "line": 247,
                   "name": "digest",
                   "target": {
                     "file": "lib/model.mjs"
                   }
                 },
                 {
-                  "line": 200,
-                  "name": "expect",
-                  "target": {
-                    "file": "lib/model.mjs"
-                  }
-                },
-                {
-                  "line": 14,
-                  "name": "vector",
-                  "target": {
-                    "file": "lib/model.mjs"
-                  },
-                  "via": "local"
-                },
-                {
-                  "line": 21,
-                  "name": "expect",
-                  "target": {
-                    "file": "lib/model.mjs"
-                  },
-                  "via": "describe"
-                },
-                {
-                  "line": 45,
-                  "name": "inspect",
-                  "target": {
-                    "file": "lib/model.mjs"
-                  },
-                  "via": "describe"
-                },
-                {
-                  "line": 45,
-                  "name": "digest",
-                  "target": {
-                    "file": "lib/model.mjs"
-                  },
-                  "via": "describe"
-                },
-                {
-                  "line": 82,
-                  "name": "expect",
-                  "target": {
-                    "file": "lib/model.mjs"
-                  },
-                  "via": "catalog"
-                },
-                {
-                  "line": 207,
-                  "name": "digest",
-                  "target": {
-                    "file": "lib/model.mjs"
-                  }
-                },
-                {
-                  "line": 207,
+                  "line": 247,
                   "name": "expect",
                   "target": {
                     "file": "lib/model.mjs"
@@ -1010,7 +1057,7 @@
               "line": 5
             }
           ],
-          "hash": "23cdc5e7510eff20a462e31cd5e493dcd054565b9fbc63ab103df3739613d14b",
+          "hash": "b0d65b4946bb4a23269630aa0633d45195406e441dcbb6065fc923bcdf9cdfe3",
           "path": "lib/model.mjs",
           "sequences": [
             {
@@ -1644,7 +1691,7 @@
           "path": "CHANGELOG.md"
         },
         {
-          "hash": "d348ac94790d0d5205b08734977b9a49fcbc43064b0665e7360039c2af4c23fa",
+          "hash": "be45eb7220db5fb666591f0dd374809538320210169f14f8e72a937748590273",
           "path": "HANDBOOK.md"
         },
         {
@@ -1694,6 +1741,10 @@
         {
           "hash": "391e04a8d2e9d273ff1517969d3f916a3f3d058dd3880203563bd62acf8e76b8",
           "path": "SHIP_GATE.md"
+        },
+        {
+          "hash": "91a2f490382bc505acc6e46e28b9ba924f677d0fc412604596d3c269029ac13a",
+          "path": "codecov.yml"
         },
         {
           "hash": "20a1d0e4b81bfdeb35e211de5ac7a5b2e86d8eb508b463ab2440f61708d8b75e",
@@ -1912,14 +1963,6 @@
                       "via": "describe"
                     },
                     {
-                      "line": 45,
-                      "name": "digest",
-                      "target": {
-                        "file": "lib/model.mjs"
-                      },
-                      "via": "describe"
-                    },
-                    {
                       "line": 94,
                       "name": "expect",
                       "target": {
@@ -1963,14 +2006,6 @@
                     {
                       "line": 45,
                       "name": "inspect",
-                      "target": {
-                        "file": "lib/model.mjs"
-                      },
-                      "via": "describe"
-                    },
-                    {
-                      "line": 45,
-                      "name": "digest",
                       "target": {
                         "file": "lib/model.mjs"
                       },
@@ -2140,14 +2175,6 @@
                       "via": "describe"
                     },
                     {
-                      "line": 45,
-                      "name": "digest",
-                      "target": {
-                        "file": "lib/model.mjs"
-                      },
-                      "via": "describe"
-                    },
-                    {
                       "line": 94,
                       "name": "expect",
                       "target": {
@@ -2197,11 +2224,27 @@
                   "branch": "cmd==='pack' && (args.length===2 || (args[0]==='--task' && …",
                   "inner": [
                     {
-                      "line": 158,
+                      "line": 180,
                       "name": "expect",
                       "target": {
                         "file": "lib/model.mjs"
                       }
+                    },
+                    {
+                      "line": 175,
+                      "name": "digest",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "loadVerifiedRevision"
+                    },
+                    {
+                      "line": 18,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      },
+                      "via": "describe"
                     },
                     {
                       "line": 14,
@@ -2228,50 +2271,12 @@
                       "via": "describe"
                     },
                     {
-                      "line": 45,
-                      "name": "digest",
-                      "target": {
-                        "file": "lib/model.mjs"
-                      },
-                      "via": "describe"
-                    },
-                    {
-                      "line": 82,
-                      "name": "expect",
-                      "target": {
-                        "file": "lib/model.mjs"
-                      },
-                      "via": "catalog"
-                    },
-                    {
-                      "line": 166,
-                      "name": "digest",
-                      "target": {
-                        "file": "lib/model.mjs"
-                      },
-                      "via": "add"
-                    },
-                    {
-                      "line": 146,
-                      "name": "expect",
-                      "target": {
-                        "file": "lib/model.mjs"
-                      },
-                      "via": "assemblies"
-                    },
-                    {
-                      "line": 176,
-                      "name": "digest",
-                      "target": {
-                        "file": "lib/model.mjs"
-                      }
-                    },
-                    {
                       "line": 176,
                       "name": "expect",
                       "target": {
                         "file": "lib/model.mjs"
-                      }
+                      },
+                      "via": "loadVerifiedRevision"
                     }
                   ],
                   "line": 77,
@@ -2293,21 +2298,49 @@
                   "branch": "cmd==='bake' && args.length===2",
                   "inner": [
                     {
-                      "line": 191,
+                      "line": 213,
                       "name": "expect",
                       "target": {
                         "file": "lib/model.mjs"
                       }
                     },
                     {
-                      "line": 200,
+                      "line": 226,
                       "name": "digest",
                       "target": {
                         "file": "lib/model.mjs"
                       }
                     },
                     {
-                      "line": 200,
+                      "line": 226,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 231,
+                      "name": "digest",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 231,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 233,
+                      "name": "digest",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 234,
                       "name": "expect",
                       "target": {
                         "file": "lib/model.mjs"
@@ -2338,36 +2371,21 @@
                       "via": "describe"
                     },
                     {
-                      "line": 45,
-                      "name": "digest",
-                      "target": {
-                        "file": "lib/model.mjs"
-                      },
-                      "via": "describe"
-                    },
-                    {
-                      "line": 82,
+                      "line": 238,
                       "name": "expect",
-                      "target": {
-                        "file": "lib/model.mjs"
-                      },
-                      "via": "catalog"
-                    },
-                    {
-                      "line": 207,
-                      "name": "digest",
                       "target": {
                         "file": "lib/model.mjs"
                       }
                     },
                     {
-                      "line": 207,
-                      "name": "expect",
+                      "line": 247,
+                      "name": "digest",
                       "target": {
                         "file": "lib/model.mjs"
                       }
                     }
                   ],
+                  "innerTruncated": true,
                   "line": 81,
                   "name": "verifyPack",
                   "target": {
@@ -2386,21 +2404,49 @@
                   "branch": "cmd==='verify' && args.length===1",
                   "inner": [
                     {
-                      "line": 191,
+                      "line": 213,
                       "name": "expect",
                       "target": {
                         "file": "lib/model.mjs"
                       }
                     },
                     {
-                      "line": 200,
+                      "line": 226,
                       "name": "digest",
                       "target": {
                         "file": "lib/model.mjs"
                       }
                     },
                     {
-                      "line": 200,
+                      "line": 226,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 231,
+                      "name": "digest",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 231,
+                      "name": "expect",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 233,
+                      "name": "digest",
+                      "target": {
+                        "file": "lib/model.mjs"
+                      }
+                    },
+                    {
+                      "line": 234,
                       "name": "expect",
                       "target": {
                         "file": "lib/model.mjs"
@@ -2431,36 +2477,21 @@
                       "via": "describe"
                     },
                     {
-                      "line": 45,
-                      "name": "digest",
-                      "target": {
-                        "file": "lib/model.mjs"
-                      },
-                      "via": "describe"
-                    },
-                    {
-                      "line": 82,
+                      "line": 238,
                       "name": "expect",
-                      "target": {
-                        "file": "lib/model.mjs"
-                      },
-                      "via": "catalog"
-                    },
-                    {
-                      "line": 207,
-                      "name": "digest",
                       "target": {
                         "file": "lib/model.mjs"
                       }
                     },
                     {
-                      "line": 207,
-                      "name": "expect",
+                      "line": 247,
+                      "name": "digest",
                       "target": {
                         "file": "lib/model.mjs"
                       }
                     }
                   ],
+                  "innerTruncated": true,
                   "line": 90,
                   "name": "verifyPack",
                   "target": {
@@ -2496,14 +2527,6 @@
                     {
                       "line": 45,
                       "name": "inspect",
-                      "target": {
-                        "file": "lib/model.mjs"
-                      },
-                      "via": "describe"
-                    },
-                    {
-                      "line": 45,
-                      "name": "digest",
                       "target": {
                         "file": "lib/model.mjs"
                       },
@@ -2610,7 +2633,7 @@
       "unresolvedSites": 0
     },
     {
-      "dynamicReads": 2,
+      "dynamicReads": 0,
       "dynamicSpawns": 6,
       "dynamicSpawnsInTests": 0,
       "dynamicWrites": 0,
@@ -2635,9 +2658,22 @@
           "path": "scripts/check-artifact.mjs"
         },
         {
+          "entry": "verifySite",
+          "entryRule": 1,
+          "exports": [
+            "verifySite"
+          ],
+          "hash": "019283f7997748b27405b3833286433e93742b197c3c20ce26178ec07859ece9",
+          "path": "scripts/check-site.mjs",
+          "sequences": []
+        },
+        {
           "entry": "run",
           "entryRule": 1,
-          "hash": "73937be8ce0e0a8463a3da3f4534ebd03043be0d21b314a0444061c628897536",
+          "hash": "1c9850b33c2e51fa8891e3bd862e58279b432c2ad61a1d3fcfe139e608589300",
+          "importsFiles": [
+            "scripts/verified-archive.mjs"
+          ],
           "names": [
             "supply.mjs"
           ],
@@ -2677,27 +2713,27 @@
       "origin": "authored",
       "outsidePlaces": [
         {
-          "reads": 0,
+          "reads": 9,
           "where": [
             "caller"
           ],
           "writes": 1
         },
         {
-          "reads": 3,
+          "reads": 5,
           "where": [
             "temp"
           ],
           "writes": 2
         }
       ],
-      "outsideReads": 3,
+      "outsideReads": 14,
       "outsideWrites": 3,
       "role": "code",
       "testRunners": [
         "node --test"
       ],
-      "testedBy": 1,
+      "testedBy": 2,
       "unresolvedSites": 0
     },
     {
@@ -2934,7 +2970,7 @@
           "path": "site/src/content/docs/handbook/index.md"
         },
         {
-          "hash": "ea9e8f4acdcd7b21bac8e08ca0a0a65f35aacfeaa12ca08d3196fc83a4a40bc8",
+          "hash": "f3fb656062290aaf45ca5cc61f12befbfe9e1d39649355d76a1097f201285279",
           "path": "site/src/content/docs/handbook/reference.md"
         },
         {
@@ -3029,6 +3065,17 @@
           "testFramework": "node --test"
         },
         {
+          "hash": "2d3da665e515ce554db4b71104c315f3642631a9445a1935fbf8128982225bf5",
+          "importsFiles": [
+            "scripts/check-site.mjs"
+          ],
+          "names": [
+            "web/shelf.js"
+          ],
+          "path": "test/check-site.test.mjs",
+          "testFramework": "node --test"
+        },
+        {
           "hash": "d86806ba15872dc0da52745ed78eeede646aa184e75b3f3d771c1ee6b1f5e25e",
           "importsFiles": [
             "supply.mjs"
@@ -3078,7 +3125,7 @@
           "testFramework": "node --test"
         },
         {
-          "hash": "41587c12a1ebbdd3f4c64c7eb0ad9d91b6b303082a9ce8ce9e10293f6ced646c",
+          "hash": "ad1b690f9fb8938b20328606f413c4cacf8fd1137d283e79427f01df06bd59b4",
           "importOrder": [
             "lib/library.mjs",
             "lib/model.mjs",
@@ -3096,7 +3143,7 @@
           "testFramework": "node --test"
         },
         {
-          "hash": "c09554f6c5d08dd2c6e0f51082d90e708a3429e9613dfaa151c8461dfc66b3fc",
+          "hash": "54cf968a360b48304713908c604f2d6a29504366d2167c778aeee7424dd0417a",
           "importsFiles": [
             "scripts/verified-archive.mjs"
           ],
@@ -3192,7 +3239,7 @@
       "commands": [
         {
           "dir": "",
-          "job": "verify",
+          "job": "verify-matrix",
           "programs": [
             "npm"
           ],
@@ -3200,7 +3247,7 @@
         },
         {
           "dir": "",
-          "job": "verify",
+          "job": "verify-matrix",
           "programs": [
             "npm"
           ],
@@ -3208,7 +3255,7 @@
         },
         {
           "dir": "site",
-          "job": "verify",
+          "job": "verify-matrix",
           "programs": [
             "npm"
           ],
@@ -3216,15 +3263,15 @@
         },
         {
           "dir": "",
-          "job": "verify",
+          "job": "verify-matrix",
           "programs": [
-            "npm"
+            "node"
           ],
-          "step": "5"
+          "step": "Verify built documentation site and offline catalog"
         },
         {
           "dir": "",
-          "job": "verify",
+          "job": "verify-matrix",
           "programs": [
             "npm"
           ],
@@ -3232,24 +3279,89 @@
         },
         {
           "dir": "",
-          "job": "verify",
+          "job": "verify-matrix",
           "programs": [
-            "npx"
+            "npm"
           ],
           "step": "7"
         },
         {
           "dir": "",
-          "job": "verify",
+          "job": "verify-matrix",
+          "programs": [
+            "npx"
+          ],
+          "step": "8"
+        },
+        {
+          "dir": "",
+          "job": "verify-matrix",
           "programs": [
             "npm"
           ],
-          "step": "8"
+          "step": "9"
+        },
+        {
+          "dir": "",
+          "job": "verify",
+          "programs": [],
+          "step": "Require all verification matrix jobs to succeed"
         }
       ],
       "elsewhere": [],
       "file": ".github/workflows/ci.yml",
       "jobs": [
+        {
+          "basis": "declared",
+          "name": "verify-matrix",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            },
+            {
+              "labels": [
+                "macos-latest"
+              ],
+              "platform": {
+                "cpu": "arm64",
+                "os": "darwin"
+              }
+            },
+            {
+              "labels": [
+                "windows-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "os": "win32"
+              }
+            }
+          ],
+          "setup": [
+            {
+              "ranges": [
+                {
+                  "from": "22",
+                  "range": ">=22.0.0 <23.0.0-0"
+                },
+                {
+                  "from": "24",
+                  "range": ">=24.0.0 <25.0.0-0"
+                }
+              ],
+              "step": "1",
+              "uses": "actions/setup-node",
+              "version": "${{ matrix.node }}"
+            }
+          ]
+        },
         {
           "basis": "declared",
           "name": "verify",
@@ -3263,19 +3375,6 @@
                 "libc": "glibc",
                 "os": "linux"
               }
-            }
-          ],
-          "setup": [
-            {
-              "ranges": [
-                {
-                  "from": "24",
-                  "range": ">=24.0.0 <25.0.0-0"
-                }
-              ],
-              "step": "1",
-              "uses": "actions/setup-node",
-              "version": "24"
             }
           ]
         },
@@ -3313,7 +3412,7 @@
         {
           "boundary": "scripts",
           "depth": 0,
-          "files": 3
+          "files": 4
         },
         {
           "boundary": "site",
@@ -3323,7 +3422,7 @@
         {
           "boundary": "test",
           "depth": 0,
-          "files": 6
+          "files": 7
         },
         {
           "boundary": "kit",
@@ -3347,49 +3446,54 @@
       "readers": [],
       "runs": [
         {
-          "job": "verify",
+          "job": "verify-matrix",
           "path": "scripts/check-artifact.mjs",
           "runKind": "executes"
         },
         {
-          "job": "verify",
+          "job": "verify-matrix",
+          "path": "scripts/check-site.mjs",
+          "runKind": "executes"
+        },
+        {
+          "job": "verify-matrix",
           "path": "scripts/smoke.mjs",
           "runKind": "executes"
         },
         {
-          "job": "verify",
+          "job": "verify-matrix",
           "matched": true,
           "path": "site/astro.config.mjs",
           "runKind": "executes",
           "via": "astro build"
         },
         {
-          "job": "verify",
+          "job": "verify-matrix",
           "path": "site/catalog.mjs",
           "runKind": "executes"
         },
         {
           "directory": true,
-          "job": "verify",
+          "job": "verify-matrix",
           "matched": true,
           "path": "site/src/",
           "runKind": "executes",
           "via": "astro build"
         },
         {
-          "job": "verify",
+          "job": "verify-matrix",
           "path": "supply.mjs",
           "runKind": "executes"
         },
         {
           "directory": true,
-          "job": "verify",
+          "job": "verify-matrix",
           "matched": true,
           "path": "test/",
           "runKind": "executes"
         }
       ],
-      "runsCount": 7,
+      "runsCount": 8,
       "secrets": [],
       "sends": {
         "deploysPages": false,
@@ -3404,10 +3508,10 @@
       "stages": [],
       "tests": [
         {
-          "files": 6,
-          "job": "verify",
+          "files": 7,
+          "job": "verify-matrix",
           "runner": "node --test",
-          "step": "5",
+          "step": "6",
           "through": [
             "npm run verify",
             "npm test"
@@ -3415,10 +3519,10 @@
         },
         {
           "coverage": true,
-          "files": 6,
-          "job": "verify",
+          "files": 7,
+          "job": "verify-matrix",
           "runner": "node --test",
-          "step": "6",
+          "step": "7",
           "through": [
             "npm run coverage"
           ]
@@ -3429,6 +3533,9 @@
           "event": "pull_request"
         },
         {
+          "branches": [
+            "main"
+          ],
           "event": "push"
         }
       ],
@@ -3446,6 +3553,79 @@
     },
     {
       "checksCount": 0,
+      "commands": [],
+      "elsewhere": [],
+      "file": ".github/workflows/codeql.yml",
+      "jobs": [
+        {
+          "basis": "declared",
+          "name": "analyze",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            }
+          ]
+        }
+      ],
+      "landings": [],
+      "mentions": [],
+      "name": "CodeQL",
+      "permissions": [
+        "actions:read",
+        "contents:read",
+        "security-events:write"
+      ],
+      "pushes": false,
+      "reach": [],
+      "readers": [],
+      "runs": [],
+      "runsCount": 0,
+      "secrets": [],
+      "sends": {
+        "deploysPages": false,
+        "dispatchesTo": [],
+        "opensIssues": false,
+        "opensIssuesOnFailure": false,
+        "opensPullRequests": false,
+        "publishes": false,
+        "publishesTo": [],
+        "releases": false
+      },
+      "stages": [],
+      "triggers": [
+        {
+          "branches": [
+            "main"
+          ],
+          "event": "pull_request"
+        },
+        {
+          "branches": [
+            "main"
+          ],
+          "event": "push"
+        },
+        {
+          "cron": "23 6 * * 1",
+          "event": "schedule"
+        }
+      ],
+      "uses": [
+        "actions/checkout",
+        "github/codeql-action/analyze",
+        "github/codeql-action/init"
+      ],
+      "usesWorkflowToken": false
+    },
+    {
+      "checksCount": 0,
       "commands": [
         {
           "dir": "site",
@@ -3454,6 +3634,14 @@
             "npm"
           ],
           "step": "2"
+        },
+        {
+          "dir": "",
+          "job": "build",
+          "programs": [
+            "node"
+          ],
+          "step": "Verify built documentation site and offline catalog"
         }
       ],
       "elsewhere": [],
@@ -3537,6 +3725,11 @@
       "pushes": false,
       "reach": [
         {
+          "boundary": "scripts",
+          "depth": 0,
+          "files": 1
+        },
+        {
           "boundary": "site",
           "depth": 0,
           "files": 8
@@ -3544,6 +3737,16 @@
       ],
       "readers": [],
       "runs": [
+        {
+          "job": "build",
+          "path": "scripts/check-site.mjs",
+          "runKind": "executes",
+          "when": {
+            "branches": [
+              "main"
+            ]
+          }
+        },
         {
           "job": "build",
           "matched": true,
@@ -3580,7 +3783,7 @@
           }
         }
       ],
-      "runsCount": 3,
+      "runsCount": 4,
       "secrets": [],
       "sends": {
         "deploysPages": false,
@@ -3743,12 +3946,12 @@
         {
           "boundary": "scripts",
           "depth": 0,
-          "files": 3
+          "files": 4
         },
         {
           "boundary": "test",
           "depth": 0,
-          "files": 6
+          "files": 7
         },
         {
           "boundary": "kit",
@@ -3846,7 +4049,7 @@
       "stages": [],
       "tests": [
         {
-          "files": 6,
+          "files": 7,
           "job": "publish",
           "runner": "node --test",
           "step": "4",
@@ -3864,6 +4067,75 @@
       "uses": [
         "actions/checkout",
         "actions/setup-node"
+      ],
+      "usesWorkflowToken": false
+    },
+    {
+      "checksCount": 0,
+      "commands": [],
+      "elsewhere": [],
+      "file": ".github/workflows/scorecard.yml",
+      "jobs": [
+        {
+          "basis": "declared",
+          "name": "analysis",
+          "runsOn": [
+            {
+              "labels": [
+                "ubuntu-latest"
+              ],
+              "platform": {
+                "cpu": "x64",
+                "libc": "glibc",
+                "os": "linux"
+              }
+            }
+          ]
+        }
+      ],
+      "landings": [],
+      "mentions": [],
+      "name": "OpenSSF Scorecard",
+      "permissions": [
+        "actions:read",
+        "contents:read",
+        "id-token:write",
+        "security-events:write"
+      ],
+      "pushes": false,
+      "reach": [],
+      "readers": [],
+      "runs": [],
+      "runsCount": 0,
+      "secrets": [],
+      "sends": {
+        "deploysPages": false,
+        "dispatchesTo": [],
+        "opensIssues": false,
+        "opensIssuesOnFailure": false,
+        "opensPullRequests": false,
+        "publishes": false,
+        "publishesTo": [],
+        "releases": false
+      },
+      "stages": [],
+      "triggers": [
+        {
+          "event": "branch_protection_rule"
+        },
+        {
+          "cron": "19 2 * * 6",
+          "event": "schedule"
+        },
+        {
+          "event": "workflow_dispatch"
+        }
+      ],
+      "uses": [
+        "actions/checkout",
+        "actions/upload-artifact",
+        "github/codeql-action/upload-sarif",
+        "ossf/scorecard-action"
       ],
       "usesWorkflowToken": false
     },
@@ -4066,10 +4338,10 @@
       "to": "site"
     }
   ],
-  "engine": "1.29.0",
+  "engine": "1.28.0",
   "generatedFrom": {
-    "commit": "6a7a7f78ac8cf1c18a06fac155afb144a79a8f5d",
-    "tracked": 224
+    "commit": "7ca0149a5798006646c8ed77de49bb64b3bdb9dc",
+    "tracked": 230
   },
   "landings": [
     {
@@ -4192,6 +4464,12 @@
           "by": "site/catalog-files.json",
           "call": "literal",
           "confidence": "text"
+        },
+        {
+          "by": "test/check-site.test.mjs",
+          "call": "literal",
+          "confidence": "ast",
+          "fromTests": true
         }
       ],
       "target": "index.html",
@@ -5776,6 +6054,18 @@
     {
       "readers": [
         {
+          "by": "test/verified-archive.test.mjs",
+          "call": "readFileSync",
+          "confidence": "ast",
+          "fromTests": true
+        }
+      ],
+      "target": "scripts/smoke.mjs",
+      "writers": []
+    },
+    {
+      "readers": [
+        {
           "by": ".github/workflows/release.yml",
           "confidence": "config"
         }
@@ -5785,6 +6075,21 @@
     },
     {
       "readers": [
+        {
+          "by": "scripts/check-site.mjs",
+          "call": "existsSync",
+          "confidence": "ast"
+        },
+        {
+          "by": "scripts/check-site.mjs",
+          "call": "readFileSync",
+          "confidence": "ast"
+        },
+        {
+          "by": "scripts/check-site.mjs",
+          "call": "statSync",
+          "confidence": "ast"
+        },
         {
           "by": "site/catalog.mjs",
           "call": "existsSync",
@@ -5968,7 +6273,7 @@
       "path": "site/package.json",
       "private": true,
       "role": "installed",
-      "roleFrom": "door Verify, job verify, step 4: npm ci in site",
+      "roleFrom": "door Verify, job verify-matrix, step 4: npm ci in site",
       "version": "0.0.1"
     }
   ],
@@ -6029,6 +6334,6 @@
   "packagesPublished": [],
   "submodules": [],
   "symlinks": [],
-  "testFiles": 6,
+  "testFiles": 7,
   "unassigned": []
 }
